@@ -54,7 +54,7 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'faces', 'faces/lion', 'notes/lion', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'faces', 'faces/lion', 'notes/lion', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();

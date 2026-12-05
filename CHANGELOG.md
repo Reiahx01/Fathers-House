@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.0 — 2026-12-05
+- **Members: The Temple.** A floor plan you can explore (the three courts and their furniture), the courts side by side,
+  each court in depth, "where do I function from?", his guided walk through the temple (step by step, with a 2-minute
+  stay timer and notes for each court), all the benefits by theme, practices, traditions and fact flags. "Put it to work"
+  sessions start from the throne or any court. Course material (the Altars Course and the School courses) is left out.
+- Five more full notes: The Temple (without course material), The Temple: Realms & Functions, Energies of the 3 Worlds,
+  Understanding Altars & Ritual, and Cave of Mystery: The Temple (2022).
+- **Every timer now chimes when it ends.** A new `useChimeTimer` hook unlocks sound when you press start, so the tone can
+  play (browsers block audio until a tap). Used by the "Put it to work" timers, "Try them on" and the temple walk.
+
 ## 0.6.0 — 2026-12-05
 - **Members: "Put it to work."** A guided four-step session for acting on an intention the way he teaches it:
   **Intend** (speak it) → **Tongues with that aim** (timer, the intention kept in view) → **Be still and interpret**

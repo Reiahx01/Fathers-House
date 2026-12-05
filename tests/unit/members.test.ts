@@ -6,6 +6,7 @@ import { isSealed, unseal, WrongPassword, type Sealed } from '../../src/members/
 import { parseMembersPath } from '../../src/members/route';
 import { parseHash } from '../../src/app/router';
 import { addEntry, parseLog, removeEntry } from '../../src/members/work/workLog';
+import { createTone } from '../../src/hooks/useTone';
 
 const b64 = (u: Uint8Array) => Buffer.from(u).toString('base64');
 
@@ -47,6 +48,7 @@ describe('members routes', () => {
     expect(parseMembersPath('pag')).toEqual({ page: 'pag' });
     expect(parseMembersPath('presence')).toEqual({ page: 'topic', id: 'presence' });
     expect(parseMembersPath('anointing')).toEqual({ page: 'anointing' });
+    expect(parseMembersPath('temple')).toEqual({ page: 'temple' });
     expect(parseMembersPath('faces')).toEqual({ page: 'faces' });
     expect(parseMembersPath('faces/eagle')).toEqual({ page: 'face', id: 'eagle' });
     expect(parseMembersPath('notes/glory')).toEqual({ page: 'note', id: 'glory' });
@@ -65,5 +67,37 @@ describe('saved sessions', () => {
     expect(parseLog(JSON.parse(JSON.stringify(log)))).toEqual(log);
     expect(parseLog('nope')).toEqual([]);
     expect(parseLog([{ id: 'x' }, null, { ...log[0], at: 'not a date' }])).toEqual([]);
+  });
+});
+
+describe('end-of-timer tone', () => {
+  it('plays only after it has been unlocked by a tap', () => {
+    let started = 0;
+    class FakeCtx {
+      state = 'running';
+      currentTime = 0;
+      destination = {};
+      createOscillator() {
+        return { type: '', frequency: { value: 0 }, connect: (n: unknown) => n, start: () => { started++; }, stop: () => undefined };
+      }
+      createGain() {
+        const g = { gain: { setValueAtTime: () => undefined, linearRampToValueAtTime: () => undefined, exponentialRampToValueAtTime: () => undefined }, connect: (n: unknown) => n };
+        return g;
+      }
+      resume() { return Promise.resolve(); }
+    }
+    const g = globalThis as unknown as { AudioContext?: unknown };
+    const prev = g.AudioContext;
+    g.AudioContext = FakeCtx;
+    try {
+      const tone = createTone();
+      tone.play();
+      expect(started).toBe(0);
+      tone.unlock();
+      tone.play();
+      expect(started).toBe(1);
+    } finally {
+      g.AudioContext = prev;
+    }
   });
 });

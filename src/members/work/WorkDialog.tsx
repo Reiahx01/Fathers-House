@@ -5,8 +5,7 @@
 
 import { useEffect, useId, useRef, useState } from 'react';
 import { formatClock } from '../../core/format';
-import { useCountdown } from '../../hooks/useCountdown';
-import { useTone } from '../../hooks/useTone';
+import { useChimeTimer } from '../../hooks/useChimeTimer';
 import { useWakeLock } from '../../hooks/useWakeLock';
 import { ToggleButton } from '../../components/ToggleButton';
 import { Rich } from '../Rich';
@@ -20,7 +19,7 @@ const LISTEN_MIN = [1, 3, 5];
 
 function Timer({ minutes, onDone }: { minutes: number; onDone: () => void }) {
   const t = useLabel();
-  const { remaining, running, started, toggle } = useCountdown(minutes * 60, onDone);
+  const { remaining, running, started, toggle } = useChimeTimer(minutes * 60, onDone);
   useWakeLock(running);
   return (
     <div className="row row-center m-work-timer">
@@ -56,7 +55,6 @@ interface Props {
 export function WorkDialog({ req, onClose, onSave }: Props) {
   const t = useLabel();
   const { work } = useVault();
-  const tone = useTone();
   const ref = useRef<HTMLDialogElement>(null);
   const [step, setStep] = useState(0);
   const [intent, setIntent] = useState(req?.intent ?? '');
@@ -92,10 +90,7 @@ export function WorkDialog({ req, onClose, onSave }: Props) {
     setTimeUp(false);
     setStep(n);
   };
-  const done = () => {
-    tone.play();
-    setTimeUp(true);
-  };
+  const done = () => setTimeUp(true);
   const finish = () => {
     if (req) onSave({ ctx: req.ctx, label: req.label, intent: intent.trim(), came: came.trim(), kinds, release: release.trim() });
     onClose();

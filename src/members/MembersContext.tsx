@@ -24,7 +24,7 @@ function isVault(x: unknown): x is MembersVault {
   const v = x as Record<string, unknown>;
   return v.v === 1 && typeof v.ui === 'object' && typeof v.notes === 'object' && typeof v.faces === 'object' &&
     typeof v.topics === 'object' && typeof v.anointing === 'object' && typeof v.pag === 'object' && typeof v.facesHub === 'object' &&
-    typeof v.tongues === 'object' && typeof v.work === 'object';
+    typeof v.tongues === 'object' && typeof v.work === 'object' && typeof v.temple === 'object';
 }
 
 /** `initial` is for tests: start already unlocked with sample content. */

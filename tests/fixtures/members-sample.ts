@@ -76,6 +76,22 @@ export const sampleVault: MembersVault = {
     focus: [{ t: 'q', c: ['Focus.'] }], ask: [{ t: 'q', c: ['Ask.'] }], listen: ['Listen.'], alt: ['Not the only way.'], altSrc: [],
     kinds: ['Words', 'Nothing yet'],
   },
+  temple: {
+    key: ['You are the temple.'], keySrc: [],
+    what: [{ text: ['An altar of altars.'], src: [] }],
+    courts: [
+      { id: 'outer', name: 'Outer court', part: 'Body', head: 'Outer court', intro: { text: ['Everyone can enter.'], src: [] }, furnHead: ['What it does'], furniture: [{ name: 'Laver (water)', cells: [['Cleanses.']] }], bullets: [{ text: ['Yeshua is here.'], src: [] }] },
+      { id: 'inner', name: 'Inner court', part: 'Soul', head: 'Inner court', intro: { text: ['Priests.'], src: [] }, furnHead: ['What it does'], furniture: [{ name: 'Menorah', cells: [['Light.']] }], bullets: [{ text: ['Mother is here.'], src: [] }] },
+      { id: 'holiest', name: 'Holy of Holies', part: 'Spirit', head: 'Holy of Holies', intro: { text: ['Kings.'], src: [] }, furnHead: [], furniture: [], bullets: [{ text: ['The ark is a throne.'], src: [] }] },
+    ],
+    map: { rows: [{ label: 'Part of you', cells: [['Body'], ['Soul'], ['Spirit']] }], src: [], preview: { text: ['Altars preview the next realm.'], src: [] } },
+    benefitsIntro: null,
+    benefits: [{ name: 'Healing', items: [{ text: ['Healing.'], src: [] }] }],
+    walk: { note: ['Combined.'], before: ['Get comfortable.'], steps: [['Sit on your throne.'], ['Look to your side.']], notes: [{ text: ['Gold.'], src: [] }] },
+    practices: [{ h: ['Find three governors'], p: [['Ask Yeshua.']], src: [] }],
+    traditions: [{ text: ['The Exodus.'], src: [] }],
+    disagreeNotes: [], disagree: [[['Topic'], ['One'], ['Other']]], flags: [['Flag.']],
+  },
   facesHub: {
     intro: [{ t: 'li', c: ['The four Crowns and the four Echoes.'] }],
     crowns: ['lion', 'man', 'ox', 'eagle'], echoes: ['lamb', 'ram', 'dove', 'serpent'],

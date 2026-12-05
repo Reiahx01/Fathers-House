@@ -4,7 +4,7 @@ import { useEffect, useId, useMemo, useState, type CSSProperties } from 'react';
 import { Section } from '../../components/Section';
 import { ToggleButton } from '../../components/ToggleButton';
 import { useStoredState } from '../../hooks/useStoredState';
-import { useCountdown } from '../../hooks/useCountdown';
+import { useChimeTimer } from '../../hooks/useChimeTimer';
 import { isStringArray } from '../../core/guards';
 import { formatClock } from '../../core/format';
 import { Rich, plain } from '../Rich';
@@ -96,7 +96,7 @@ function Finder() {
 }
 
 function TimerButton({ ui }: { ui: { start: string; pause: string } }) {
-  const { remaining, running, toggle } = useCountdown(60, () => undefined);
+  const { remaining, running, toggle } = useChimeTimer(60);
   return (
     <div className="row">
       <button className="ghost" type="button" onClick={toggle}>

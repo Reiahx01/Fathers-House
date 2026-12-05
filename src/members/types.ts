@@ -124,6 +124,39 @@ export interface WorkData {
   kinds: string[];
 }
 
+/** A teaching line with its sources ("→ ..."). */
+export interface Item {
+  text: Rich;
+  src: SrcRef[];
+}
+
+export interface CourtData {
+  id: 'outer' | 'inner' | 'holiest';
+  name: string;
+  part: string;
+  head: string;
+  intro: Item;
+  furnHead: string[];
+  furniture: { name: string; cells: Rich[] }[];
+  bullets: Item[];
+}
+
+export interface TempleData {
+  key: Rich;
+  keySrc: SrcRef[];
+  what: Item[];
+  courts: CourtData[];
+  map: { rows: { label: string; cells: Rich[] }[]; src: SrcRef[]; preview: Item };
+  benefitsIntro: Item | null;
+  benefits: { name: string; items: Item[] }[];
+  walk: { note: Rich; before: Rich; steps: Rich[]; notes: Item[] };
+  practices: Block[];
+  traditions: Item[];
+  disagreeNotes: Item[];
+  disagree: Rich[][];
+  flags: Rich[];
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -138,4 +171,5 @@ export interface MembersVault {
   facesHub: FacesHubData;
   tongues: TonguesData;
   work: WorkData;
+  temple: TempleData;
 }

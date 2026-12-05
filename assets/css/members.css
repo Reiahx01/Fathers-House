@@ -201,3 +201,30 @@ a.primary { color: var(--moon-ink); }
 .m-work .sess-text > p:first-of-type { font-size: 19px; color: var(--ink); }
 .m-work .sess-text button { font-size: 15px; }
 .m-work .m-work-timer button { font-size: 16px; min-height: var(--tap); }
+
+/* Temple */
+.m-split-plan { grid-template-columns: minmax(0, 1.3fr) 1fr; }
+@media (max-width: 760px) { .m-split-plan { grid-template-columns: 1fr; } }
+.m-plan { position: relative; width: 100%; aspect-ratio: 2 / 1; min-height: 220px; }
+.m-plan svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.m-c { stroke-width: 1.2; transition: fill 0.3s, stroke 0.3s; }
+.m-c-outer { fill: rgba(192, 138, 74, 0.08); stroke: rgba(192, 138, 74, 0.5); }
+.m-c-inner { fill: rgba(224, 184, 77, 0.1); stroke: rgba(224, 184, 77, 0.55); }
+.m-c-holiest { fill: rgba(245, 230, 168, 0.14); stroke: rgba(245, 230, 168, 0.65); }
+.m-c.on { stroke-width: 2.6; }
+.m-c-outer.on { fill: rgba(192, 138, 74, 0.22); stroke: #c08a4a; }
+.m-c-inner.on { fill: rgba(224, 184, 77, 0.26); stroke: #e0b84d; }
+.m-c-holiest.on { fill: rgba(245, 230, 168, 0.34); stroke: #f5e6a8; }
+.m-veil { stroke: rgba(245, 230, 168, 0.8); stroke-width: 2; stroke-dasharray: 3 2; }
+.m-gate { stroke: var(--ink); stroke-width: 4; }
+.m-furn {
+  position: absolute; transform: translate(-50%, -50%); border-radius: 999px; border: 1px solid var(--line);
+  background: rgba(11, 18, 38, 0.88); color: var(--ink); padding: 4px 10px; min-height: 34px; font-size: 12.5px; font-weight: 600; white-space: nowrap;
+}
+.m-furn[aria-pressed='true'] { border-color: var(--c); box-shadow: 0 0 0 2px color-mix(in srgb, var(--c) 60%, transparent); }
+.m-plan-east { position: absolute; right: 6px; bottom: 4px; font-size: 11px; color: var(--dim); }
+.m-key-sm { font-size: 17px; color: var(--ink) !important; }
+.m-walk-text { font-size: 18px; color: var(--ink) !important; text-align: left; max-width: 620px; margin: 12px auto; }
+.m-walk .m-work-bar li { flex: 0 0 34px; }
+.m-walk .m-work-bar { justify-content: center; }
+@media (max-width: 520px) { .m-furn { font-size: 11px; padding: 3px 7px; min-height: 30px; } }
