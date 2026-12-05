@@ -5,9 +5,9 @@ All visible words live in `content/`. Code never contains copy.
 ## Files
 | File | Holds |
 |---|---|
-| `site.json` | Site name, teacher, UI labels (`ui.session`, `ui.journal`, `ui.video`, `ui.glossary`), footer, About |
+| `site.json` | Site name, teacher, UI labels (`ui.shell`, `ui.session`, `ui.journal`, `ui.video`, `ui.glossary`, `ui.nav`, `ui.care`), footer, About |
 | `glossary.json` | Terms: `term`, `plain`, optional `bridges` (`church`, `other_path`), optional `quote`, `match` (words that link to it) |
-| `public-sources.json` | `{ youtube_id, title }` for every public video the site may reference |
+| `public-sources.json` | `{ youtube_id, title }` for every public video the site may reference. `title` must match each quote's `video_title`. |
 | `stages/stage-N.json` | One stage: intro, optional `care` note, cards, practices, ready-when, journal prompts, safety line, page copy and `page.layout` |
 
 ## The quote object
@@ -15,24 +15,31 @@ All visible words live in `content/`. Code never contains copy.
 { "text": "exact words", "video_title": "…", "youtube_id": "11-char id", "start": "6:24", "start_s": 384, "confirmed": true }
 ```
 - `text` is verbatim from the captions. Never edit it for style.
-- `start` / `start_s` are where his words begin.
-- `confirmed` is set to `true` only by a person who checked it.
+- `start` / `start_s` are where his words begin, and must agree (`384` → `"6:24"`, `5041` → `"1:24:01"`).
+- `confirmed` is set to `true` only by a person who checked it. Unconfirmed quotes fail the checks.
 
 ## A practice
 ```json
-{ "id": "p0-sit", "title": "…", "why": "…", "what_came": "…", "quote": { … },
+{ "id": "p0-sit", "title": "…", "why": "…", "what_came": "…", "quote": { … }, "safety": "optional",
   "sources": [{ "youtube_id": "…" }],
   "short":  { "minutes": 5,  "steps": [{ "text": "…" }, { "text": "…", "timer": "1:00" }] },
   "deeper": { "minutes": 20, "steps": [{ "text": "…", "timer": "7:00", "phase": "talk" }] } }
 ```
 - `timer` is optional (`m:ss`). `phase` is optional: `talk` or `listen` (shows the talk → listen bar).
-
-## Checking your change
-`npm run validate` reports every problem with its path, e.g. `stage-0.practices[1].short.steps[2].timer: does not match …`.
+- Step timers should roughly add up to `minutes` (the tests allow 25% over).
+- `safety` is shown above the steps and at the foot of the session in place of the stage's own line.
 
 ## Stage page layout
 `page.layout` lists the sections to show, in order. Allowed ids: `care`, `sense`, `practices`, `fruit`, `notice`, `cards`, `ready`, `journal`.
 - `care` needs the stage's `care` object: `{ "title", "text", "help": ["…"] }` (crisis lines).
 - `sense` needs `page.sense_options`; `notice` needs `page.notice_items`; `fruit` needs `page.fruit` (`items` and `states`, each `{ id, label }`).
 - Every section except `care` needs its headings in `page.sections.<id>`.
-- A practice may have a `safety` line: it's shown above the steps and at the foot of the session in place of the stage's own line.
+
+## Adding a stage
+1. Write `content/stages/stage-N.json` (`"n": N`).
+2. Add any new public videos to `public-sources.json` (maintainer only).
+3. Make sure `site.json` → `ui.nav.stages` has `{ "slug": "stage-N", "label": "N · Name" }`.
+4. `npm run check`. The stage appears at `#/stage-N`.
+
+## Checking your change
+`npm test` reports every problem with its path, e.g. `stage-0.practices[1].short.steps[2].timer: does not match …`.

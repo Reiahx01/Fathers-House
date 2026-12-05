@@ -1,0 +1,28 @@
+/**
+ * Section id (from a stage's page.layout) -> component. To add a new kind of section:
+ * 1. build it in src/features/<name>/ (it reads its data with useStage()),
+ * 2. add its id to SECTION_IDS in src/content/sections.ts,
+ * 3. add it here. TypeScript fails the build if an id has no component.
+ */
+
+import type { ComponentType } from 'react';
+import type { SectionId } from '../content/sections';
+import { CareNote } from '../features/care/CareNote';
+import { SenseSection } from '../features/sense/SenseSection';
+import { PracticesSection } from '../features/practices/PracticesSection';
+import { FruitSection } from '../features/fruit/FruitSection';
+import { NoticeSection } from '../features/notice/NoticeSection';
+import { CardsSection } from '../features/cards/CardsSection';
+import { ReadySection } from '../features/ready/ReadySection';
+import { JournalSection } from '../features/journal/JournalSection';
+
+export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
+  care: CareNote,
+  sense: SenseSection,
+  practices: PracticesSection,
+  fruit: FruitSection,
+  notice: NoticeSection,
+  cards: CardsSection,
+  ready: ReadySection,
+  journal: JournalSection,
+};

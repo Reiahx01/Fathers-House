@@ -1,10 +1,9 @@
 {
-  "version": "0.3.2",
+  "version": "0.4.0",
   "site_name": "Father's House",
   "teacher": "Nelson J. Castille",
   "ui": {
     "session": {
-      "begin": "Begin",
       "next": "Next",
       "back": "Back",
       "pause": "Pause",
@@ -22,21 +21,13 @@
       "offer_deeper": "Want to stay longer? Try the deeper version.",
       "phase_talk": "Talk",
       "phase_listen": "Listen",
-      "tone_toggle": "End-of-timer tone",
       "step_count": "Step {i} of {n}",
       "start_timer": "Start timer",
       "finish": "Finish",
-      "tone_label": "End-of-timer tone"
+      "dialog_label": "Practice session"
     },
     "journal": {
-      "title": "Your journal",
-      "search": "Search your journal",
-      "filter_all": "All stages",
-      "no_results": "Nothing matches that.",
       "private": "Your journal never leaves this device.",
-      "delete": "Delete entry",
-      "delete_confirm": "Delete this entry? This can’t be undone.",
-      "edit": "Edit",
       "saved": "Saved.",
       "prompts_label": "Pick a prompt",
       "write_label": "Write in your journal",
@@ -67,13 +58,11 @@
       "stages": [
         {
           "slug": "stage-0",
-          "label": "0 · Come home",
-          "path": "./"
+          "label": "0 · Come home"
         },
         {
           "slug": "stage-1",
-          "label": "1 · Imsety",
-          "path": "stage-1/"
+          "label": "1 · Imsety"
         },
         {
           "slug": "stage-2",
@@ -92,7 +81,18 @@
     "care": {
       "help_label": "If you need help now"
     },
-    "practice_note_label": "Before you start"
+    "practice_note_label": "Before you start",
+    "shell": {
+      "skip": "Skip to content",
+      "preview_badge": "Preview",
+      "loading": "Loading…",
+      "error_title": "This page could not load.",
+      "error_body": "Please refresh. If it keeps happening, the site may be mid-update.",
+      "not_found_title": "That page isn’t here.",
+      "not_found_body": "The link may be old, or the stage may not be open yet.",
+      "home_link": "Go to the start",
+      "intro_label": "Introduction"
+    }
   },
   "about": {
     "not_official": "Based on his public teachings; not an official Cave of Mystery site.",

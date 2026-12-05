@@ -102,7 +102,7 @@ textarea::placeholder { color: var(--dim); }
 .stage-nav a { color: var(--soft); text-decoration: none; }
 .stage-nav a:hover { border-color: rgba(169, 196, 232, 0.5); color: var(--ink); }
 .stage-nav .here { color: var(--ink); border-color: color-mix(in srgb, var(--accent) 70%, transparent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
-.stage-nav .soon { color: var(--dim); opacity: 0.6; }
+.stage-nav .soon { color: var(--dim); border-style: dashed; }
 
 /* care note + practice notes */
 .care { border-color: color-mix(in srgb, var(--accent) 45%, transparent); margin-top: 28px; }

@@ -1,0 +1,3 @@
+/** Section ids a stage page can list in page.layout. Add a new id here AND a component in sections/registry.tsx. */
+export const SECTION_IDS = ['care', 'sense', 'practices', 'fruit', 'notice', 'cards', 'ready', 'journal'] as const;
+export type SectionId = (typeof SECTION_IDS)[number];

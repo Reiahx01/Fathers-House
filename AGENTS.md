@@ -4,48 +4,54 @@ This file is for any AI assistant (Copilot, Claude, Kiro, Cursor, ChatGPT…) ch
 Read it fully before editing. If a request conflicts with a rule here, stop and ask the maintainer.
 
 ## 1. What this project is
-A static, dependency-free site that guides people through sonship using **only public** teachings of Nelson J. Castille.
-There is no server, no build step and no package dependencies. Pages are plain ES modules served by GitHub Pages.
+A static site that guides people through sonship using **only public** teachings of Nelson J. Castille.
+React 19 + TypeScript, built by Vite, published to GitHub Pages by CI. No server, no accounts, no network calls.
 
 ## 2. Hard rules (never break these)
 1. **Public sources only.** Never add a video, quote or detail from a course, Patreon post, unlisted class recording, private call or book.
    Every `youtube_id` must be in `content/public-sources.json`, and only the maintainer adds entries there.
-2. **Never alter his words.** Text inside `quote.text` is verbatim from the captions. Don't "fix", shorten or paraphrase it.
-   A new quote needs its exact start time (`start`, `start_s`) and `"confirmed": true` only after a human checked it.
-3. **No HTML strings.** Don't use `innerHTML`, `outerHTML`, `insertAdjacentHTML`, `document.write`, `eval` or `new Function`.
-   Build every element with `h()` / `s()` from `src/core/dom.js`. `scripts/check-safety.mjs` enforces this.
-4. **Keep the Content-Security-Policy strict.** Don't add `unsafe-inline`, `unsafe-eval`, CDNs, fonts, analytics or new origins.
-   The only allowed third party is `https://www.youtube-nocookie.com` for video frames.
-5. **No new dependencies, frameworks or build tools** without the maintainer's explicit approval.
-6. **Visitor data stays on the device.** Use `src/core/storage.js` (namespaced `fh:v1:`). Never send journal or choices anywhere.
-7. **No secrets, tokens, personal notes or private links** in the repo, ever.
-8. **Licensing:** the code is MIT; `content/` is not (see `content/NOTICE.md`). Never relabel content as MIT or add another license without the maintainer.
+2. **Never alter his words.** `quote.text` is verbatim from the captions. Don't "fix", shorten or paraphrase it.
+   A new quote needs its exact `start`/`start_s` and `"confirmed": true` only after a human checked it.
+3. **No HTML strings.** No `dangerouslySetInnerHTML`, `innerHTML`, `outerHTML`, `insertAdjacentHTML`, `document.write`,
+   `eval` or `new Function`. Render text as React children. Lint and `tests/safety.test.ts` enforce this.
+4. **Keep the Content-Security-Policy strict** (`csp.ts`). No `unsafe-inline`, `unsafe-eval`, CDNs, web fonts, analytics or new origins.
+   The only third party is `https://www.youtube-nocookie.com` for video frames.
+5. **No network requests.** Content is bundled at build time. No `fetch`, beacons, sockets or trackers.
+6. **No new dependencies** without the maintainer's explicit approval. Versions are pinned exactly; install scripts are off (`.npmrc`).
+7. **Visitor data stays on the device.** Use `useStoredState` / `src/core/storage.ts` (namespaced `fh:v1:`), and check the shape of
+   anything read back (`src/core/guards.ts`). Never send journal entries or choices anywhere.
+8. **No secrets, tokens, personal notes or private links** in the repo, ever.
+9. **Licensing:** the code is MIT; `content/` is not (see `content/NOTICE.md`). Never relabel content as MIT.
 
 ## 3. Where things go
 | Change | Put it in |
 |---|---|
-| Any visible words | `content/*.json` (never hard-code copy in JS) |
-| A new kind of content field | `src/content/schemas.js` + `docs/CONTENT.md` |
-| A new piece of UI | a new module in `src/features/`, composed in `src/pages/` |
-| Pure logic (no DOM) | its own module, with a unit test in `tests/` |
+| Any visible words | `content/*.json` (never hard-code copy in components) |
+| A new stage | `content/stages/stage-N.json` + a label in `content/site.json` → `ui.nav.stages`. Nothing else. |
+| A new kind of content field | `src/content/types.ts` + `src/content/schemas.ts` + `docs/CONTENT.md` |
+| A new kind of page section | `src/features/<name>/` component → id in `src/content/sections.ts` → entry in `src/sections/registry.tsx` |
+| Reusable UI | `src/components/` |
+| Pure logic (no React, no DOM) | its own `.ts` module, with a test in `tests/unit/` |
+| Saved visitor state | `useStoredState(key, parse)` with a guard from `src/core/guards.ts` |
 | Colours, spacing, type | `assets/css/tokens.css` first |
 
 ## 4. How to work
 - **Small, focused changes.** One concern per commit/PR. Explain *why* in the message.
 - **Read before you write.** Open the module and its test first; match the existing style.
-- **Keep modules small** (aim for < 200 lines) with one clear job and a header comment saying what it does.
-- **Separate logic from DOM** so the logic can be tested in Node.
-- **Run `npm run check`** before proposing a change. All three steps must pass.
+- **Keep modules small** (aim for < 200 lines) with one job and a header comment saying what it does.
+- **Separate logic from UI** so logic is tested without a browser.
+- **Run `npm run check`** (lint → types → tests → build) before proposing a change. All of it must pass.
 - **Don't invent.** If you don't know a timestamp, a source or how something should read, leave it out and say so.
 - **Don't delete or rewrite unrelated code** to make a change fit.
 
-## 5. Accessibility checklist (every UI change)
-- Real `<button>`s for actions, with visible focus and `aria-pressed` for toggles.
-- Touch targets at least 44 px; text readable at 16 px.
-- Works with keyboard only; Escape closes overlays and returns focus.
+## 5. Accessibility (every UI change)
+- Real `<button>`s for actions; `ToggleButton` (aria-pressed) for toggles; every input has a `<label>`.
+- Overlays: the session is a native modal `<dialog>`; Escape closes or asks first; focus returns to where it was.
+- Touch targets at least 44 px; text readable at 16 px; colours meet WCAG AA (check against `tokens.css`).
 - Respect `prefers-reduced-motion`; decorative elements are `aria-hidden`.
-- Live regions (`aria-live`) for status text that changes.
+- Live regions (`aria-live` / `role="status"`) for status text that changes.
+- `tests/a11y.test.tsx` runs axe-core on every stage; keep it passing and add a test for new interactions.
 
 ## 6. Tone of the words (if asked to draft copy)
 Warm, neutral, short lines, phone-sized. Keep his terms (Royal Family, Yeshua, Elohim, Smai Tawi…) and give each a glossary entry.
-Never promise outcomes, give medical or mental-health advice, or speak for Nelson.
+Attribute teaching to him ("He teaches…"). Never promise outcomes, give medical or mental-health advice, or speak for Nelson.

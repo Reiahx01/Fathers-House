@@ -1,0 +1,514 @@
+{
+  "n": 2,
+  "slug": "hapi",
+  "name": "Hapi",
+  "subtitle": "Advocacy and community",
+  "color": "blue",
+  "intro": {
+    "his_words": {
+      "text": "You love your neighbor to the point where you’re able to fight for your neighbor, that your neighbor’s issues become your issues.",
+      "video_title": "Kemetic Tuesday - 4 Sons of Heru & the Stages of Sonship",
+      "youtube_id": "hSkri1NjMeA",
+      "start": "3:08",
+      "start_s": 188,
+      "confirmed": true
+    },
+    "guide": [
+      "Hapi is the second of the four Sons of Heru. In his teaching it stands for air, the lungs and the heart: the intellect, speaking up, and taking on a burden for others.",
+      "This stage turns the love you grew in Imsety outward. He teaches that loving yourself makes it easier to love your neighbor, and here you begin to stand up for them and build community.",
+      "You don’t need to be loud or have every gift to start. Small acts of noticing, praying and encouraging count."
+    ]
+  },
+  "cards": [
+    {
+      "title": "Their issues become your issues",
+      "summary": "In his teaching, Hapi grows out of Imsety. Once your own heart is in order, you start to carry a burden for other people. You speak up and stand up for them, and you begin to see how all of creation is connected.",
+      "quote": {
+        "text": "He obtains a burden for the issues of others and begins to speak up or stand up for others.",
+        "video_title": "Kemetic Tuesday - 4 Sons of Heru & the Stages of Sonship",
+        "youtube_id": "hSkri1NjMeA",
+        "start": "3:08",
+        "start_s": 188,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "The gifts are for the people around you",
+      "summary": "He teaches that the nine gifts of the Spirit are tools to help the world around you, not trophies. The person using a gift usually isn’t the one it’s meant to benefit. He groups the gifts in three sets of three that work together, and in community everyone shares in each other’s gifts.",
+      "quote": {
+        "text": "We’re benefiting each other. We get to benefit from each other’s graces.",
+        "video_title": "The Gifts of the Spirit",
+        "youtube_id": "pthfZ2wWynE",
+        "start": "18:05",
+        "start_s": 1085,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Tongues, and what it’s saying",
+      "summary": "He calls tongues the language of mysteries. In his teaching, interpreting your own tongues lets you know what your spirit has been saying. A mystery isn’t something you can never know; it’s just unknown for now.",
+      "quote": {
+        "text": "A mystery can be known. It just starts off unknown.",
+        "video_title": "How to Pray in Tongues & The Benefits of Speaking in Tongues",
+        "youtube_id": "wsW7PC8ueF8",
+        "start": "8:41",
+        "start_s": 521,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Discerning: the credits at the end",
+      "summary": "He compares discerning of spirits to the credits that roll after a movie. It shows what’s behind what you just saw. Is this the person’s soul, their filters or fear, or is it spirit? He says to keep discerning, even with people you trust.",
+      "quote": {
+        "text": "It shows you what was behind everything that you just saw.",
+        "video_title": "Secrets of the Prophetic",
+        "youtube_id": "e0CSbUnYmtw",
+        "start": "11:06",
+        "start_s": 666,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "The human radio",
+      "summary": "He teaches that you’re like a radio, always sending out a signal, and that you meet what matches it. You change the station by changing what you do often. Your routine shapes the people and the atmosphere around you.",
+      "quote": {
+        "text": "What you do frequently becomes your frequency.",
+        "video_title": "The Human Radio Effect",
+        "youtube_id": "j_3iGbasJXA",
+        "start": "8:01",
+        "start_s": 481,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "One family, every culture",
+      "summary": "He reads the book of Esther as a picture of sonship and the kingdom. In his teaching the kingdom is bigger than any one culture or religion. He says he has found sons all over the world, connected to the same family.",
+      "quote": {
+        "text": "I’ve been able to find sons all over the world, various cultures, because they’re connected to the same royal family.",
+        "video_title": "Esther & The Heavenly Empire",
+        "youtube_id": "iyXTDv4kzkc",
+        "start": "35:10",
+        "start_s": 2110,
+        "confirmed": true
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "p2-listen",
+      "title": "Tongues, then listen",
+      "why": "He teaches that we pray but rarely stop to hear what was said. Talk first, then listen for the interpretation. If you don’t pray in tongues, quiet prayer in your own words works too.",
+      "sources": [
+        {
+          "youtube_id": "e0CSbUnYmtw"
+        },
+        {
+          "youtube_id": "wsW7PC8ueF8"
+        }
+      ],
+      "short": {
+        "minutes": 5,
+        "steps": [
+          {
+            "text": "Sit somewhere quiet. Breathe slowly.",
+            "timer": "0:30"
+          },
+          {
+            "text": "Choose a simple goal, even just “I want to know you more.”",
+            "timer": "0:30"
+          },
+          {
+            "text": "Pray in tongues, or quietly in your own words.",
+            "timer": "2:00",
+            "phase": "talk"
+          },
+          {
+            "text": "Stop. Sit in silence and listen for what was just said.",
+            "timer": "1:30",
+            "phase": "listen"
+          },
+          {
+            "text": "Write down a word or phrase, even if nothing seemed to come.",
+            "timer": "0:30"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 25,
+        "steps": [
+          {
+            "text": "Sit somewhere private with your journal.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Name your goal. He says to have one: intimacy, clarity, compassion, truth.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Pray in tongues, or in your own words. Let it come from within, not from effort.",
+            "timer": "10:00",
+            "phase": "talk"
+          },
+          {
+            "text": "Get quiet. Ask: “What was I just saying?” Then wait.",
+            "timer": "10:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Write what came. Thoughts, pictures, a feeling, a sentence.",
+            "timer": "2:00"
+          },
+          {
+            "text": "Ask of it: does this sound like love? Hold it lightly; you don’t have to act on it today.",
+            "timer": "1:00"
+          }
+        ]
+      },
+      "what_came": "What did I say, and what did I hear when I stopped to listen?",
+      "quote": {
+        "text": "If you get into the practice of not just praying in tongues but listening for the interpretation, you’ll unlock a bunch.",
+        "video_title": "Secrets of the Prophetic",
+        "youtube_id": "e0CSbUnYmtw",
+        "start": "30:03",
+        "start_s": 1803,
+        "confirmed": true
+      },
+      "safety": "Go gently, and stop whenever you like. Don’t make big life decisions from one sitting. If hearing things in prayer ever feels frightening or distressing, talk to someone you trust or a doctor."
+    },
+    {
+      "id": "p2-discern",
+      "title": "Discern: soul or spirit",
+      "why": "You pick up a lot from people and places. He teaches to ask what’s behind it before you react. This is noticing, not judging anyone.",
+      "sources": [
+        {
+          "youtube_id": "e0CSbUnYmtw"
+        },
+        {
+          "youtube_id": "pthfZ2wWynE"
+        },
+        {
+          "youtube_id": "j_3iGbasJXA"
+        }
+      ],
+      "short": {
+        "minutes": 5,
+        "steps": [
+          {
+            "text": "Recall one moment today when you picked up something from a person or place: a mood, a heaviness, a lift.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Describe it in a few words. Where did you feel it?",
+            "timer": "1:00"
+          },
+          {
+            "text": "Ask Holy Spirit: “Whose is this? Mine, theirs, or something else?” Listen.",
+            "timer": "1:30",
+            "phase": "listen"
+          },
+          {
+            "text": "Ask: “Was that their soul, their filters or fear, or was it spirit?” Listen.",
+            "timer": "1:00",
+            "phase": "listen"
+          },
+          {
+            "text": "If it isn’t yours, breathe out slowly and let it go.",
+            "timer": "0:30"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 20,
+        "steps": [
+          {
+            "text": "Sit with your journal. Breathe until you feel settled.",
+            "timer": "1:00"
+          },
+          {
+            "text": "List two or three moments from the past few days when you picked something up from someone or somewhere.",
+            "timer": "4:00"
+          },
+          {
+            "text": "For each one, ask: “Whose is this?” Listen and note what comes.",
+            "timer": "5:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Pick one. Ask: “What was behind it? Their soul, their fear, a filter, or spirit?” Write without judging them.",
+            "timer": "5:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Turn it around gently: what signal was I sending out in that moment?",
+            "timer": "3:00"
+          },
+          {
+            "text": "Release what isn’t yours. If it’s a burden you want to carry in prayer, try “Carry someone in prayer.”",
+            "timer": "2:00"
+          }
+        ]
+      },
+      "what_came": "What did I pick up, and whose was it?",
+      "quote": {
+        "text": "Is this just them and their soul? Is this their filters? Are they afraid?",
+        "video_title": "Secrets of the Prophetic",
+        "youtube_id": "e0CSbUnYmtw",
+        "start": "12:01",
+        "start_s": 721,
+        "confirmed": true
+      },
+      "safety": "Keep what you notice to yourself; this isn’t for confronting or labeling anyone. If you often feel flooded by other people’s feelings, it’s worth talking to someone you trust or a professional."
+    },
+    {
+      "id": "p2-word",
+      "title": "A word to build someone up",
+      "why": "He teaches that prophecy is a message meant to build others up, and that many words exist to show people God cares. Keep it simple: kind, encouraging, and never telling someone what will happen or what they should do.",
+      "sources": [
+        {
+          "youtube_id": "pthfZ2wWynE"
+        },
+        {
+          "youtube_id": "wsW7PC8ueF8"
+        }
+      ],
+      "short": {
+        "minutes": 5,
+        "steps": [
+          {
+            "text": "Think of one person who could use encouragement.",
+            "timer": "0:30"
+          },
+          {
+            "text": "Ask Holy Spirit: “How do you feel about them?” Listen.",
+            "timer": "2:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Write one kind, encouraging sentence for them.",
+            "timer": "1:30"
+          },
+          {
+            "text": "Check it: is it kind? Is it free of predictions and instructions? Is it in your own voice?",
+            "timer": "0:30"
+          },
+          {
+            "text": "Send it if it feels right, or simply keep it and pray it over them.",
+            "timer": "0:30"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 20,
+        "steps": [
+          {
+            "text": "Sit quietly and think of one or two people near you.",
+            "timer": "2:00"
+          },
+          {
+            "text": "For each, ask: “How do you see them? What do they need to hear?” Listen.",
+            "timer": "6:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Write a short note for one of them: what you value in them, and that they’re cared for.",
+            "timer": "6:00"
+          },
+          {
+            "text": "Read it back. Remove anything that predicts the future or tells them what to do.",
+            "timer": "3:00"
+          },
+          {
+            "text": "Decide how to share it: a text, a card, a quiet word. Or keep it and pray it over them.",
+            "timer": "3:00"
+          }
+        ]
+      },
+      "what_came": "Who came to mind, and what did I want them to know?",
+      "quote": {
+        "text": "A lot of word of knowledge in prophecy is used to give people who think that God doesn’t care about them proof that God actually does.",
+        "video_title": "The Gifts of the Spirit",
+        "youtube_id": "pthfZ2wWynE",
+        "start": "19:04",
+        "start_s": 1144,
+        "confirmed": true
+      },
+      "safety": "Never say “God told me you should…” or predict what will happen. Plain words like “I was thinking of you, and I want you to know…” are enough. If they don’t want it, that’s okay."
+    },
+    {
+      "id": "p2-carry",
+      "title": "Carry someone in prayer",
+      "why": "In Hapi, he teaches, someone else’s issues start to feel like yours. Bring a person or place you carry a burden for, and pray for them.",
+      "sources": [
+        {
+          "youtube_id": "hSkri1NjMeA"
+        },
+        {
+          "youtube_id": "wsW7PC8ueF8"
+        }
+      ],
+      "short": {
+        "minutes": 5,
+        "steps": [
+          {
+            "text": "Name one person or place you feel a burden for.",
+            "timer": "0:30"
+          },
+          {
+            "text": "Tell the Father honestly what you feel for them.",
+            "timer": "1:30",
+            "phase": "talk"
+          },
+          {
+            "text": "Pray for them, in tongues or in your own words.",
+            "timer": "1:30",
+            "phase": "talk"
+          },
+          {
+            "text": "Be quiet and listen. Is there anything for you to do?",
+            "timer": "1:30",
+            "phase": "listen"
+          },
+          {
+            "text": "Say thank you. You don’t have to carry it alone."
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 25,
+        "steps": [
+          {
+            "text": "Sit somewhere quiet with your journal.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Name the person or place. Write what you know about what they’re facing.",
+            "timer": "4:00"
+          },
+          {
+            "text": "Tell the Father how it makes you feel. Anger, grief and care are all welcome.",
+            "timer": "5:00",
+            "phase": "talk"
+          },
+          {
+            "text": "Pray for them, in tongues or in your own words. He says tongues is what you pray when you don’t know what to pray.",
+            "timer": "8:00",
+            "phase": "talk"
+          },
+          {
+            "text": "Listen. Ask: “How can I stand with them?”",
+            "timer": "5:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Write one small, practical step, if one came. A call, a meal, showing up.",
+            "timer": "2:00"
+          }
+        ]
+      },
+      "what_came": "Who am I carrying, and what came when I listened?",
+      "quote": {
+        "text": "Tongues is what you pray when you don’t know what to pray.",
+        "video_title": "How to Pray in Tongues & The Benefits of Speaking in Tongues",
+        "youtube_id": "wsW7PC8ueF8",
+        "start": "15:58",
+        "start_s": 958,
+        "confirmed": true
+      },
+      "safety": "Carrying someone in prayer doesn’t mean fixing them or taking on their pain. If someone is in danger, contact local emergency services or practical help first."
+    }
+  ],
+  "ready_when": [
+    {
+      "text": "Someone else’s burden starts to feel like yours.",
+      "from": {
+        "text": "You love your neighbor to the point where you’re able to fight for your neighbor, that your neighbor’s issues become your issues.",
+        "video_title": "Kemetic Tuesday - 4 Sons of Heru & the Stages of Sonship",
+        "youtube_id": "hSkri1NjMeA",
+        "start": "3:08",
+        "start_s": 188,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "You use what you’ve been given to help someone else, not just yourself.",
+      "from": {
+        "text": "We’re benefiting each other. We get to benefit from each other’s graces.",
+        "video_title": "The Gifts of the Spirit",
+        "youtube_id": "pthfZ2wWynE",
+        "start": "18:05",
+        "start_s": 1085,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "You pause to ask what’s behind what you’re seeing before you react.",
+      "from": {
+        "text": "I want you to discern always. Don’t pick a favorite.",
+        "video_title": "Secrets of the Prophetic",
+        "youtube_id": "e0CSbUnYmtw",
+        "start": "15:03",
+        "start_s": 903,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "After you pray, you also stop and listen.",
+      "from": {
+        "text": "After I’ve gotten my talking done, now it’s time to listen.",
+        "video_title": "How to Pray in Tongues & The Benefits of Speaking in Tongues",
+        "youtube_id": "wsW7PC8ueF8",
+        "start": "17:07",
+        "start_s": 1027,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "You’re slower to give up on people.",
+      "from": {
+        "text": "Gives you grace for other people so that you don’t give up on people.",
+        "video_title": "The Gifts of the Spirit",
+        "youtube_id": "pthfZ2wWynE",
+        "start": "22:01",
+        "start_s": 1321,
+        "confirmed": true
+      }
+    }
+  ],
+  "journal_prompts": [
+    "Whose struggle has started to feel like my own?",
+    "Where could I speak up or stand with someone this week?",
+    "What did I pick up from someone today, and was it mine?",
+    "Who could use a kind word from me, and what would I say?"
+  ],
+  "safety": "Go gently. You can stop at any step, and you don’t have to carry anyone’s burden alone. Reaching out to someone you trust is always allowed.",
+  "page": {
+    "kicker": "Stage 2",
+    "layout": [
+      "practices",
+      "cards",
+      "ready",
+      "journal"
+    ],
+    "sections": {
+      "practices": {
+        "heading": "Practice",
+        "lead": "Four practices for turning love outward. Pick one, choose short or deeper, and begin. Go gently: you can stop at any step.",
+        "short": "Short · about {m} min",
+        "deeper": "Deeper · about {m} min",
+        "begin": "Begin",
+        "length_label": "Length"
+      },
+      "cards": {
+        "heading": "The teaching",
+        "lead": "Six short cards, each with his own words and the moment in the video they come from."
+      },
+      "ready": {
+        "heading": "You’ll know you’re ready when…",
+        "lead": "Not a test. Tick what feels true. Stage 3 (Duamutef) is next."
+      },
+      "journal": {
+        "heading": "Your journal"
+      }
+    }
+  }
+}
