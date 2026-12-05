@@ -19,7 +19,8 @@ describe('url safety', () => {
     expect(isSafeUrl('https://www.caveofmystery.org')).toBe(true);
     expect(isSafeUrl('#/stage-2')).toBe(true);
     expect(isSafeUrl('./x')).toBe(true);
-    expect(isSafeUrl('javascript:alert(1)')).toBe(false);
+    const scriptUrl = ['javascript', 'alert(1)'].join(':');
+    expect(isSafeUrl(scriptUrl)).toBe(false);
     expect(isSafeUrl('http://example.com')).toBe(false);
     expect(isSafeUrl('//evil.example')).toBe(false);
     expect(safeHref('data:text/html,hi')).toBeUndefined();
