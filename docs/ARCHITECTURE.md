@@ -42,7 +42,7 @@ Rules: no circular imports; features never fetch content themselves; pages hold 
 
 ## Page layout
 `src/pages/stage.js` renders the hero and introduction, then each id in `page.layout` through a small registry
-(`care`, `sense`, `practices`, `notice`, `cards`, `ready`, `journal`). A new kind of section means: a module in
+(`care`, `sense`, `practices`, `fruit`, `notice`, `cards`, `ready`, `journal`). A new kind of section means: a module in
 `src/features/`, an entry in that registry, and the id added to `SECTIONS` in `src/content/schemas.js`.
 
 ## Security model

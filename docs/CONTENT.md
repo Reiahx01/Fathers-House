@@ -31,8 +31,8 @@ All visible words live in `content/`. Code never contains copy.
 `npm run validate` reports every problem with its path, e.g. `stage-0.practices[1].short.steps[2].timer: does not match …`.
 
 ## Stage page layout
-`page.layout` lists the sections to show, in order. Allowed ids: `care`, `sense`, `practices`, `notice`, `cards`, `ready`, `journal`.
+`page.layout` lists the sections to show, in order. Allowed ids: `care`, `sense`, `practices`, `fruit`, `notice`, `cards`, `ready`, `journal`.
 - `care` needs the stage's `care` object: `{ "title", "text", "help": ["…"] }` (crisis lines).
-- `sense` needs `page.sense_options`; `notice` needs `page.notice_items`.
+- `sense` needs `page.sense_options`; `notice` needs `page.notice_items`; `fruit` needs `page.fruit` (`items` and `states`, each `{ id, label }`).
 - Every section except `care` needs its headings in `page.sections.<id>`.
 - A practice may have a `safety` line: it's shown above the steps and at the foot of the session in place of the stage's own line.
