@@ -156,7 +156,7 @@ export function WorkDialog({ req, onClose, onSave }: Props) {
                     <b>{t('work_aim')}:</b> {req.aim}
                   </p>
                 ) : null}
-                <p className="quote quote-md">
+                <p className="m-quote">
                   <Rich nodes={work.focus} />
                 </p>
                 <Minutes options={TONGUES_MIN} value={tMin} onChange={(n) => { setTMin(n); setTimeUp(false); }} />
@@ -165,7 +165,7 @@ export function WorkDialog({ req, onClose, onSave }: Props) {
             ) : null}
             {step === 2 ? (
               <>
-                <p className="quote quote-md">
+                <p className="m-quote">
                   <Rich nodes={work.ask} />
                 </p>
                 <p>
