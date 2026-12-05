@@ -3,7 +3,7 @@
  * If the browser has no speech voice, only the written respelling shows.
  */
 
-import { createContext, useContext, useEffect, useState } from 'react';
+import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { useLabel } from './MembersContext';
 
 export interface SayEntry {
@@ -15,32 +15,57 @@ export interface SayEntry {
 export const SayContext = createContext<Record<string, SayEntry> | null>(null);
 export const useSayFor = (title: string): SayEntry | undefined => useContext(SayContext)?.[title];
 
-type Synth = { speak(u: unknown): void; cancel(): void; speaking: boolean };
-type UtterCtor = new (text: string) => { rate: number; lang: string; onend: (() => void) | null; onerror: (() => void) | null };
+type UtterCtor = new (text: string) => { rate: number; lang: string; voice?: unknown; onend: (() => void) | null; onerror: (() => void) | null };
+
+type Voice = { lang: string; name: string; localService?: boolean };
+type Synth = { speak(u: unknown): void; cancel(): void; speaking: boolean; getVoices?: () => Voice[] };
 
 function speech(): { synth: Synth; Utter: UtterCtor } | null {
   const g = globalThis as unknown as { speechSynthesis?: Synth; SpeechSynthesisUtterance?: UtterCtor };
   return g.speechSynthesis && g.SpeechSynthesisUtterance ? { synth: g.speechSynthesis, Utter: g.SpeechSynthesisUtterance } : null;
 }
 
+/** An English voice, preferring one that runs on the device (it starts faster and works offline). */
+function englishVoice(synth: Synth): Voice | undefined {
+  const all = synth.getVoices?.() ?? [];
+  const en = all.filter((v) => /^en(-|_|$)/i.test(v.lang));
+  return en.find((v) => v.localService && /en-us/i.test(v.lang)) ?? en.find((v) => /en-us/i.test(v.lang)) ?? en[0];
+}
+
 export function SpeakButton({ term, say }: { term: string; say: SayEntry }) {
   const t = useLabel();
   const [playing, setPlaying] = useState(false);
   const sp = speech();
-  useEffect(() => () => sp?.synth.cancel(), [sp]);
+  // Hold the utterance so the browser can't drop it mid-word (a known Chrome quirk).
+  const current = useRef<unknown>(null);
+  // Stop speaking only when this button leaves the page, never on re-render.
+  useEffect(
+    () => () => {
+      if (current.current) speech()?.synth.cancel();
+    },
+    [],
+  );
   const toggle = () => {
     if (!sp) return;
     if (playing) {
       sp.synth.cancel();
+      current.current = null;
       setPlaying(false);
       return;
     }
-    sp.synth.cancel();
+    if (sp.synth.speaking) sp.synth.cancel();
     const u = new sp.Utter(say.speak);
     u.rate = 0.8;
     u.lang = 'en-US';
-    u.onend = () => setPlaying(false);
-    u.onerror = () => setPlaying(false);
+    const voice = englishVoice(sp.synth);
+    if (voice) u.voice = voice;
+    const done = () => {
+      if (current.current === u) current.current = null;
+      setPlaying(false);
+    };
+    u.onend = done;
+    u.onerror = done;
+    current.current = u;
     setPlaying(true);
     sp.synth.speak(u);
   };
