@@ -1,0 +1,80 @@
+{
+  "version": "0.2.0",
+  "site_name": "Father's House",
+  "teacher": "Nelson J. Castille",
+  "ui": {
+    "session": {
+      "begin": "Begin",
+      "next": "Next",
+      "back": "Back",
+      "pause": "Pause",
+      "resume": "Resume",
+      "skip_timer": "Skip timer",
+      "end": "End session",
+      "end_confirm": "End now? What you’ve done still counts.",
+      "end_yes": "End",
+      "end_no": "Keep going",
+      "timer_done": "Time. Take your time coming back.",
+      "what_came_title": "What came?",
+      "what_came_placeholder": "Anything at all, even “nothing yet.”",
+      "save_entry": "Save to journal",
+      "skip_entry": "Not now",
+      "offer_deeper": "Want to stay longer? Try the deeper version.",
+      "phase_talk": "Talk",
+      "phase_listen": "Listen",
+      "tone_toggle": "End-of-timer tone",
+      "step_count": "Step {i} of {n}",
+      "start_timer": "Start timer",
+      "finish": "Finish",
+      "tone_label": "End-of-timer tone"
+    },
+    "journal": {
+      "title": "Your journal",
+      "search": "Search your journal",
+      "filter_all": "All stages",
+      "no_results": "Nothing matches that.",
+      "private": "Your journal never leaves this device.",
+      "delete": "Delete entry",
+      "delete_confirm": "Delete this entry? This can’t be undone.",
+      "edit": "Edit",
+      "saved": "Saved.",
+      "prompts_label": "Pick a prompt",
+      "write_label": "Write in your journal",
+      "placeholder": "Anything at all, even “nothing yet.”",
+      "save": "Save to journal",
+      "download": "Download my journal",
+      "blocked": "Your browser blocked saving, so this entry will be lost when you close the page.",
+      "empty": "Your journal is empty. After a practice, “What came?” will land here.",
+      "source_label": "Journal",
+      "export_title": "Father's House journal",
+      "export_filename": "fathers-house-journal.txt"
+    },
+    "video": {
+      "watch": "▶ Watch from",
+      "hide": "Hide video",
+      "frame_title": "Nelson J. Castille teaching video"
+    },
+    "glossary": {
+      "close": "Close",
+      "bridge_church": "If you grew up in church",
+      "bridge_other_path": "If you come from another path"
+    },
+    "footer": "Based on Nelson J. Castille’s public teachings · Not an official Cave of Mystery site · Not medical or mental-health advice",
+    "storage_note": "Your journal, practice days and choices stay in this browser only."
+  },
+  "about": {
+    "not_official": "Based on his public teachings; not an official Cave of Mystery site.",
+    "how_made": "Every card, practice and quote comes from one of his public YouTube videos, and links to the moment it’s from. Quotes are his exact words. The short explanations around them are ours.",
+    "safety": "This site shares spiritual teaching. It isn’t medical or mental-health advice, and it doesn’t replace a doctor, counselor or therapist. Please keep taking care of your body and mind in the usual ways. If you’re struggling: in the US call or text 988; elsewhere see findahelpline.com.",
+    "links": [
+      {
+        "label": "caveofmystery.org",
+        "url": "https://www.caveofmystery.org"
+      },
+      {
+        "label": "YouTube: @caveofmystery",
+        "url": "https://www.youtube.com/@caveofmystery"
+      }
+    ]
+  }
+}
