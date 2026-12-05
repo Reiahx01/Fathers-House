@@ -1,0 +1,59 @@
+# Sync the repo from an uploaded zip.
+# The maintainer has no git on their PC, so updates arrive as one file, _incoming/site.zip, uploaded
+# through github.com. This job replaces the tree with the zip's contents (a full copy of the site),
+# keeps .git and the workflow files (GitHub doesn't let this token change workflows), creates the
+# lockfile if there isn't one, commits, and then starts CI on the new commit.
+name: Sync from upload
+
+on:
+  push:
+    paths:
+      - '_incoming/site.zip'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Replace the tree with the zip
+        run: |
+          set -euo pipefail
+          test -f _incoming/site.zip
+          rm -rf /tmp/site && mkdir -p /tmp/site
+          unzip -q _incoming/site.zip -d /tmp/site
+          test -f /tmp/site/package.json || { echo "zip is not a full site (no package.json)"; exit 1; }
+          if [ -d /tmp/site/.github/workflows ]; then rm -rf /tmp/site/.github/workflows; fi
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github -exec rm -rf {} +
+          find .github -mindepth 1 -maxdepth 1 ! -name workflows -exec rm -rf {} +
+          cp -a /tmp/site/. ./
+      - name: Create the lockfile if missing
+        run: |
+          if [ ! -f package-lock.json ]; then npm install --package-lock-only --ignore-scripts --no-audit --no-fund; fi
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "Sync site from uploaded zip" -m "Uploaded by ${{ github.actor }} in ${{ github.sha }}."
+          git push
+      - name: Run CI on the synced commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ci.yml --ref "${GITHUB_REF_NAME}"
