@@ -34,10 +34,24 @@ function slugOf(path: string): string {
   return path.replace(/^.*\/(stage-\d+)\.json$/, '$1');
 }
 
+const focusLoaders = import.meta.glob<unknown>('../../content/focus/*.json', { import: 'default' });
+
+/** "../../content/focus/tongues.json" -> "tongues" */
+function focusSlugOf(path: string): string {
+  return path.replace(/^.*\/([a-z0-9-]+)\.json$/, '$1');
+}
+
 const loaderBySlug = new Map(Object.entries(stageLoaders).map(([path, load]) => [slugOf(path), load]));
+const focusLoaderBySlug = new Map(Object.entries(focusLoaders).map(([path, load]) => [focusSlugOf(path), load]));
 
 /** Stage ids that have a content file, in order: ["stage-0", "stage-1", …] */
 export const STAGE_SLUGS: readonly string[] = [...loaderBySlug.keys()].sort((a, b) => Number(a.slice(6)) - Number(b.slice(6)));
+
+/** Focus pages beside the path (same parts as a stage): ["tongues"]. Routed at "#/<slug>". */
+export const FOCUS_SLUGS: readonly string[] = [...focusLoaderBySlug.keys()].sort();
+
+/** Every routable content page. */
+export const PAGE_SLUGS: readonly string[] = [...STAGE_SLUGS, ...FOCUS_SLUGS];
 
 export interface SharedContent {
   site: Site;
@@ -45,6 +59,7 @@ export interface SharedContent {
   sources: PublicSource[];
   allowlist: Allowlist;
   stageSlugs: readonly string[];
+  pageSlugs: readonly string[];
 }
 
 /** Validate the site-wide files. Throws ContentError. */
@@ -55,13 +70,13 @@ export function loadShared(raw: { site: unknown; glossary: unknown; sources: unk
   const allowlist = createAllowlist(sources);
   const unlisted = findUnlisted(glossary, allowlist);
   if (unlisted.length) throw new ContentError('glossary references videos that are not on the public allowlist', unlisted);
-  return { site, glossary, sources, allowlist, stageSlugs: STAGE_SLUGS };
+  return { site, glossary, sources, allowlist, stageSlugs: STAGE_SLUGS, pageSlugs: PAGE_SLUGS };
 }
 
 /** Check one stage's raw JSON. Throws ContentError. */
 export function checkStage(slug: string, raw: unknown, allowlist: Allowlist): Stage {
   const stage = assertValid<Stage>(slug, raw, schemas.stage);
-  const problems = checkStageRules(slug, stage);
+  const problems = checkStageRules(slug, stage, FOCUS_SLUGS.includes(slug) || !slug.startsWith('stage-') ? 'focus' : 'stage');
   if (problems.length) throw new ContentError(`${slug} breaks content rules`, problems);
   const unlisted = findUnlisted(stage, allowlist);
   if (unlisted.length) throw new ContentError(`${slug} references videos that are not on the public allowlist`, unlisted);
@@ -70,7 +85,7 @@ export function checkStage(slug: string, raw: unknown, allowlist: Allowlist): St
 
 /** Load (lazily) and check one stage. */
 export async function loadStage(slug: string, allowlist: Allowlist): Promise<Stage> {
-  const load = loaderBySlug.get(slug);
+  const load = loaderBySlug.get(slug) ?? focusLoaderBySlug.get(slug);
   if (!load) throw new ContentError(`Unknown stage "${slug}"`);
   return checkStage(slug, await load(), allowlist);
 }

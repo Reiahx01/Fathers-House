@@ -25,6 +25,17 @@ export function StageNav({ current }: { current: string }) {
             )}
           </li>
         ))}
+        {(nav.extras ?? []).map((x) => (
+          <li key={x.slug} className="nav-extra">
+            {x.slug === current ? (
+              <span className="here" aria-current="page">
+                {x.label}
+              </span>
+            ) : (
+              <a href={hrefFor(x.slug)}>{x.label}</a>
+            )}
+          </li>
+        ))}
       </ol>
     </nav>
   );

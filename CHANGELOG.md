@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.0 — 2026-12-05
+- **New public page: Tongues & interpretation** (`#/tongues`), linked from the path menu on every stage and from Stage 2.
+  Receiving the gift (intimacy, not technique), letting it grow, aiming it, interpretation as the other half, asking for
+  interpretation too, and talk-then-listen. Eight teaching cards, three guided practices (Ask to receive, Tongues with a
+  goal, Listen for the interpretation), signs it's growing, a journal and a care note. Public videos only; all 18 quotes
+  checked word for word against the captions, with start times.
+- Content can now include focus pages beside the path (`content/focus/*.json`): same parts and checks as a stage.
+- The top bar no longer shows the "Preview" label.
+
 ## 0.8.0 — 2026-12-05
 - **Members: six study wings**, each a master note shown one section per page (`#/members/<wing>/<n>`, so Back works):
   The Energies, The Four Sons of Heru, Herbs & Plants, Crystals & Stones, Fabrics & Garments, Diet, Energy & Purple

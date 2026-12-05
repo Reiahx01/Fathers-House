@@ -18,11 +18,16 @@ export function collectQuotes(value: unknown, path = '$', out: { path: string; q
 }
 
 /** Problems with a stage file; empty means fine. `name` is the file name without .json. */
-export function checkStageRules(name: string, stage: Stage): string[] {
+export function checkStageRules(name: string, stage: Stage, kind: 'stage' | 'focus' = 'stage'): string[] {
   const problems: string[] = [];
-  const m = /^stage-(\d)$/.exec(name);
-  if (!m) problems.push(`${name}: file must be named stage-N.json`);
-  else if (Number(m[1]) !== stage.n) problems.push(`${name}: "n" is ${stage.n} but the file says stage ${m[1]}`);
+  if (kind === 'stage') {
+    const m = /^stage-(\d)$/.exec(name);
+    if (!m) problems.push(`${name}: file must be named stage-N.json`);
+    else if (Number(m[1]) !== stage.n) problems.push(`${name}: "n" is ${stage.n} but the file says stage ${m[1]}`);
+  } else {
+    if (/^stage-/.test(name)) problems.push(`${name}: focus pages can't be named like a stage`);
+    if (name !== stage.slug) problems.push(`${name}: "slug" is "${stage.slug}" but the file is ${name}.json`);
+  }
 
   const layout = stage.page.layout;
   if (new Set(layout).size !== layout.length) problems.push(`${name}: a section appears twice in page.layout`);

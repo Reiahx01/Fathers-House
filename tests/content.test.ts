@@ -3,7 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { checkStage, loadShared, STAGE_SLUGS } from '../src/content/load';
+import { checkStage, FOCUS_SLUGS, loadShared, STAGE_SLUGS } from '../src/content/load';
 import { collectQuotes } from '../src/content/rules';
 import { parseClock } from '../src/core/format';
 import type { Stage } from '../src/content/types';
@@ -13,6 +13,8 @@ const root = process.cwd();
 const readJson = (rel: string): unknown => JSON.parse(readFileSync(join(root, rel), 'utf8'));
 const shared = loadShared();
 const stageFiles = readdirSync(join(root, 'content/stages')).filter((f) => f.endsWith('.json'));
+const focusFiles = readdirSync(join(root, 'content/focus')).filter((f) => f.endsWith('.json'));
+const contentFiles = [...stageFiles.map((f) => `stages/${f}`), ...focusFiles.map((f) => `focus/${f}`)];
 
 describe('shared content', () => {
   it('site, glossary and allowlist are valid', () => {
@@ -28,11 +30,16 @@ describe('shared content', () => {
     const navSlugs = shared.site.ui.nav.stages.map((s) => s.slug);
     for (const slug of STAGE_SLUGS) expect(navSlugs).toContain(slug);
   });
+  it('every focus page is discovered and linked from the menu', () => {
+    expect(FOCUS_SLUGS).toEqual(focusFiles.map((f) => f.replace('.json', '')).sort());
+    const extras = (shared.site.ui.nav.extras ?? []).map((s) => s.slug);
+    for (const slug of FOCUS_SLUGS) expect(extras).toContain(slug);
+  });
 });
 
-describe.each(stageFiles)('%s', (file) => {
-  const slug = file.replace('.json', '');
-  const raw = readJson(`content/stages/${file}`);
+describe.each(contentFiles)('%s', (file) => {
+  const slug = file.replace(/^.*\//, '').replace('.json', '');
+  const raw = readJson(`content/${file}`);
 
   it('passes schema, rules and the public-source allowlist', () => {
     expect(() => checkStage(slug, raw, shared.allowlist)).not.toThrow();

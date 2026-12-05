@@ -76,6 +76,12 @@
           "slug": "stage-4",
           "label": "4 · Qebehsenuef"
         }
+      ],
+      "extras": [
+        {
+          "slug": "tongues",
+          "label": "🗣️ Tongues & interpretation"
+        }
       ]
     },
     "care": {

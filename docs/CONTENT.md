@@ -43,3 +43,6 @@ All visible words live in `content/`. Code never contains copy.
 
 ## Checking your change
 `npm test` reports every problem with its path, e.g. `stage-0.practices[1].short.steps[2].timer: does not match …`.
+
+## Focus pages
+`content/focus/<slug>.json` is a page beside the path, routed at `#/<slug>`. It uses the same schema and checks as a stage (the file name must match `slug`, and it can't be named like a stage). List it in `site.json` under `ui.nav.extras` so it shows in the path menu.

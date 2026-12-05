@@ -234,7 +234,7 @@ export interface SiteUi {
   glossary: { close: string; bridge_church: string; bridge_other_path: string };
   footer: string;
   storage_note: string;
-  nav: { label: string; soon: string; stages: NavStage[] };
+  nav: { label: string; soon: string; stages: NavStage[]; extras?: NavStage[] };
   care: { help_label: string };
   practice_note_label: string;
 }

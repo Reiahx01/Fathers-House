@@ -20,6 +20,9 @@ The four stages after the doorway follow his teaching on the four Sons of Heru.
 | [3 · Duamutef](https://reiahx01.github.io/Fathers-House/#/stage-3) | Energy, creativity and seeing: following the presence back to the Person. |
 | [4 · Qebehsenuef](https://reiahx01.github.io/Fathers-House/#/stage-4) | Purity and dwelling above: living from heavenly places, not visiting them. |
 
+## Tongues & interpretation
+A page beside the path, [Tongues & interpretation](https://reiahx01.github.io/Fathers-House/#/tongues), on receiving the gift of tongues and hearing what it says: his teaching on asking for it, letting it grow, praying with a goal, and listening for the interpretation, with three guided practices.
+
 ## What to expect
 - **His words, linked to the moment.** Every quote is exactly what he said, with a button to watch that part of the video. The short explanations around them are ours.
 - **Practices that fit your day.** Each one has a short version (about 5 minutes) and a deeper one, one step per screen, with gentle timers. You can stop at any step.

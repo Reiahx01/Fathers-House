@@ -130,3 +130,6 @@ textarea::placeholder { color: var(--dim); }
   border: 1px solid rgba(169, 196, 232, 0.45); color: var(--ink); text-decoration: none; font-size: 14px;
 }
 .members-btn:hover { border-color: var(--moon); background: var(--raise); }
+
+/* path menu: focus pages beside the stages */
+.stage-nav .nav-extra { margin-left: 6px; padding-left: 10px; border-left: 1px solid var(--line); }

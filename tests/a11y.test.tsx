@@ -8,7 +8,7 @@ import { cleanup, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import axe from 'axe-core';
 import { App } from '../src/app/App';
-import { STAGE_SLUGS } from '../src/content/load';
+import { PAGE_SLUGS } from '../src/content/load';
 import { hrefFor } from '../src/app/router';
 
 beforeAll(() => {
@@ -31,7 +31,7 @@ async function renderStage(slug: string) {
   return view;
 }
 
-describe.each(STAGE_SLUGS)('%s', (slug) => {
+describe.each(PAGE_SLUGS)('%s', (slug) => {
   it('has no detectable accessibility violations', async () => {
     const { container } = await renderStage(slug);
     const results = await axe.run(container, { rules: { 'color-contrast': { enabled: false }, 'target-size': { enabled: false } } });

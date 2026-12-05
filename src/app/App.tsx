@@ -41,8 +41,8 @@ function Root() {
 }
 
 function Shell() {
-  const { stageSlugs, site } = useApp();
-  const { route, navigations } = useRoute(stageSlugs);
+  const { pageSlugs, site } = useApp();
+  const { route, navigations } = useRoute(pageSlugs);
   const mainRef = useRef<HTMLElement>(null);
   return (
     <>
