@@ -1,16 +1,21 @@
-/** Composes a stage page from feature modules. No content lives here. */
+/**
+ * Composes a stage page from feature modules, in the order listed in the stage's
+ * page.layout. No copy lives here: every word comes from content/.
+ */
 
 import { h } from '../core/dom.js';
 import { createGlossary } from '../features/glossary.js';
 import { createSession } from '../features/session.js';
 import { createJournalStore } from '../features/journal-store.js';
 import { quoteBlock } from '../features/quote.js';
+import { renderCare } from '../features/care.js';
 import { renderSense } from '../features/sense.js';
 import { renderPractices } from '../features/practices.js';
 import { renderNotice } from '../features/notice.js';
 import { renderCards } from '../features/cards.js';
 import { renderReady } from '../features/ready.js';
 import { renderJournal } from '../features/journal.js';
+import { renderStageNav } from '../features/stage-nav.js';
 import { localDateKey } from '../core/format.js';
 
 function hero(ctx) {
@@ -21,13 +26,19 @@ function hero(ctx) {
     h('div', { class: 'orb', 'aria-hidden': 'true' }),
     h('p', { class: 'kicker' }, stage.page.kicker),
     h('h1', {}, stage.name),
+    stage.subtitle ? h('p', { class: 'subtitle' }, stage.subtitle) : null,
     quoteBlock(stage.intro.his_words, ctx.video, { size: 'lg', teacher: site.teacher }).slice(0, 2),
   );
 }
 
 function guide(ctx) {
   const { stage } = ctx;
-  return h('section', { class: 'guide', 'aria-label': 'Introduction' }, stage.intro.guide.map((p) => h('p', {}, ctx.glossary.rich(p))), quoteBlock(stage.intro.heart_line, ctx.video));
+  return h(
+    'section',
+    { class: 'guide', 'aria-label': 'Introduction' },
+    stage.intro.guide.map((p) => h('p', {}, ctx.glossary.rich(p))),
+    stage.intro.heart_line ? quoteBlock(stage.intro.heart_line, ctx.video) : null,
+  );
 }
 
 function footer(ctx) {
@@ -51,13 +62,12 @@ function logPracticeDay(store) {
 
 /**
  * @param {HTMLElement} root
- * @param {{site, glossary, stage, allowlist, store}} data
+ * @param {{site, glossary, stage, allowlist, store, siteRoot, stageSlug}} data
  */
 export function renderStagePage(root, data) {
   const glossary = createGlossary(data.glossary, data.site.ui.glossary);
   const ctx = { ...data, glossary, video: { allowlist: data.allowlist, ui: data.site.ui.video } };
-  const journalStore = createJournalStore(data.store);
-  const journal = renderJournal(ctx, journalStore);
+  const journal = renderJournal(ctx, createJournalStore(data.store));
   const session = createSession(ctx, {
     onFinish: ({ practice, text }) => {
       logPracticeDay(data.store);
@@ -65,15 +75,23 @@ export function renderStagePage(root, data) {
     },
   });
 
+  /** Section id (from page.layout) → renderer. Add new sections here and in schemas.SECTIONS. */
+  const SECTIONS = {
+    care: () => renderCare(ctx),
+    sense: () => renderSense(ctx),
+    practices: () => renderPractices(ctx, session),
+    notice: () => renderNotice(ctx),
+    cards: () => renderCards(ctx),
+    ready: () => renderReady(ctx),
+    journal: () => journal.section,
+  };
+
+  document.documentElement.style.setProperty('--accent', `var(--stage-${data.stage.n})`);
   root.append(
+    renderStageNav(data.site.ui.nav, data.stageSlug, data.siteRoot),
     hero(ctx),
     guide(ctx),
-    renderSense(ctx),
-    renderPractices(ctx, session),
-    renderNotice(ctx),
-    renderCards(ctx),
-    renderReady(ctx),
-    journal.section,
+    ...data.stage.page.layout.map((id) => SECTIONS[id]()),
     footer(ctx),
   );
   document.title = `${data.stage.name} · ${data.site.site_name}`;
