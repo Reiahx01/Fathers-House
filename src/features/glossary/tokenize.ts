@@ -22,7 +22,7 @@ export function tokenize(text: string, entries: readonly GlossaryEntry[]): Segme
   for (const entry of entries) {
     for (const needle of entry.match ?? []) {
       let from = 0;
-      let found = -1;
+      let found: number;
       while ((found = text.indexOf(needle, from)) !== -1) {
         if (isBoundary(text, found - 1) && isBoundary(text, found + needle.length)) break;
         from = found + 1;
