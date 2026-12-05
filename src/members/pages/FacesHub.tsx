@@ -11,6 +11,7 @@ import { Rich, plain } from '../Rich';
 import { useLabel, useVault } from '../MembersContext';
 import { membersHref } from '../route';
 import { MemberNav, NoteLink, Sources } from '../parts';
+import { WorkButton, WorkPanel } from '../work/WorkPanel';
 
 /** Button positions (percent) on the wheel: Crowns on the inner circle, Echoes on the outer. */
 function spot(i: number, inner: boolean): [number, number] {
@@ -139,6 +140,9 @@ function TryOn() {
               <Rich nodes={f.key} />
             </p>
             <TimerButton key={i} ui={{ start: t('tryon_timer'), pause: t('tryon_pause') }} />
+            <WorkButton req={{ ctx: `face:${f.id}`, label: t('work_face_btn', { x: f.name }), intent: t('work_face_intent', { x: f.name }), aim: t('work_face_aim', { x: f.name }) }}>
+              {t('work_face_btn', { x: f.name })}
+            </WorkButton>
             <div className="row">
               <button className="ghost" type="button" onClick={() => setI(i - 1)} disabled={i === 0}>
                 {t('back')}
@@ -239,6 +243,12 @@ export function FacesHub() {
       </div>
       <Finder />
       <TryOn />
+      {f ? (
+        <WorkPanel
+          ctx={['face']}
+          starts={[{ req: { ctx: `face:${sel}`, label: t('work_face_btn', { x: f.name }), intent: t('work_face_intent', { x: f.name }), aim: t('work_face_aim', { x: f.name }) }, label: t('work_face_btn', { x: f.name }) }]}
+        />
+      ) : null}
       <MyOrder />
       <p className="m-foot">
         <NoteLink noteId="eight-faces">{t('read_note')}</NoteLink>

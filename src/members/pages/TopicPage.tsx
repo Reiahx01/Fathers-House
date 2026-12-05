@@ -7,10 +7,12 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { Section } from '../../components/Section';
 import { ToggleButton } from '../../components/ToggleButton';
 import { Rich, plain } from '../Rich';
-import { useLabel, useVault } from '../MembersContext';
+import { useLabel, useLabelList, useVault } from '../MembersContext';
 import { membersHref } from '../route';
 import { Accordion, Disagree, Flags, GlanceTable, Hero, Journal, MemberNav, NoteLink, Practices, Sources, Switch, useFilter } from '../parts';
 import { PresenceSize, PresenceFill, TrustTracker } from './extras';
+import { WorkPanel } from '../work/WorkPanel';
+import type { WorkRequest } from '../work/WorkContext';
 import type { TopicPageData } from '../types';
 
 export function FaceStrip({ current }: { current?: string }) {
@@ -132,6 +134,21 @@ function HealthyShadow({ page }: { page: TopicPageData }) {
   );
 }
 
+function TopicWork({ page, kind }: { page: TopicPageData; kind: 'face' | 'topic' }) {
+  const t = useLabel();
+  const people = useLabelList('trust_people');
+  let starts: { req: WorkRequest; label: string }[];
+  if (kind === 'face') {
+    const req = { ctx: `face:${page.id}`, label: t('work_face_btn', { x: page.name }), intent: t('work_face_intent', { x: page.name }), aim: t('work_face_aim', { x: page.name }) };
+    starts = [{ req, label: req.label }];
+  } else if (page.id === 'glory') {
+    starts = people.map((p) => ({ req: { ctx: 'glory', label: t('work_glory_btn', { x: p }), intent: t('work_glory_intent', { x: p }) }, label: t('work_glory_btn', { x: p }) }));
+  } else {
+    starts = [{ req: { ctx: page.id, label: t('work_ring_btn', { x: page.name.toLowerCase() }), intent: t('work_presence_intent', { x: '…' }) }, label: t('work_start') }];
+  }
+  return <WorkPanel starts={starts} ctx={[kind === 'face' ? `face:${page.id}` : page.id]} />;
+}
+
 export function TopicPage({ page, kind }: { page: TopicPageData; kind: 'face' | 'topic' }) {
   const t = useLabel();
   useEffect(() => {
@@ -151,6 +168,7 @@ export function TopicPage({ page, kind }: { page: TopicPageData; kind: 'face' | 
         </>
       ) : null}
       {page.id === 'glory' ? <TrustTracker /> : null}
+      <TopicWork page={page} kind={kind} />
       <Section heading={t('glance')}>
         <GlanceTable rows={page.glance} caption={t('glance')} />
       </Section>

@@ -86,6 +86,44 @@ export interface FacesHubData {
   sequence: string[];
 }
 
+export interface Titled {
+  title: string;
+  text: Rich;
+  src: SrcRef[];
+}
+
+export interface TonguesData {
+  key: Rich;
+  quote: Rich;
+  chips: string[];
+  what: Titled[];
+  receive: { n: string; title: string; text: Rich }[];
+  levels: { n: string; title: string; text: Rich; src: SrcRef[] }[];
+  organs: Titled[];
+  goals: string[];
+  dims: { group: string; name: string; text: Rich; src: SrcRef[] }[];
+  listen: Rich[];
+  listenSrc: SrcRef[];
+  watches: { time: string; name: string; text: Rich }[];
+  ministry: Titled[];
+  notneeded: Titled[];
+  kemet: Titled[];
+  disagree: [Rich, Rich, Rich][];
+  flags: Rich[];
+  safety: Rich;
+}
+
+/** The intend → tongues → interpret → release steps, shared by every "Put it to work" session. */
+export interface WorkData {
+  steps: { n: string; title: string; text: Rich; src: SrcRef[] }[];
+  focus: Rich;
+  ask: Rich;
+  listen: Rich;
+  alt: Rich;
+  altSrc: SrcRef[];
+  kinds: string[];
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -98,4 +136,6 @@ export interface MembersVault {
   anointing: AnointingData;
   pag: PagData;
   facesHub: FacesHubData;
+  tongues: TonguesData;
+  work: WorkData;
 }

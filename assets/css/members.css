@@ -79,7 +79,7 @@ a.primary { color: var(--moon-ink); }
 .m-linkcard:hover, .m-wing:hover { border-color: color-mix(in srgb, var(--accent) 60%, transparent); }
 
 /* home */
-.m-wings { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.m-wings { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
 @media (max-width: 600px) { .m-wings { grid-template-columns: 1fr; } }
 .m-wing { text-decoration: none; color: inherit; display: block; margin: 0; padding: 22px; }
 .m-wing-art { font-size: 44px; display: block; color: var(--moon); }
@@ -163,3 +163,33 @@ a.primary { color: var(--moon-ink); }
 .m-body blockquote { border-left: 3px solid var(--line); margin: 14px 0; padding: 2px 14px; }
 .m-body strong { color: var(--ink); }
 .m-body hr { border: 0; border-top: 1px solid var(--line); margin: 26px 0; }
+
+/* Put it to work: panel, buttons, dialog and log */
+.m-workpanel { border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+.m-worksteps { margin: 0 0 10px; padding-left: 22px; }
+.m-worksteps li { margin: 8px 0; color: var(--soft); }
+.m-worksteps b { color: var(--ink); }
+.m-workstarts { flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.m-workbtn { display: inline-flex; align-items: center; gap: 4px; }
+.chip.m-workbtn span[aria-hidden] { color: var(--accent); }
+.m-workalt { border-top: 1px solid var(--line); padding-top: 10px; }
+.m-worklabel { color: var(--ink) !important; margin: 10px 0 4px; }
+.m-worklog h3 { font-size: 18px; margin: 14px 0 6px; }
+.m-worklog ul { list-style: none; padding: 0; display: grid; gap: 8px; }
+.m-worklog li { margin: 0; }
+.m-work-intent { font-family: var(--serif); font-size: 18px; color: var(--ink) !important; }
+.m-work-aim { color: var(--ink) !important; }
+.m-work .sess-text { text-align: left; }
+.m-work-body label { display: block; color: var(--ink); margin: 12px 0 6px; font-weight: 600; }
+.m-work-h { font-size: 24px; margin: 0 0 8px; }
+.m-work-h:focus { outline: none; }
+.m-work-bar { list-style: none; display: flex; gap: 6px; padding: 0; margin: 8px 0 14px; font-size: 12px; }
+.m-work-bar li { flex: 1; text-align: center; padding: 6px 4px; border-radius: 999px; border: 1px solid var(--line); color: var(--dim); }
+.m-work-bar li.past { color: var(--soft); border-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+.m-work-bar li.now { color: var(--ink); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); }
+.m-work-min { margin: 12px 0 4px; justify-content: center; }
+.m-work-timer .clock { font-size: 34px; margin: 0; }
+.m-listen { border-left: 3px solid var(--accent); padding-left: 16px; }
+.m-steps li { margin: 8px 0; color: var(--soft); }
+.m-steps b { color: var(--ink); }
+@media (max-width: 520px) { .m-work-bar li { font-size: 0; padding: 4px; } .m-work-bar li.now { font-size: 12px; } }

@@ -37,6 +37,8 @@ For **Nelson's mentorship students** there's a password-protected members area. 
 It's a study library of his fuller teaching. The first wing covers:
 - **Presence · Anointing · Glory.** Three nested rings to explore, compared side by side, with his three-circle worksheet. There are pages for each one: a presence-size slider, a Seven Spirits picker, the priest → king → emperor ladder and a glory trust tracker.
 - **The Eight Faces.** A face wheel, a "which face do I need?" finder, a timed "try them on" walk through all eight, and a study page for each face (healthy and shadow, practices, journal, traditions, where the teachings disagree).
+- **Tongues & Interpretation.** The gift, its levels, what to aim it at, praying from a Spirit or a face, and listening for the interpretation.
+- **Put it to work.** A guided session on every page for acting on an intention the way he teaches it: speak it, pray in tongues with it in focus, be still and listen for the interpretation, then release it. Your sessions are saved on your device.
 - **The full master notes** behind these pages, with every source named and fact flags (⚠️) for study.
 
 **How it's protected:** the members content is stored only in encrypted form, and it unlocks in your own browser when you enter the password. The password isn't sent or saved anywhere, and the content is forgotten when you close the tab. Anything you write in the worksheets stays on your device. More wings will follow.

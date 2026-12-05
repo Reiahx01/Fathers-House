@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { isSealed, unseal, WrongPassword, type Sealed } from '../../src/members/crypto';
 import { parseMembersPath } from '../../src/members/route';
 import { parseHash } from '../../src/app/router';
+import { addEntry, parseLog, removeEntry } from '../../src/members/work/workLog';
 
 const b64 = (u: Uint8Array) => Buffer.from(u).toString('base64');
 
@@ -51,5 +52,18 @@ describe('members routes', () => {
     expect(parseMembersPath('notes/glory')).toEqual({ page: 'note', id: 'glory' });
     expect(parseMembersPath('faces/../x')).toEqual({ page: 'missing' });
     expect(parseMembersPath('nope')).toEqual({ page: 'missing' });
+  });
+});
+
+describe('saved sessions', () => {
+  const base = { ctx: 'presence', label: 'Place peace', intent: 'I put peace in my presence.', came: 'Quiet', kinds: ['A feeling'], release: 'Watch the office' };
+  it('adds newest first, removes by id, and survives junk in storage', () => {
+    let log = addEntry([], base, new Date('2026-12-05T10:00:00Z'), 'a');
+    log = addEntry(log, { ...base, label: 'Second' }, new Date('2026-12-05T11:00:00Z'), 'b');
+    expect(log.map((e) => e.id)).toEqual(['b', 'a']);
+    expect(removeEntry(log, 'b').map((e) => e.id)).toEqual(['a']);
+    expect(parseLog(JSON.parse(JSON.stringify(log)))).toEqual(log);
+    expect(parseLog('nope')).toEqual([]);
+    expect(parseLog([{ id: 'x' }, null, { ...log[0], at: 'not a date' }])).toEqual([]);
   });
 });

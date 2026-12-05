@@ -15,8 +15,9 @@ export function MembersHome() {
     { href: 'presence', emoji: v.topics.presence?.emoji ?? '✨', name: v.topics.presence?.name ?? 'Presence' },
     { href: 'anointing', emoji: '🫒', name: 'Anointing' },
     { href: 'glory', emoji: v.topics.glory?.emoji ?? '👑', name: v.topics.glory?.name ?? 'Glory' },
+    { href: 'tongues', emoji: '🗣️', name: 'Tongues' },
   ];
-  const noteIds = ['presence-anointing-glory', 'presence', 'anointing', 'glory', 'eight-faces', ...v.facesHub.crowns, ...v.facesHub.echoes];
+  const noteIds = ['presence-anointing-glory', 'presence', 'anointing', 'glory', 'tongues', 'how-to-pray-in-tongues', 'secrets-of-the-prophetic', 'eight-faces', ...v.facesHub.crowns, ...v.facesHub.echoes];
   return (
     <div className="m-page">
       <MemberNav />
@@ -42,6 +43,13 @@ export function MembersHome() {
             </span>
             <h3>{t('faces_card')}</h3>
             <p>{t('faces_card_text')}</p>
+          </a>
+          <a className="card m-wing m-wing-tongues" href={membersHref('tongues')}>
+            <span className="m-wing-art" aria-hidden="true">
+              🗣️
+            </span>
+            <h3>{t('tongues_card')}</h3>
+            <p>{t('tongues_card_text')}</p>
           </a>
         </div>
         <ul className="m-quick">

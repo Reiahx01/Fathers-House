@@ -23,7 +23,14 @@ const faces = Object.fromEntries(
 export const sampleVault: MembersVault = {
   v: 1,
   made: '2026-12-05',
-  ui: { trust_people: ['The Father', 'Mom', 'Yeshua'], trust_levels: ['Not yet', 'A little', 'Fully'] },
+  ui: {
+    trust_people: ['The Father', 'Mom', 'Yeshua'],
+    trust_levels: ['Not yet', 'A little', 'Fully'],
+    work_presence_btn: 'Place {x} in my presence',
+    work_presence_intent: 'I put {x} in my presence.',
+    work_next: 'Next',
+    work_save: 'Save and finish',
+  },
   notes: {
     lion: { title: 'The Lion (sample note)', toc: [[2, 'one', 'One']], body: [{ t: 'h2', id: 'one', c: ['One'] }, { t: 'p', c: ['Body text with ', { t: 'a', h: '@one', c: ['an anchor'] }, '.'] }] },
     'presence-anointing-glory': { title: 'Chart', toc: [], body: [{ t: 'p', c: ['Chart.'] }] },
@@ -48,6 +55,26 @@ export const sampleVault: MembersVault = {
     rings: [{ name: 'Presence', text: ['Outer.'] }, { name: 'Anointing', text: ['Middle.'] }, { name: 'Glory', text: ['Core.'] }],
     compare: [{ label: ['Density'], cells: [['Gas'], ['Liquid'], ['Solid']] }],
     colors: { Presence: '#3b82f6', Anointing: '#d4a017', Glory: '#f59e0b' },
+  },
+  tongues: {
+    key: ['The gift of languages.'], quote: [{ t: 'q', c: ['A sample quote.'] }], chips: ['Gift'],
+    what: [{ title: 'What', text: ['Text.'], src: [] }], receive: [{ n: '1', title: 'Ask', text: ['Ask.'] }],
+    levels: [{ n: 'Noise', title: 'Noise', text: ['Text.'], src: [] }, { n: 'Real', title: 'A real language', text: ['Text.'], src: [] }],
+    organs: [{ title: 'The heart', text: ['Text.'], src: [] }], goals: ['Healing', 'Love'],
+    dims: [{ group: 'Spirit', name: 'Wisdom', text: ['Text.'], src: [] }, { group: 'Face', name: 'Lion', text: ['Text.'], src: [] }],
+    listen: [['Talk, then listen.']], listenSrc: [], watches: [{ time: '6–9', name: 'Practice', text: ['Text.'] }],
+    ministry: [{ title: 'Ministry', text: ['Text.'], src: [] }], notneeded: [{ title: 'Healing', text: ['Text.'], src: [] }],
+    kemet: [{ title: 'Djehuty', text: ['Text.'], src: [] }], disagree: [[['Needed?'], ['Yes'], ['No']]], flags: [['Flag.']], safety: ['Drink water.'],
+  },
+  work: {
+    steps: [
+      { n: '1', title: 'Intend', text: ['Say it.'], src: [] },
+      { n: '2', title: 'Tongues', text: ['Pray with focus.'], src: [] },
+      { n: '3', title: 'Interpret', text: ['Listen.'], src: [] },
+      { n: '4', title: 'Release', text: ['Release.'], src: [] },
+    ],
+    focus: [{ t: 'q', c: ['Focus.'] }], ask: [{ t: 'q', c: ['Ask.'] }], listen: ['Listen.'], alt: ['Not the only way.'], altSrc: [],
+    kinds: ['Words', 'Nothing yet'],
   },
   facesHub: {
     intro: [{ t: 'li', c: ['The four Crowns and the four Echoes.'] }],

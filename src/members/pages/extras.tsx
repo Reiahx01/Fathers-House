@@ -6,6 +6,7 @@ import { ToggleButton } from '../../components/ToggleButton';
 import { useStoredState } from '../../hooks/useStoredState';
 import { booleanRecord, isRecord } from '../../core/guards';
 import { useLabel, useLabelList } from '../MembersContext';
+import { WorkButton } from '../work/WorkPanel';
 
 const sizeOf = (raw: unknown): number => (typeof raw === 'number' && Number.isFinite(raw) && raw >= 0 && raw <= 300 ? raw : 80);
 
@@ -47,6 +48,19 @@ export function PresenceFill({ options }: { options: string[] }) {
           </ToggleButton>
         ))}
       </div>
+      <div className="row m-workstarts" aria-live="polite">
+        {options.filter((o) => on[o]).length ? (
+          options
+            .filter((o) => on[o])
+            .map((o) => (
+              <WorkButton key={o} req={{ ctx: 'presence', label: t('work_presence_btn', { x: o.toLowerCase() }), intent: t('work_presence_intent', { x: o.toLowerCase() }) }}>
+                {t('work_presence_btn', { x: o.toLowerCase() })}
+              </WorkButton>
+            ))
+        ) : (
+          <p className="small">{t('work_presence_pick')}</p>
+        )}
+      </div>
       <p className="small">{t('journal_saved')}</p>
     </Section>
   );
@@ -76,6 +90,9 @@ export function TrustTracker() {
                 </ToggleButton>
               ))}
             </div>
+            <WorkButton req={{ ctx: 'glory', label: t('work_glory_btn', { x: p }), intent: t('work_glory_intent', { x: p }) }} className="ghost ghost-sm">
+              {t('work_glory_btn', { x: p })}
+            </WorkButton>
           </div>
         ))}
         <p className="small">{t('journal_saved')}</p>

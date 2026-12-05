@@ -9,6 +9,7 @@ import { Rich, plain } from '../Rich';
 import { useLabel, useVault } from '../MembersContext';
 import { membersHref } from '../route';
 import { MemberNav, NoteLink } from '../parts';
+import { WorkPanel } from '../work/WorkPanel';
 
 const RINGS = ['Presence', 'Anointing', 'Glory'] as const;
 type RingName = (typeof RINGS)[number];
@@ -129,6 +130,10 @@ export function PagHub() {
           </table>
         </div>
       </Section>
+      <WorkPanel
+        ctx={['presence', 'anointing', 'glory']}
+        starts={RINGS.map((r) => ({ req: { ctx: ROUTE[r], label: t('work_ring_btn', { x: r.toLowerCase() }), intent: t('work_ring_intent', { x: r.toLowerCase() }) }, label: t('work_ring_btn', { x: r.toLowerCase() }) }))}
+      />
       <MyRings />
       <p className="m-foot">
         <NoteLink noteId="presence-anointing-glory">{t('read_note')}</NoteLink>

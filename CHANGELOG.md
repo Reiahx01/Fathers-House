@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0 — 2026-12-05
+- **Members: "Put it to work."** A guided four-step session for acting on an intention the way he teaches it:
+  **Intend** (speak it) → **Tongues with that aim** (timer, the intention kept in view) → **Be still and interpret**
+  (listening timer, "what came?", discerning of spirits) → **Release**. Sessions save to "My sessions" on this device.
+  Started from every page in the wing: placing something in your presence, each of the Seven Spirits, carrying the
+  anointing, asking the Father, Mom or Yeshua about glory, each face, each ring, and the aims on the Tongues page.
+- **Members: Tongues & Interpretation page** (the gift, receiving it, levels, aims, praying from a Spirit, face or mix,
+  talk-then-listen, the watches, ministry, when it isn't needed) plus three more full notes: Tongues, How to Pray in
+  Tongues and Secrets of the Prophetic.
+
 ## 0.5.0 — 2026-12-05
 - **Members area** at `#/members`, reached from a new 🔒 Members button in the top bar. Password protected: the members
   content is encrypted (AES-256-GCM, key from the password via PBKDF2-SHA-256, 600,000 rounds) and only unlocked in the

@@ -15,6 +15,8 @@ import { TopicPage } from './pages/TopicPage';
 import { AnointingPage } from './pages/AnointingPage';
 import { FacesHub } from './pages/FacesHub';
 import { NotePage } from './pages/NotePage';
+import { TonguesPage } from './pages/TonguesPage';
+import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
   const { site } = useApp();
@@ -47,6 +49,7 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
   else if (route.page === 'home') page = <MembersHome />;
   else if (route.page === 'pag') page = <PagHub />;
   else if (route.page === 'anointing') page = <AnointingPage />;
+  else if (route.page === 'tongues') page = <TonguesPage />;
   else if (route.page === 'faces') page = <FacesHub />;
   else if (route.page === 'topic' || route.page === 'face') {
     const data = route.page === 'topic' ? vault.topics[route.id] : vault.faces[route.id];
@@ -57,7 +60,7 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
 
   return (
     <div ref={box} className="members" key={key}>
-      {page}
+      {vault ? <WorkProvider>{page}</WorkProvider> : page}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 /** Members area: the gate and every page type pass axe, using made-up sample content. */
 import { afterEach, describe, expect, it } from 'vitest';
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import axe from 'axe-core';
 import { App } from '../src/app/App';
 import { AppProvider } from '../src/app/AppContext';
@@ -54,10 +54,29 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'faces', 'faces/lion', 'notes/lion', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'faces', 'faces/lion', 'notes/lion', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();
     await noViolations(container);
+  });
+});
+
+describe('put it to work', () => {
+  it('opens the four-step session from the presence picker, saves it, and lists it', async () => {
+    const { container } = renderUnlocked('presence');
+    fireEvent.click(screen.getByRole('button', { name: 'Peace' }));
+    const start = screen.getByRole('button', { name: 'Place peace in my presence' });
+    expect(start).toBeTruthy();
+    fireEvent.click(start);
+    const dialog = container.ownerDocument.querySelector('dialog.m-work') as HTMLElement;
+    expect(dialog.hasAttribute('open')).toBe(true);
+    const intent = within(dialog).getByRole('textbox') as HTMLTextAreaElement;
+    expect(intent.value).toMatch(/peace/);
+    for (let i = 0; i < 3; i++) fireEvent.click(within(dialog).getByRole('button', { name: 'Next' }));
+    await noViolations(dialog);
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Save and finish' }));
+    expect(dialog.hasAttribute('open')).toBe(false);
+    expect(container.querySelectorAll('.m-worklog li').length).toBe(1);
   });
 });

@@ -9,6 +9,7 @@ import { Rich } from '../Rich';
 import { useLabel, useVault } from '../MembersContext';
 import { membersHref } from '../route';
 import { Accordion, Disagree, Flags, GlanceTable, Hero, MemberNav, NoteLink, Practices, Sources } from '../parts';
+import { WorkButton, WorkPanel } from '../work/WorkPanel';
 
 const RING_ROUTE: Record<string, string> = { Presence: 'presence', Anointing: 'anointing', Glory: 'glory' };
 
@@ -58,6 +59,11 @@ function SevenSpirits() {
               </b>{' '}
               <Rich nodes={cur.text} />
             </p>
+          ) : null}
+          {cur ? (
+            <WorkButton req={{ ctx: 'anointing:spirit', label: t('work_spirit_btn', { x: cur.name }), intent: t('work_spirit_intent', { x: cur.name }), aim: t('work_spirit_aim', { x: cur.name }) }}>
+              {t('work_spirit_btn', { x: cur.name })}
+            </WorkButton>
           ) : null}
           <p className="small">
             <Rich nodes={a.spiritsNote} />
@@ -123,6 +129,10 @@ export function AnointingPage() {
     <div className="m-page" style={{ '--accent': '#d4a017', '--accent2': '#a16207' } as CSSProperties}>
       <MemberNav trail={[{ label: t('pag_title'), href: membersHref('pag') }, { label: 'Anointing' }]} />
       <Hero emoji="🫒" kicker="Organ of the Spirit · The Middle Ring · Dominion oil" title="The Anointing" lead={a.key} chips={a.chips} />
+      <WorkPanel
+        ctx={['anointing']}
+        starts={[{ req: { ctx: 'anointing', label: t('work_anoint_btn'), intent: t('work_anoint_intent') }, label: t('work_anoint_btn') }]}
+      />
       <Section heading={t('glance')}>
         <GlanceTable rows={a.glance} caption={t('glance')} />
       </Section>
