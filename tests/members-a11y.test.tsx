@@ -107,12 +107,26 @@ describe('audio-only pronunciation', () => {
         this.text = text;
       }
     };
-    g.speechSynthesis = { speaking: false, cancel() {}, speak(u: { text: string }) { spoken.push(u.text); } };
+    const calls: string[] = [];
+    g.speechSynthesis = {
+      speaking: false,
+      getVoices: () => [{ lang: 'en-US', name: 'Test', localService: true }],
+      cancel() {
+        calls.push('cancel');
+      },
+      speak(u: { text: string }) {
+        calls.push('speak');
+        spoken.push(u.text);
+      },
+    };
     try {
       const { container } = renderUnlocked('sample/2');
       const btn = screen.getByRole('button', { name: 'Hear how Entry 0 is pronounced' });
       fireEvent.click(btn);
       expect(spoken).toEqual(['en-tree']);
+      // Nothing may cancel the speech after it starts (re-rendering to "Stop" used to cut it off).
+      expect(calls.slice(calls.indexOf('speak'))).toEqual(['speak']);
+      expect(btn.getAttribute('aria-pressed')).toBe('true');
       expect(container.querySelector('iframe')).toBeNull();
     } finally {
       delete g.speechSynthesis;
