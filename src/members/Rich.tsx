@@ -6,25 +6,22 @@
 import { createElement, Fragment, type ReactNode } from 'react';
 import { safeHref } from '../core/url';
 import type { Rich as RichT, RichNode } from './types';
+import { useGoToAnchor, type GoToAnchor } from './AnchorContext';
 
 const ALLOWED = new Set([
   'p', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'li', 'blockquote', 'thead', 'tbody', 'tr', 'th', 'td',
   'hr', 'pre', 'b', 'strong', 'i', 'em', 'br', 'code', 'del', 'small', 'sup', 'sub',
 ]);
 
-function scrollTo(id: string) {
-  document.getElementById(`n-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-}
-
-function node(n: RichNode, key: number): ReactNode {
+function node(n: RichNode, key: number, go: GoToAnchor): ReactNode {
   if (typeof n === 'string') return n;
-  const kids = n.c?.map(node);
+  const kids = n.c?.map((c, i) => node(c, i, go));
   if (n.t === 'a' && n.h) {
     if (n.h.startsWith('#/members')) return <a key={key} href={n.h}>{kids}</a>;
     if (n.h.startsWith('@')) {
       const id = n.h.slice(1);
       return (
-        <button key={key} type="button" className="linkish" onClick={() => scrollTo(id)}>
+        <button key={key} type="button" className="linkish" onClick={() => go(id)}>
           {kids}
         </button>
       );
@@ -46,7 +43,8 @@ function node(n: RichNode, key: number): ReactNode {
 
 /** Rich text. Use `as` to wrap inline text (e.g. as="p"). */
 export function Rich({ nodes, as }: { nodes: RichT | undefined; as?: 'p' | 'span' | 'div' | 'li' }) {
-  const out = (nodes ?? []).map(node);
+  const go = useGoToAnchor();
+  const out = (nodes ?? []).map((n, i) => node(n, i, go));
   return as ? createElement(as, null, out) : <>{out}</>;
 }
 

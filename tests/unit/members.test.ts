@@ -7,6 +7,7 @@ import { parseMembersPath } from '../../src/members/route';
 import { parseHash } from '../../src/app/router';
 import { addEntry, parseLog, removeEntry } from '../../src/members/work/workLog';
 import { createTone } from '../../src/hooks/useTone';
+import { clampPage, groupByH3, pageCount, pageOf, splitPages } from '../../src/members/paging';
 
 const b64 = (u: Uint8Array) => Buffer.from(u).toString('base64');
 
@@ -51,9 +52,13 @@ describe('members routes', () => {
     expect(parseMembersPath('temple')).toEqual({ page: 'temple' });
     expect(parseMembersPath('faces')).toEqual({ page: 'faces' });
     expect(parseMembersPath('faces/eagle')).toEqual({ page: 'face', id: 'eagle' });
-    expect(parseMembersPath('notes/glory')).toEqual({ page: 'note', id: 'glory' });
+    expect(parseMembersPath('notes/glory')).toEqual({ page: 'note', id: 'glory', n: 1 });
+    expect(parseMembersPath('notes/glory/3')).toEqual({ page: 'note', id: 'glory', n: 3 });
+    expect(parseMembersPath('energies')).toEqual({ page: 'wing', id: 'energies', n: 1 });
+    expect(parseMembersPath('energies/4')).toEqual({ page: 'wing', id: 'energies', n: 4 });
+    expect(parseMembersPath('energies/0')).toEqual({ page: 'missing' });
     expect(parseMembersPath('faces/../x')).toEqual({ page: 'missing' });
-    expect(parseMembersPath('nope')).toEqual({ page: 'missing' });
+    expect(parseMembersPath('a/b/c')).toEqual({ page: 'missing' });
   });
 });
 
@@ -99,5 +104,34 @@ describe('end-of-timer tone', () => {
     } finally {
       g.AudioContext = prev;
     }
+  });
+});
+
+describe('paging', () => {
+  it('splits a note into an overview plus one page per section, folding in the key insight', () => {
+    const pages = splitPages([
+      { t: 'p', c: ['What this is.'] },
+      { t: 'h2', id: 'key', c: ['🔑 Key Insight'] },
+      { t: 'p', c: ['The key.'] },
+      { t: 'hr' },
+      { t: 'h2', id: 'one', c: ['1. First'] },
+      { t: 'h3', id: 'deep', c: ['Deeper'] },
+      { t: 'h2', id: 'two', c: ['2. Second'] },
+    ]);
+    expect(pages.map((p) => p.title)).toEqual(['Overview', 'First', 'Second']);
+    expect(pages[0]!.ids).toContain('key');
+    expect(pages[1]!.ids).toEqual(['one', 'deep']);
+  });
+  it('pages lists and clamps page numbers', () => {
+    expect(pageCount(0, 10)).toBe(1);
+    expect(pageCount(21, 10)).toBe(3);
+    expect(pageOf([1, 2, 3, 4, 5], 2, 2)).toEqual([3, 4]);
+    expect(clampPage(9, 3)).toBe(3);
+    expect(clampPage(undefined, 3)).toBe(1);
+  });
+  it('groups sub-headings', () => {
+    const g = groupByH3([{ t: 'p', c: ['intro'] }, { t: 'h3', c: ['Ra'] }, { t: 'p', c: ['Sun'] }, { t: 'h3', c: ['Ptah'] }]);
+    expect(g.intro.length).toBe(1);
+    expect(g.groups.map((x) => x.title)).toEqual(['Ra', 'Ptah']);
   });
 });

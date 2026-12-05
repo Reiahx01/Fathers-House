@@ -1,24 +1,31 @@
-/** The members library home. */
+/** The members library home: the interactive wings, the study wings, and the full notes (paged). */
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useLabel, useVault } from '../MembersContext';
 import { membersHref } from '../route';
 import { MemberNav } from '../parts';
+import { Pager } from '../Pager';
+import { pageCount, pageOf } from '../paging';
+
+const NOTES_PER_PAGE = 8;
 
 export function MembersHome() {
   const v = useVault();
   const t = useLabel();
+  const [notesPage, setNotesPage] = useState(1);
   useEffect(() => {
     document.title = `${t('home_title')} · Father's House`;
   }, [t]);
-  const topics = [
-    { href: 'presence', emoji: v.topics.presence?.emoji ?? '✨', name: v.topics.presence?.name ?? 'Presence' },
-    { href: 'anointing', emoji: '🫒', name: 'Anointing' },
-    { href: 'glory', emoji: v.topics.glory?.emoji ?? '👑', name: v.topics.glory?.name ?? 'Glory' },
-    { href: 'tongues', emoji: '🗣️', name: 'Tongues' },
-    { href: 'temple', emoji: '🏛️', name: 'The Temple' },
+  const interactive = [
+    { href: 'pag', art: '◎', title: t('pag_card'), text: t('pag_card_text') },
+    { href: 'faces', art: '✺', title: t('faces_card'), text: t('faces_card_text') },
+    { href: 'temple', art: '🏛️', title: t('temple_card'), text: t('temple_card_text') },
+    { href: 'tongues', art: '🗣️', title: t('tongues_card'), text: t('tongues_card_text') },
   ];
-  const noteIds = ['presence-anointing-glory', 'presence', 'anointing', 'glory', 'tongues', 'how-to-pray-in-tongues', 'secrets-of-the-prophetic', 'the-temple', 'cave-of-mystery-the-temple', 'the-temple-realms-and-functions', 'understanding-altars-and-ritual', 'energies-of-the-3-worlds', 'eight-faces', ...v.facesHub.crowns, ...v.facesHub.echoes];
+  const wings = Object.values(v.wings);
+  const groups = [...new Set(wings.map((w) => w.group))];
+  const noteIds = Object.keys(v.notes).sort((a, b) => (v.notes[a]?.title ?? '').localeCompare(v.notes[b]?.title ?? '', undefined, { sensitivity: 'base' }));
+  const notesCount = pageCount(noteIds.length, NOTES_PER_PAGE);
   return (
     <div className="m-page">
       <MemberNav />
@@ -31,68 +38,46 @@ export function MembersHome() {
       <section className="block" aria-labelledby="m-wings">
         <h2 id="m-wings">{t('home_wings')}</h2>
         <div className="m-wings">
-          <a className="card m-wing m-wing-pag" href={membersHref('pag')}>
-            <span className="m-wing-art" aria-hidden="true">
-              ◎
-            </span>
-            <h3>{t('pag_card')}</h3>
-            <p>{t('pag_card_text')}</p>
-          </a>
-          <a className="card m-wing m-wing-faces" href={membersHref('faces')}>
-            <span className="m-wing-art" aria-hidden="true">
-              ✺
-            </span>
-            <h3>{t('faces_card')}</h3>
-            <p>{t('faces_card_text')}</p>
-          </a>
-          <a className="card m-wing m-wing-temple" href={membersHref('temple')}>
-            <span className="m-wing-art" aria-hidden="true">
-              🏛️
-            </span>
-            <h3>{t('temple_card')}</h3>
-            <p>{t('temple_card_text')}</p>
-          </a>
-          <a className="card m-wing m-wing-tongues" href={membersHref('tongues')}>
-            <span className="m-wing-art" aria-hidden="true">
-              🗣️
-            </span>
-            <h3>{t('tongues_card')}</h3>
-            <p>{t('tongues_card_text')}</p>
-          </a>
-        </div>
-        <ul className="m-quick">
-          {topics.map((x) => (
-            <li key={x.href}>
-              <a href={membersHref(x.href)}>
-                <span aria-hidden="true">{x.emoji}</span> {x.name}
-              </a>
-            </li>
+          {interactive.map((w) => (
+            <a key={w.href} className="card m-wing" href={membersHref(w.href)}>
+              <span className="m-wing-art" aria-hidden="true">
+                {w.art}
+              </span>
+              <h3>{w.title}</h3>
+              <p>{w.text}</p>
+            </a>
           ))}
-          {[...v.facesHub.crowns, ...v.facesHub.echoes].map((id) => {
-            const f = v.faces[id];
-            return f ? (
-              <li key={id}>
-                <a href={membersHref(`faces/${id}`)}>
-                  <span aria-hidden="true">{f.emoji}</span> {f.name}
-                </a>
-              </li>
-            ) : null;
-          })}
-        </ul>
+        </div>
       </section>
+      {groups.map((g) => (
+        <section className="block" key={g} aria-labelledby={`m-g-${g}`}>
+          <h2 id={`m-g-${g}`}>{g}</h2>
+          <div className="m-wings m-wings-sm">
+            {wings
+              .filter((w) => w.group === g)
+              .map((w) => (
+                <a key={w.id} className="card m-wing" href={membersHref(w.id)}>
+                  <span className="m-wing-art" aria-hidden="true">
+                    {w.emoji}
+                  </span>
+                  <h3>{w.title}</h3>
+                  <p>{w.blurb}</p>
+                </a>
+              ))}
+          </div>
+        </section>
+      ))}
       <section className="block" aria-labelledby="m-notes">
         <h2 id="m-notes">{t('notes_heading')}</h2>
         <p className="lead">{t('notes_lead')}</p>
         <ul className="m-notes">
-          {noteIds.map((id) => {
-            const n = v.notes[id];
-            return n ? (
-              <li key={id}>
-                <a href={membersHref(`notes/${id}`)}>{n.title}</a>
-              </li>
-            ) : null;
-          })}
+          {pageOf(noteIds, notesPage, NOTES_PER_PAGE).map((id) => (
+            <li key={id}>
+              <a href={membersHref(`notes/${id}`)}>{v.notes[id]?.title}</a>
+            </li>
+          ))}
         </ul>
+        <Pager page={notesPage} count={notesCount} onChange={setNotesPage} label={t('notes_heading')} compact />
       </section>
       <p className="small m-flagsnote">{t('flags_note')}</p>
     </div>

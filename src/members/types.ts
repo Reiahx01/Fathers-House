@@ -157,6 +157,19 @@ export interface TempleData {
   flags: Rich[];
 }
 
+/** A study wing: a master note shown a section per page. */
+export interface WingData {
+  id: string;
+  title: string;
+  emoji: string;
+  color: string;
+  kicker: string;
+  group: string;
+  blurb: string;
+  body: Rich;
+  starts: { label: string; intent: string; aim: string }[];
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -172,4 +185,5 @@ export interface MembersVault {
   tongues: TonguesData;
   work: WorkData;
   temple: TempleData;
+  wings: Record<string, WingData>;
 }

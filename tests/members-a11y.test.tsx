@@ -54,7 +54,7 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'faces', 'faces/lion', 'notes/lion', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();
@@ -78,5 +78,17 @@ describe('put it to work', () => {
     fireEvent.click(within(dialog).getByRole('button', { name: 'Save and finish' }));
     expect(dialog.hasAttribute('open')).toBe(false);
     expect(container.querySelectorAll('.m-worklog li').length).toBe(1);
+  });
+});
+
+describe('wing pages', () => {
+  it('shows a directory a few entries at a time and a long table ten rows at a time', () => {
+    const { container, unmount } = renderUnlocked('sample/2');
+    expect(container.querySelectorAll('.m-dir-list details').length).toBe(6);
+    unmount();
+    const t = renderUnlocked('sample/3');
+    expect(t.container.querySelectorAll('.m-paged tbody tr').length).toBe(10);
+    fireEvent.change(t.container.querySelector('.m-paged input[type=search]')!, { target: { value: 'Row 13' } });
+    expect(t.container.querySelectorAll('.m-paged tbody tr').length).toBe(1);
   });
 });

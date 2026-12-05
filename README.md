@@ -39,6 +39,7 @@ It's a study library of his fuller teaching. The first wing covers:
 - **The Eight Faces.** A face wheel, a "which face do I need?" finder, a timed "try them on" walk through all eight, and a study page for each face (healthy and shadow, practices, journal, traditions, where the teachings disagree).
 - **Tongues & Interpretation.** The gift, its levels, what to aim it at, praying from a Spirit or a face, and listening for the interpretation.
 - **The Temple.** Body, soul and spirit as three courts: an interactive floor plan, the courts side by side, his guided walk through the temple, and every benefit he attaches to it.
+- **Study wings and references.** The Energies, the Four Sons of Heru, practice materials (herbs, crystals, fabrics), diet and fasting (with a care note), and a searchable neteru encyclopedia. Long notes are shown a section at a time, and long tables and directories are searchable and paged.
 - **Put it to work.** A guided session on every page for acting on an intention the way he teaches it: speak it, pray in tongues with it in focus, be still and listen for the interpretation, then release it. Your sessions are saved on your device, and every timer chimes when it ends.
 - **The full master notes** behind these pages, with every source named and fact flags (⚠️) for study.
 

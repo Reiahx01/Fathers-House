@@ -228,3 +228,23 @@ a.primary { color: var(--moon-ink); }
 .m-walk .m-work-bar li { flex: 0 0 34px; }
 .m-walk .m-work-bar { justify-content: center; }
 @media (max-width: 520px) { .m-furn { font-size: 11px; padding: 3px 7px; min-height: 30px; } }
+
+/* Paging */
+.pager { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.pager-sm { margin: 10px 0; }
+.pg-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-width: var(--tap); min-height: var(--tap);
+  border-radius: 999px; border: 1px solid var(--line); background: var(--raise); color: var(--ink); font-size: 22px; text-decoration: none; line-height: 1;
+}
+.pg-btn:hover { border-color: var(--accent, var(--moon)); }
+.pg-off { opacity: 0.3; }
+.pg-select { min-height: var(--tap); max-width: min(420px, 70vw); padding: 6px 10px; border-radius: var(--radius-sm); background: var(--raise); color: var(--ink); border: 1px solid var(--line); font: inherit; font-size: 15px; }
+.pg-count { color: var(--soft); font-size: 14px; }
+.m-paged, .m-dir { margin: 12px 0; }
+.m-paged .m-search, .m-dir .m-search { margin-bottom: 10px; }
+.m-dir-list { display: grid; gap: 8px; }
+.m-wing-head { padding-top: 14px; }
+.m-wing-head h1 { margin: 4px 0 10px; }
+.m-note-sec { margin: 0 0 6px; }
+.m-wings-sm .m-wing { padding: 16px; }
+.m-wings-sm .m-wing-art { font-size: 32px; }

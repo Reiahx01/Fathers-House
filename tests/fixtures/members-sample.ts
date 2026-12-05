@@ -30,6 +30,13 @@ export const sampleVault: MembersVault = {
     work_presence_intent: 'I put {x} in my presence.',
     work_next: 'Next',
     work_save: 'Save and finish',
+    pg_page: '{i} of {n}',
+    pg_prev: 'Previous',
+    pg_next: 'Next',
+    pg_jump: 'Jump to a section',
+    pg_sections: 'Sections of {x}',
+    pg_search_rows: 'Search {n} rows',
+    pg_search_entries: 'Search {n} entries',
   },
   notes: {
     lion: { title: 'The Lion (sample note)', toc: [[2, 'one', 'One']], body: [{ t: 'h2', id: 'one', c: ['One'] }, { t: 'p', c: ['Body text with ', { t: 'a', h: '@one', c: ['an anchor'] }, '.'] }] },
@@ -91,6 +98,19 @@ export const sampleVault: MembersVault = {
     practices: [{ h: ['Find three governors'], p: [['Ask Yeshua.']], src: [] }],
     traditions: [{ text: ['The Exodus.'], src: [] }],
     disagreeNotes: [], disagree: [[['Topic'], ['One'], ['Other']]], flags: [['Flag.']],
+  },
+  wings: {
+    sample: {
+      id: 'sample', title: 'Sample wing', emoji: '⚡', color: '#38bdf8', kicker: 'Sample', group: 'Study wings', blurb: 'A sample.',
+      starts: [{ label: 'Work with it', intent: 'I work with it.', aim: '' }],
+      body: [
+        { t: 'p', c: ['What this is.'] },
+        { t: 'h2', id: 'one', c: ['1. Directory'] },
+        ...Array.from({ length: 9 }, (_, i) => [{ t: 'h3', id: `e${i}`, c: [`Entry ${i}`] }, { t: 'p', c: [`Text ${i}.`] }]).flat(),
+        { t: 'h2', id: 'two', c: ['2. Big table'] },
+        { t: 'table', c: [{ t: 'thead', c: [{ t: 'tr', c: [{ t: 'th', c: ['Name'] }, { t: 'th', c: ['Use'] }] }] }, { t: 'tbody', c: Array.from({ length: 14 }, (_, i) => ({ t: 'tr', c: [{ t: 'td', c: [`Row ${i}`] }, { t: 'td', c: ['Use'] }] })) }] },
+      ],
+    },
   },
   facesHub: {
     intro: [{ t: 'li', c: ['The four Crowns and the four Echoes.'] }],

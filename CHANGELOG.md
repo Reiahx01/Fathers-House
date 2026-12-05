@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.0 — 2026-12-05
+- **Members: six study wings**, each a master note shown one section per page (`#/members/<wing>/<n>`, so Back works):
+  The Energies, The Four Sons of Heru, Herbs & Plants, Crystals & Stones, Fabrics & Garments, Diet, Energy & Purple
+  Plates (with its care note), and the Neteru Encyclopedia (his entries plus labelled added context). Course material is
+  left out. The Energies and the Sons of Heru have "Put it to work" sessions.
+- **Pagination everywhere it helps:** a section pager (previous / next / jump list) on every wing and full note; long
+  tables get a search box and 10 rows a page; long lists 10 items a page; sections with many entries (the neteru)
+  become a searchable directory, 6 entries a page; the full-notes list on the members home is paged too.
+- Links between notes now open the right wing, and in-note links jump to the right page.
+
 ## 0.7.0 — 2026-12-05
 - **Members: The Temple.** A floor plan you can explore (the three courts and their furniture), the courts side by side,
   each court in depth, "where do I function from?", his guided walk through the temple (step by step, with a 2-minute

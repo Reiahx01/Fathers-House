@@ -17,6 +17,7 @@ import { FacesHub } from './pages/FacesHub';
 import { NotePage } from './pages/NotePage';
 import { TonguesPage } from './pages/TonguesPage';
 import { TemplePage } from './pages/TemplePage';
+import { WingPage } from './pages/WingPage';
 import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
@@ -57,7 +58,8 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
     const data = route.page === 'topic' ? vault.topics[route.id] : vault.faces[route.id];
     page = data ? <TopicPage page={data} kind={route.page} /> : <Missing />;
   }
-  else if (route.page === 'note') page = vault.notes[route.id] ? <NotePage id={route.id} /> : <Missing />;
+  else if (route.page === 'note') page = vault.notes[route.id] ? <NotePage id={route.id} page={route.n} /> : <Missing />;
+  else if (route.page === 'wing') page = vault.wings[route.id] ? <WingPage wing={vault.wings[route.id]!} page={route.n} /> : <Missing />;
   else page = <Missing />;
 
   return (
