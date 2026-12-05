@@ -50,7 +50,7 @@ const card = { type: 'object', props: { title: shortText, summary: text, quote }
 const care = { type: 'object', props: { title: shortText, text, help: { type: 'array', items: text, min: 1 } } };
 
 /** Section ids a stage page can list in page.layout, in the order they render. */
-export const SECTIONS = ['care', 'sense', 'practices', 'notice', 'cards', 'ready', 'journal'];
+export const SECTIONS = ['care', 'sense', 'practices', 'fruit', 'notice', 'cards', 'ready', 'journal'];
 const labelled = { type: 'object', props: { label: shortText, detail: text } };
 
 export const stage = {
@@ -80,8 +80,15 @@ export const stage = {
         sections: { type: 'map', values: 'any' },
         sense_options: { type: 'array', items: { type: 'object', props: { id: shortText, label: shortText, detail: text } } },
         notice_items: { type: 'array', items: labelled },
+        fruit: {
+          type: 'object',
+          props: {
+            items: { type: 'array', items: { type: 'object', props: { id: { type: 'string', pattern: /^[a-z_]+$/ }, label: shortText } }, min: 1 },
+            states: { type: 'array', items: { type: 'object', props: { id: { type: 'string', pattern: /^[a-z_]+$/ }, label: shortText } }, min: 2 },
+          },
+        },
       },
-      optional: ['sense_options', 'notice_items'],
+      optional: ['sense_options', 'notice_items', 'fruit'],
     },
   },
   optional: ['subtitle', 'care'],
