@@ -9,7 +9,6 @@ export function TopBar() {
         {site.site_name}
       </a>
       <span className="topbar-end">
-        <span className="badge">{site.ui.shell.preview_badge}</span>
         <a className="members-btn" href={MEMBERS_HREF}>
           <span aria-hidden="true">🔒 </span>
           {site.ui.shell.members_link}
