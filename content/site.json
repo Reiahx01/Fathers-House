@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "site_name": "Father's House",
   "teacher": "Nelson J. Castille",
   "ui": {
@@ -60,7 +60,39 @@
       "bridge_other_path": "If you come from another path"
     },
     "footer": "Based on Nelson J. Castille’s public teachings · Not an official Cave of Mystery site · Not medical or mental-health advice",
-    "storage_note": "Your journal, practice days and choices stay in this browser only."
+    "storage_note": "Your journal, practice days and choices stay in this browser only.",
+    "nav": {
+      "label": "The path",
+      "soon": "coming soon",
+      "stages": [
+        {
+          "slug": "stage-0",
+          "label": "0 · Come home",
+          "path": "./"
+        },
+        {
+          "slug": "stage-1",
+          "label": "1 · Imsety",
+          "path": "stage-1/"
+        },
+        {
+          "slug": "stage-2",
+          "label": "2 · Hapi"
+        },
+        {
+          "slug": "stage-3",
+          "label": "3 · Duamutef"
+        },
+        {
+          "slug": "stage-4",
+          "label": "4 · Qebehsenuef"
+        }
+      ]
+    },
+    "care": {
+      "help_label": "If you need help now"
+    },
+    "practice_note_label": "Before you start"
   },
   "about": {
     "not_official": "Based on his public teachings; not an official Cave of Mystery site.",
