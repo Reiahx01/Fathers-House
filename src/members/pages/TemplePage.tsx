@@ -21,9 +21,9 @@ const COLOR: Record<CourtId, string> = { outer: '#c08a4a', inner: '#e0b84d', hol
 
 /** Where each piece of furniture sits on the plan (percent of the plan box), by court and row. */
 const SPOTS: Record<CourtId, [number, number][]> = {
-  outer: [[71, 50], [80, 78], [86, 50]],
-  inner: [[40, 76], [40, 24], [27, 50]],
-  holiest: [[12, 50]],
+  outer: [[68, 28], [68, 80], [86, 54]],
+  inner: [[45, 80], [45, 20], [36, 50]],
+  holiest: [[15, 50]],
 };
 
 type Sel = { court: CourtId; furn: number | null };
@@ -66,7 +66,7 @@ function Plan({ sel, onSel }: { sel: Sel; onSel: (s: Sel) => void }) {
               onClick={() => onSel({ court: c.id, furn: i })}
               style={{ left: `${p[0]}%`, top: `${p[1]}%`, '--c': COLOR[c.id] } as CSSProperties}
             >
-              {f.name.replace(/\s*\(.*\)$/, '')}
+              {f.name.replace(/\s*\(.*\)$/, '').replace(/^Altar of incense$/, 'Incense altar')}
             </ToggleButton>
           );
         }),
