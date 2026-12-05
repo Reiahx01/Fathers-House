@@ -41,10 +41,16 @@ const practice = {
     deeper: version,
     what_came: text,
     quote,
+    safety: text,
   },
+  optional: ['safety'],
 };
 
 const card = { type: 'object', props: { title: shortText, summary: text, quote } };
+const care = { type: 'object', props: { title: shortText, text, help: { type: 'array', items: text, min: 1 } } };
+
+/** Section ids a stage page can list in page.layout, in the order they render. */
+export const SECTIONS = ['care', 'sense', 'practices', 'notice', 'cards', 'ready', 'journal'];
 const labelled = { type: 'object', props: { label: shortText, detail: text } };
 
 export const stage = {
@@ -53,8 +59,14 @@ export const stage = {
     n: { type: 'number', integer: true, min: 0, max: 4 },
     slug: { type: 'string', pattern: /^[a-z0-9-]+$/ },
     name: shortText,
+    subtitle: shortText,
     color: shortText,
-    intro: { type: 'object', props: { his_words: quote, guide: { type: 'array', items: text, min: 1 }, heart_line: quote } },
+    intro: {
+      type: 'object',
+      props: { his_words: quote, guide: { type: 'array', items: text, min: 1 }, heart_line: quote },
+      optional: ['heart_line'],
+    },
+    care,
     cards: { type: 'array', items: card, min: 1 },
     practices: { type: 'array', items: practice, min: 1 },
     ready_when: { type: 'array', items: { type: 'object', props: { text, from: quote } }, min: 1 },
@@ -64,12 +76,15 @@ export const stage = {
       type: 'object',
       props: {
         kicker: shortText,
+        layout: { type: 'array', items: { type: 'enum', values: SECTIONS }, min: 1 },
         sections: { type: 'map', values: 'any' },
         sense_options: { type: 'array', items: { type: 'object', props: { id: shortText, label: shortText, detail: text } } },
         notice_items: { type: 'array', items: labelled },
       },
+      optional: ['sense_options', 'notice_items'],
     },
   },
+  optional: ['subtitle', 'care'],
 };
 
 export const glossary = {

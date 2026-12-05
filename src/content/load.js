@@ -31,7 +31,7 @@ function assertValid(name, value, schema) {
 /**
  * Load everything a stage page needs.
  * @param {string} stageSlug e.g. "stage-0"
- * @param {string} base     content folder URL
+ * @param {string} base     content folder URL, relative to the page (e.g. "../content/")
  */
 export async function loadStageContent(stageSlug, base = './content/') {
   if (!/^stage-[0-4]$/.test(stageSlug)) throw new ContentError(`Unknown stage "${stageSlug}"`);
