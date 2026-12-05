@@ -6,3 +6,6 @@ Thumbs.db
 *.log
 .env
 .env.*
+# plain members content: never commit
+members-src/
+*.plain.json

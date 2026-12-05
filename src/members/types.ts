@@ -1,0 +1,101 @@
+/**
+ * Shape of the members content after it's unlocked. The content itself never lives in the
+ * repo in readable form: src/members/vault.enc.json holds only the encrypted version.
+ */
+
+/** Safe rich text: plain strings and whitelisted tags only (rendered by <Rich>, never as HTML). */
+export type RichNode = string | { t: string; c?: RichNode[]; h?: string; id?: string };
+export type Rich = RichNode[];
+
+/** A source reference. `h` is set when the source is a page inside the members area. */
+export interface SrcRef {
+  l: string;
+  h?: string;
+}
+
+export interface Block {
+  h: Rich;
+  p: Rich[];
+  src: SrcRef[];
+}
+
+export interface TopicPageData {
+  id: string;
+  name: string;
+  emoji: string;
+  color: string;
+  color2: string;
+  tag: string;
+  title: string;
+  noteId: string;
+  key: Rich;
+  chips: string[];
+  panelLine: Rich;
+  glance: [Rich, Rich][];
+  sections: Block[];
+  healthy: [Rich, Rich][];
+  shadow: [Rich, Rich][];
+  situations: { q: Rich; face: string; a: Rich; src: SrcRef[] }[];
+  journal: { title: Rich; intro: Rich; prompts: Rich[] };
+  practices: Block[];
+  traditions: { cat: string; title: Rich; text: Rich; src: SrcRef[] }[];
+  disagree: [Rich, Rich, Rich][];
+  flags: Rich[];
+  fillOptions: string[];
+}
+
+export interface AnointingData {
+  key: Rich;
+  chips: string[];
+  glance: [Rich, Rich][];
+  rings: { name: string; text: Rich }[];
+  ingredients: { n: string; ic: string; t: Rich }[];
+  spirits: { name: string; color: string; colorName: string; text: Rich }[];
+  spiritsNote: Rich;
+  levels: { n: string; ic: string; short: Rich; look: Rich; up: Rich; ex: Rich; src: SrcRef[] }[];
+  emperors: { name: string; text: Rich }[];
+  theA: [Rich, Rich][];
+  receive: Block[];
+  practices: Block[];
+  does: { ic: string; title: Rich; text: Rich; src: SrcRef[] }[];
+  kemet: { name: string; text: Rich }[];
+  kemetSrc: SrcRef[];
+  disagree: [Rich, Rich, Rich][];
+  flags: Rich[];
+  safety: Rich[];
+}
+
+export interface NoteData {
+  title: string;
+  toc: [number, string, string][];
+  body: Rich;
+}
+
+export interface PagData {
+  intro: Rich;
+  rings: { name: string; text: Rich }[];
+  compare: { label: Rich; cells: Rich[] }[];
+  colors: Record<string, string>;
+}
+
+export interface FacesHubData {
+  intro: Rich;
+  crowns: string[];
+  echoes: string[];
+  nature: Record<string, string>;
+  sequence: string[];
+}
+
+export type MembersUi = Record<string, string | string[]>;
+
+export interface MembersVault {
+  v: 1;
+  made: string;
+  ui: MembersUi;
+  notes: Record<string, NoteData>;
+  faces: Record<string, TopicPageData>;
+  topics: Record<string, TopicPageData>;
+  anointing: AnointingData;
+  pag: PagData;
+  facesHub: FacesHubData;
+}

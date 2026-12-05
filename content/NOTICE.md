@@ -15,3 +15,6 @@ The surrounding text (card summaries, practice steps, prompts, glossary explanat
 ## If you fork the code
 Replace the `content/` folder with your own material. Don't reuse these quotes or this guide text as
 your own content.
+
+## Members content
+`src/members/vault.enc.json` holds the members area's content in encrypted form. It is covered by this notice, not the MIT license: the teaching is Nelson J. Castille's, and the notes and study text are © Ahnrei Williams, all rights reserved. Please don't share the password or the decrypted content outside the members.

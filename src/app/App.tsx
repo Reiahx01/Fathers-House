@@ -1,6 +1,6 @@
 /** The whole app: load shared content, provide it, and show the page for the current route. */
 
-import { useMemo, useRef } from 'react';
+import { lazy, Suspense, useMemo, useRef } from 'react';
 import { loadShared } from '../content/load';
 import { createStore, probeLocalStorage } from '../core/storage';
 import { AppProvider, useApp } from './AppContext';
@@ -12,6 +12,9 @@ import { Starfield } from '../layout/Starfield';
 import { TopBar } from '../layout/TopBar';
 import { SkipLink } from '../layout/SkipLink';
 import { StagePage } from '../pages/StagePage';
+import { MembersProvider } from '../members/MembersContext';
+
+const MembersArea = lazy(() => import('../members/MembersArea'));
 
 export function App() {
   return (
@@ -28,7 +31,9 @@ function Root() {
     <AppProvider value={value}>
       <GlossaryProvider>
         <JournalProvider>
-          <Shell />
+          <MembersProvider>
+            <Shell />
+          </MembersProvider>
         </JournalProvider>
       </GlossaryProvider>
     </AppProvider>
@@ -47,6 +52,16 @@ function Shell() {
       <main id="main" ref={mainRef} tabIndex={-1}>
         {route.kind === 'stage' ? (
           <StagePage key={route.slug} slug={route.slug} focusOnShow={navigations > 0} />
+        ) : route.kind === 'members' ? (
+          <Suspense
+            fallback={
+              <p className="loading" role="status">
+                {site.ui.shell.loading}
+              </p>
+            }
+          >
+            <MembersArea path={route.path} focusOnShow={navigations > 0} />
+          </Suspense>
         ) : (
           <div className="card" role="alert">
             <h1>{site.ui.shell.not_found_title}</h1>

@@ -1,0 +1,57 @@
+/** The members sign-in: one password, checked by trying to unlock the content in the browser. */
+
+import { useId, useState, type FormEvent } from 'react';
+import { useApp } from '../app/AppContext';
+import { useMembers } from './MembersContext';
+
+export function Gate() {
+  const { site } = useApp();
+  const ui = site.ui.members;
+  const { unlock } = useMembers();
+  const [pw, setPw] = useState('');
+  const [state, setState] = useState<'idle' | 'busy' | 'wrong' | 'error'>('idle');
+  const id = useId();
+
+  const submit = async (e: FormEvent) => {
+    e.preventDefault();
+    if (!pw.trim() || state === 'busy') return;
+    setState('busy');
+    const r = await unlock(pw);
+    if (r !== 'ok') setState(r);
+  };
+
+  return (
+    <section className="gate" aria-labelledby={`${id}-h`}>
+      <div className="orb gate-orb" aria-hidden="true" />
+      <p className="kicker">{ui.kicker}</p>
+      <h1 id={`${id}-h`} tabIndex={-1}>
+        {ui.title}
+      </h1>
+      <p className="lead">{ui.lead}</p>
+      <form className="card gate-form" onSubmit={(e) => void submit(e)}>
+        <label htmlFor={`${id}-pw`}>{ui.password_label}</label>
+        <input
+          id={`${id}-pw`}
+          type="password"
+          autoComplete="current-password"
+          value={pw}
+          onChange={(e) => {
+            setPw(e.target.value);
+            if (state === 'wrong' || state === 'error') setState('idle');
+          }}
+          aria-invalid={state === 'wrong'}
+          aria-describedby={`${id}-msg`}
+        />
+        <div className="row">
+          <button className="primary" type="submit" disabled={state === 'busy' || !pw.trim()}>
+            {state === 'busy' ? ui.unlocking : ui.unlock}
+          </button>
+        </div>
+        <p id={`${id}-msg`} className="gate-msg" role="status">
+          {state === 'wrong' ? ui.wrong : state === 'error' ? ui.error : ''}
+        </p>
+        <p className="small">{ui.note}</p>
+      </form>
+    </section>
+  );
+}

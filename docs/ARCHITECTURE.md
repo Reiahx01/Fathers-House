@@ -46,3 +46,11 @@ See [SECURITY.md](../SECURITY.md). The CSP is the outer wall; React text renderi
 ## Testing
 `npm test` runs Vitest in jsdom: pure unit tests, every content file through the same checks as the browser, a source safety scan,
 and axe-core accessibility checks on every stage plus keyboard tests for the session dialog and glossary.
+
+## Members area
+- Route `#/members/...` loads `src/members/MembersArea.tsx` as its own lazy chunk. Until unlocked it shows `Gate.tsx`.
+- `src/members/vault.enc.json` is the only copy of the members content in the repo: gzip(JSON) → AES-256-GCM, with the key derived from the password via PBKDF2-SHA-256 (600,000 rounds). `crypto.ts` decrypts with Web Crypto; a wrong password fails the GCM check, so no password or hash is stored.
+- The unlocked content lives in memory only (`MembersContext.tsx`). Worksheets save through `useStoredState` under `m:*` keys.
+- Members text is a safe tree (`types.ts` `RichNode`) rendered by `Rich.tsx` with a tag whitelist and checked links. Never HTML strings.
+- Update the content or change the password with `node scripts/seal-members.mjs <plain.json> "<password>"`. Keep the plain JSON out of git (`members-src/`). Older encrypted versions stay in history.
+- Tests use made-up sample content (`tests/fixtures/members-sample.ts`), never the real content.

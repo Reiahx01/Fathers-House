@@ -1,0 +1,55 @@
+// @vitest-environment node
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { isSealed, unseal, WrongPassword, type Sealed } from '../../src/members/crypto';
+import { parseMembersPath } from '../../src/members/route';
+import { parseHash } from '../../src/app/router';
+
+const b64 = (u: Uint8Array) => Buffer.from(u).toString('base64');
+
+/** Seal sample data the same way the maintainer's build does (gzip → AES-256-GCM, PBKDF2-SHA-256). */
+async function seal(data: unknown, password: string, iter = 100000): Promise<Sealed> {
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const gz = await new Response(new Blob([JSON.stringify(data)]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: iter }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, gz));
+  return { v: 1, kdf: 'PBKDF2-SHA-256', iter, salt: b64(salt), iv: b64(iv), data: b64(ct) };
+}
+
+describe('members unlock', () => {
+  it('opens with the right password and refuses a wrong one', async () => {
+    const sealed = await seal({ hello: 'world' }, 'correct horse');
+    expect(isSealed(sealed)).toBe(true);
+    expect(await unseal(sealed, 'correct horse')).toEqual({ hello: 'world' });
+    expect(await unseal(sealed, '  correct horse ')).toEqual({ hello: 'world' });
+    await expect(unseal(sealed, 'Correct horse')).rejects.toBeInstanceOf(WrongPassword);
+  });
+
+  it('the committed members file is encrypted, well-formed and holds no readable content', () => {
+    const raw = readFileSync(join(process.cwd(), 'src/members/vault.enc.json'), 'utf8');
+    const sealed: unknown = JSON.parse(raw);
+    expect(isSealed(sealed)).toBe(true);
+    expect((sealed as Sealed).iter).toBeGreaterThanOrEqual(600000);
+    expect(Object.keys(sealed as object).sort()).toEqual(['data', 'iter', 'iv', 'kdf', 'salt', 'v']);
+    expect(raw).not.toMatch(/Presence|Anointing|Glory|Lion|Nelson/);
+  });
+});
+
+describe('members routes', () => {
+  it('parses hashes and sub-paths', () => {
+    expect(parseHash('#/members', [])).toEqual({ kind: 'members', path: '' });
+    expect(parseHash('#/members/faces/lion', [])).toEqual({ kind: 'members', path: 'faces/lion' });
+    expect(parseMembersPath('')).toEqual({ page: 'home' });
+    expect(parseMembersPath('pag')).toEqual({ page: 'pag' });
+    expect(parseMembersPath('presence')).toEqual({ page: 'topic', id: 'presence' });
+    expect(parseMembersPath('anointing')).toEqual({ page: 'anointing' });
+    expect(parseMembersPath('faces')).toEqual({ page: 'faces' });
+    expect(parseMembersPath('faces/eagle')).toEqual({ page: 'face', id: 'eagle' });
+    expect(parseMembersPath('notes/glory')).toEqual({ page: 'note', id: 'glory' });
+    expect(parseMembersPath('faces/../x')).toEqual({ page: 'missing' });
+    expect(parseMembersPath('nope')).toEqual({ page: 'missing' });
+  });
+});

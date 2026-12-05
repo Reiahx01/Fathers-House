@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.5.0 — 2026-12-05
+- **Members area** at `#/members`, reached from a new 🔒 Members button in the top bar. Password protected: the members
+  content is encrypted (AES-256-GCM, key from the password via PBKDF2-SHA-256, 600,000 rounds) and only unlocked in the
+  visitor's browser. The repo holds only the encrypted file (`src/members/vault.enc.json`); the password is never stored.
+- First members wing: **Presence · Anointing · Glory** (three-rings explorer, side-by-side table, "my three rings"
+  worksheet; presence size slider and fill picker; Seven Spirits picker; priest → king → emperor ladder; glory trust
+  tracker) and **the Eight Faces** (face wheel, "which face do I need?" finder across all eight, timed "try them on",
+  "my order"), with a study page for each face and the 13 full master notes.
+- Members text is rendered from a safe tree (whitelisted tags only, never HTML strings). Worksheets save on this device only.
+- `scripts/seal-members.mjs` re-encrypts the members content (to update it or change the password).
+- Glossary: removed a useless initial assignment.
+- Tooling: `@eslint/js` stays on 9 to match ESLint 9; Dependabot now skips major ESLint, `@eslint/js` and TypeScript
+  updates until typescript-eslint supports them.
+
 ## 0.4.1 — 2026-12-05
 - Stage 3: the angel tag practice moved out of the public site (planned for the members area).
 - README rewritten for visitors (the path, what to expect, the planned members area); developer notes moved to `docs/DEVELOPING.md`.

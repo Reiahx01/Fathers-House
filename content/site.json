@@ -91,7 +91,20 @@
       "not_found_title": "That page isn’t here.",
       "not_found_body": "The link may be old, or the stage may not be open yet.",
       "home_link": "Go to the start",
-      "intro_label": "Introduction"
+      "intro_label": "Introduction",
+      "members_link": "Members"
+    },
+    "members": {
+      "kicker": "Members",
+      "title": "Members area",
+      "lead": "For Nelson J. Castille's mentorship students: a study library of his teaching, starting with presence, anointing and glory, and the eight faces. Enter the password you were given.",
+      "password_label": "Password",
+      "unlock": "Unlock",
+      "unlocking": "Unlocking…",
+      "wrong": "That password didn't work. Check it and try again.",
+      "error": "The members area couldn't open. Please refresh and try again.",
+      "note": "Unlocking happens in your browser. Your password is never sent anywhere, and it's forgotten when you close this tab.",
+      "home_link": "Go to the members home"
     }
   },
   "about": {

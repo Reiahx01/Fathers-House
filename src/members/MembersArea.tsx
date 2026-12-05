@@ -1,0 +1,63 @@
+/**
+ * The members area (its own lazily loaded chunk). Shows the password gate until the content is
+ * unlocked, then the page for the current "#/members/..." route.
+ */
+
+import { useEffect, useRef } from 'react';
+import '../../assets/css/members.css';
+import { useApp } from '../app/AppContext';
+import { useMembers } from './MembersContext';
+import { Gate } from './Gate';
+import { parseMembersPath, membersHref } from './route';
+import { MembersHome } from './pages/MembersHome';
+import { PagHub } from './pages/PagHub';
+import { TopicPage } from './pages/TopicPage';
+import { AnointingPage } from './pages/AnointingPage';
+import { FacesHub } from './pages/FacesHub';
+import { NotePage } from './pages/NotePage';
+
+function Missing() {
+  const { site } = useApp();
+  return (
+    <div className="card" role="alert">
+      <h1 tabIndex={-1}>{site.ui.shell.not_found_title}</h1>
+      <p>{site.ui.shell.not_found_body}</p>
+      <p>
+        <a href={membersHref()}>{site.ui.members.home_link}</a>
+      </p>
+    </div>
+  );
+}
+
+export default function MembersArea({ path, focusOnShow }: { path: string; focusOnShow: boolean }) {
+  const { vault } = useMembers();
+  const { site } = useApp();
+  const box = useRef<HTMLDivElement>(null);
+  const route = parseMembersPath(path);
+  const key = `${vault ? 'open' : 'locked'}:${path}`;
+
+  useEffect(() => {
+    if (!vault) document.title = `${site.ui.members.title} · ${site.site_name}`;
+    if (focusOnShow || vault) box.current?.querySelector<HTMLElement>('h1')?.focus();
+    if (vault) window.scrollTo(0, 0);
+  }, [key, vault, focusOnShow, site]);
+
+  let page;
+  if (!vault) page = <Gate />;
+  else if (route.page === 'home') page = <MembersHome />;
+  else if (route.page === 'pag') page = <PagHub />;
+  else if (route.page === 'anointing') page = <AnointingPage />;
+  else if (route.page === 'faces') page = <FacesHub />;
+  else if (route.page === 'topic' || route.page === 'face') {
+    const data = route.page === 'topic' ? vault.topics[route.id] : vault.faces[route.id];
+    page = data ? <TopicPage page={data} kind={route.page} /> : <Missing />;
+  }
+  else if (route.page === 'note') page = vault.notes[route.id] ? <NotePage id={route.id} /> : <Missing />;
+  else page = <Missing />;
+
+  return (
+    <div ref={box} className="members" key={key}>
+      {page}
+    </div>
+  );
+}

@@ -121,3 +121,12 @@ textarea::placeholder { color: var(--dim); }
 .fruit-seg .state-thin[aria-pressed='true'] { background: rgba(233, 196, 106, 0.22); }
 .fruit-summary { color: var(--ink) !important; margin-top: 12px !important; }
 .fruit-thin { border-left: 3px solid rgba(233, 196, 106, 0.6); padding-left: 10px; }
+
+/* top bar: members button (shown on every page) */
+.topbar-end { display: inline-flex; align-items: center; gap: 10px; }
+.brand { text-decoration: none; }
+.members-btn {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 6px 14px; border-radius: 999px;
+  border: 1px solid rgba(169, 196, 232, 0.45); color: var(--ink); text-decoration: none; font-size: 14px;
+}
+.members-btn:hover { border-color: var(--moon); background: var(--raise); }

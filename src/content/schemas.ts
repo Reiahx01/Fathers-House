@@ -125,7 +125,8 @@ export const site: Schema = {
     ui: {
       type: 'object',
       props: {
-        shell: labels(['skip', 'preview_badge', 'loading', 'error_title', 'error_body', 'not_found_title', 'not_found_body', 'home_link', 'intro_label']),
+        shell: labels(['skip', 'preview_badge', 'loading', 'error_title', 'error_body', 'not_found_title', 'not_found_body', 'home_link', 'intro_label', 'members_link']),
+        members: labels(['kicker', 'title', 'lead', 'password_label', 'unlock', 'unlocking', 'wrong', 'error', 'note', 'home_link']),
         session: labels([
           'dialog_label', 'next', 'back', 'pause', 'resume', 'skip_timer', 'end', 'end_confirm', 'end_yes', 'end_no',
           'timer_done', 'what_came_title', 'what_came_placeholder', 'save_entry', 'skip_entry', 'offer_deeper',

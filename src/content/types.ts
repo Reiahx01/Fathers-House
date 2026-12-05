@@ -209,10 +209,25 @@ export interface ShellUi {
   not_found_body: string;
   home_link: string;
   intro_label: string;
+  members_link: string;
+}
+
+export interface MembersGateUi {
+  kicker: string;
+  title: string;
+  lead: string;
+  password_label: string;
+  unlock: string;
+  unlocking: string;
+  wrong: string;
+  error: string;
+  note: string;
+  home_link: string;
 }
 
 export interface SiteUi {
   shell: ShellUi;
+  members: MembersGateUi;
   session: SessionUi;
   journal: JournalUi;
   video: { watch: string; hide: string; frame_title: string };

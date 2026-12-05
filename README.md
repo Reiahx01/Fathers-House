@@ -28,12 +28,18 @@ The four stages after the doorway follow his teaching on the four Sons of Heru.
 - **Care built in.** Stages that touch grief or intense experiences carry a care note with crisis lines.
 - **Made for everyone.** Works on a phone, with a keyboard or screen reader, and with reduced motion.
 
-## Public teachings only
-Everything here comes from videos that are public on his YouTube channel. Class recordings, courses and members-only material are deliberately left out of this site.
+## Public teachings only, on the public path
+Everything on the five-stage path comes from videos that are public on his YouTube channel. Class recordings, courses and other non-public material are kept out of it.
 
-## Coming later: a members area
-A separate, private area is planned for **Nelson's mentorship students**. It would hold the fuller teaching that isn't public: study notes on his classes and courses, master notes, interactive study pages, and practices that need more context than a public page can give (for example, the angel tag practice from Stage 3).
-It isn't built yet: how it's offered, and how students would get access, is Nelson's call.
+## The members area
+For **Nelson's mentorship students** there's a password-protected members area. Tap **🔒 Members** in the top bar (or go to [#/members](https://reiahx01.github.io/Fathers-House/#/members)) and enter the password you were given.
+
+It's a study library of his fuller teaching. The first wing covers:
+- **Presence · Anointing · Glory.** Three nested rings to explore, compared side by side, with his three-circle worksheet. There are pages for each one: a presence-size slider, a Seven Spirits picker, the priest → king → emperor ladder and a glory trust tracker.
+- **The Eight Faces.** A face wheel, a "which face do I need?" finder, a timed "try them on" walk through all eight, and a study page for each face (healthy and shadow, practices, journal, traditions, where the teachings disagree).
+- **The full master notes** behind these pages, with every source named and fact flags (⚠️) for study.
+
+**How it's protected:** the members content is stored only in encrypted form, and it unlocks in your own browser when you enter the password. The password isn't sent or saved anywhere, and the content is forgotten when you close the tab. Anything you write in the worksheets stays on your device. More wings will follow.
 
 ## Credits
 Teaching: **Nelson J. Castille**, [caveofmystery.org](https://www.caveofmystery.org) · [YouTube @caveofmystery](https://www.youtube.com/@caveofmystery).
@@ -44,4 +50,4 @@ The site is a small React + TypeScript app, tested and published automatically f
 
 ## License
 - **Code:** [MIT](LICENSE) © 2026 Ahnrei Williams. Covers `src/`, `tests/`, `assets/css/`, the HTML shell and config.
-- **Content (`content/`):** not covered by the MIT license. Nelson J. Castille's quotes and videos remain his; the guide text is © Ahnrei Williams, all rights reserved for now. See [content/NOTICE.md](content/NOTICE.md).
+- **Content (`content/` and the encrypted members content, `src/members/vault.enc.json`):** not covered by the MIT license. Nelson J. Castille's quotes and videos remain his; the guide text is © Ahnrei Williams, all rights reserved for now. See [content/NOTICE.md](content/NOTICE.md).

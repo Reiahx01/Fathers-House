@@ -55,3 +55,8 @@ React 19 + TypeScript, built by Vite, published to GitHub Pages by CI. No server
 ## 6. Tone of the words (if asked to draft copy)
 Warm, neutral, short lines, phone-sized. Keep his terms (Royal Family, Yeshua, Elohim, Smai Tawi…) and give each a glossary entry.
 Attribute teaching to him ("He teaches…"). Never promise outcomes, give medical or mental-health advice, or speak for Nelson.
+
+## Members area rules
+- Never commit decrypted members content or the password. Only `src/members/vault.enc.json` (encrypted) belongs in the repo.
+- Never put real members text in tests, fixtures, logs or docs. Use `tests/fixtures/members-sample.ts`.
+- Render members text only through `src/members/Rich.tsx`.
