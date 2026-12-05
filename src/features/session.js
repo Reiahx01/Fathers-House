@@ -187,6 +187,7 @@ export function createSession(ctx, { onFinish }) {
       lastFocus = document.activeElement;
       tone.unlock();
       state = { practice, length, steps: practice[length].steps, index: 0, countdown: null };
+      safety.textContent = practice.safety || ctx.stage.safety;
       root.hidden = false;
       document.body.classList.add('no-scroll');
       showStep();

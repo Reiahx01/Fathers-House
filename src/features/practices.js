@@ -35,6 +35,7 @@ export function renderPractices(ctx, session) {
       detail,
       h('h3', {}, current.title),
       h('p', {}, ctx.glossary.rich(current.why)),
+      current.safety ? h('p', { class: 'practice-note' }, h('b', {}, `${ctx.site.ui.practice_note_label}: `), current.safety) : null,
       h('div', { class: 'seg', role: 'group', 'aria-label': cfg.length_label }, lengthBtn('short'), lengthBtn('deeper')),
       h(
         'ol',
