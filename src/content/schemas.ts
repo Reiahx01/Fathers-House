@@ -71,8 +71,8 @@ export const stage: Schema = {
     color: shortText,
     intro: {
       type: 'object',
-      props: { his_words: quote, guide: { type: 'array', items: text, min: 1 }, heart_line: quote },
-      optional: ['heart_line'],
+      props: { his_words: quote, guide: { type: 'array', items: text, min: 1 }, heart_line: quote, heart_line_video_open: 'boolean' },
+      optional: ['heart_line', 'heart_line_video_open'],
     },
     care,
     cards: { type: 'array', items: card, min: 1 },

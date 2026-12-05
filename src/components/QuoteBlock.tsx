@@ -8,9 +8,11 @@ interface Props {
   size?: 'sm' | 'md' | 'lg';
   teacher?: string;
   watch?: boolean;
+  /** Show the video open by default. */
+  videoOpen?: boolean;
 }
 
-export function QuoteBlock({ quote, size = 'md', teacher, watch = true }: Props) {
+export function QuoteBlock({ quote, size = 'md', teacher, watch = true, videoOpen = false }: Props) {
   return (
     <>
       <p className={`quote quote-${size}`}>{quote.text}</p>
@@ -18,7 +20,7 @@ export function QuoteBlock({ quote, size = 'md', teacher, watch = true }: Props)
         {teacher ? `${teacher} · ` : ''}
         {quote.video_title} · {quote.start}
       </p>
-      {watch ? <WatchButton quote={quote} /> : null}
+      {watch ? <WatchButton quote={quote} startOpen={videoOpen} /> : null}
     </>
   );
 }

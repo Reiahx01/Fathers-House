@@ -5,9 +5,10 @@ import { useApp } from '../app/AppContext';
 import { embedUrl } from '../core/url';
 import type { Quote } from '../content/types';
 
-export function WatchButton({ quote }: { quote: Quote }) {
+/** `startOpen` shows the video straight away (the button can still hide it). */
+export function WatchButton({ quote, startOpen = false }: { quote: Quote; startOpen?: boolean }) {
   const { allowlist, site } = useApp();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(startOpen);
   if (!allowlist.has(quote.youtube_id)) return null;
   const ui = site.ui.video;
   return (

@@ -71,7 +71,7 @@ export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: bo
             <RichText text={p} />
           </p>
         ))}
-        {stage.intro.heart_line ? <QuoteBlock quote={stage.intro.heart_line} /> : null}
+        {stage.intro.heart_line ? <QuoteBlock quote={stage.intro.heart_line} videoOpen={stage.intro.heart_line_video_open === true} /> : null}
       </section>
       {stage.page.layout.map((id) => {
         const SectionComponent = SECTION_COMPONENTS[id];

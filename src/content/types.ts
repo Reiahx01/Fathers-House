@@ -136,7 +136,7 @@ export interface Stage {
   name: string;
   subtitle?: string;
   color: string;
-  intro: { his_words: Quote; guide: string[]; heart_line?: Quote };
+  intro: { his_words: Quote; guide: string[]; heart_line?: Quote; heart_line_video_open?: boolean };
   care?: Care;
   cards: Card[];
   practices: Practice[];

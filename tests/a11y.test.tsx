@@ -89,3 +89,11 @@ describe('glossary', () => {
     expect(document.activeElement).toBe(term);
   });
 });
+
+describe('stage 0 intro video', () => {
+  it('shows the "You\u2019re Trying Too Hard" video open by default', async () => {
+    const { container } = await renderStage('stage-0');
+    const frame = container.querySelector('.guide iframe');
+    expect(frame?.getAttribute('src')).toContain('oQgeLYROdKo');
+  });
+});
