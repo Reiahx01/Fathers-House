@@ -278,7 +278,7 @@
         "minutes": 20,
         "steps": [
           {
-            "text": "Go through all nine. For each, tap: shows · growing · thin.",
+            "text": "Go through all nine in the tracker below. For each, tap: shows · growing · thin.",
             "timer": "6:00"
           },
           {
@@ -448,6 +448,7 @@
     "layout": [
       "care",
       "practices",
+      "fruit",
       "cards",
       "ready",
       "journal"
@@ -471,7 +472,78 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "fruit": {
+        "heading": "The nine fruit",
+        "lead": "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control. For each, tap what's true today. No judgment: he says the fruit is the last thing to grow.",
+        "summary": "Shows {shows} · Growing {growing} · Thin {thin}",
+        "thin_prompt": "Pick one marked thin. Ask Holy Spirit: “Where would this help someone near me?”",
+        "history": "Days you've taken stock: {n}",
+        "clear": "Clear today",
+        "saved": "Saved on this device.",
+        "quote": {
+          "text": "Trees don’t eat their own fruit.",
+          "video_title": "The Gifts of the Spirit",
+          "youtube_id": "pthfZ2wWynE",
+          "start": "20:10",
+          "start_s": 1210,
+          "confirmed": true
+        }
       }
+    },
+    "fruit": {
+      "items": [
+        {
+          "id": "love",
+          "label": "Love"
+        },
+        {
+          "id": "joy",
+          "label": "Joy"
+        },
+        {
+          "id": "peace",
+          "label": "Peace"
+        },
+        {
+          "id": "patience",
+          "label": "Patience"
+        },
+        {
+          "id": "kindness",
+          "label": "Kindness"
+        },
+        {
+          "id": "goodness",
+          "label": "Goodness"
+        },
+        {
+          "id": "faithfulness",
+          "label": "Faithfulness"
+        },
+        {
+          "id": "gentleness",
+          "label": "Gentleness"
+        },
+        {
+          "id": "self_control",
+          "label": "Self-control"
+        }
+      ],
+      "states": [
+        {
+          "id": "shows",
+          "label": "Shows"
+        },
+        {
+          "id": "growing",
+          "label": "Growing"
+        },
+        {
+          "id": "thin",
+          "label": "Thin"
+        }
+      ]
     }
   }
 }
