@@ -168,6 +168,8 @@ export interface WingData {
   blurb: string;
   body: Rich;
   starts: { label: string; intent: string; aim: string }[];
+  /** Pronunciations for directory entries, keyed by entry title. */
+  say?: Record<string, { respell: string; speak: string }>;
 }
 
 export type MembersUi = Record<string, string | string[]>;

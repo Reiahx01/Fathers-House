@@ -11,6 +11,7 @@ import { Pager } from './Pager';
 import { useLabel } from './MembersContext';
 import { groupByH3, pageCount, pageOf, plainOf } from './paging';
 import type { Rich as RichT, RichNode } from './types';
+import { SpeakButton, useSayFor } from './SpeakButton';
 
 export const DIRECTORY_MIN = 8;
 const DIR_SIZE = 6;
@@ -94,15 +95,23 @@ function Directory({ groups }: { groups: { title: string; id?: string; nodes: Ri
       </p>
       <div className="m-dir-list">
         {pageOf(shown, cur, DIR_SIZE).map((g, i) => (
-          <details className="card m-detail" key={`${g.title}-${i}`} open={shown.length <= 2}>
-            <summary id={g.id ? `n-${g.id}` : undefined}>{g.title}</summary>
-            <Blocks nodes={g.nodes} />
-          </details>
+          <DirEntry key={`${g.title}-${i}`} g={g} open={shown.length <= 2} />
         ))}
       </div>
       {shown.length ? null : <p className="muted">{t('finder_none')}</p>}
       <Pager page={cur} count={count} onChange={setPage} label={t('pg_entries')} compact />
     </div>
+  );
+}
+
+function DirEntry({ g, open }: { g: { title: string; id?: string; nodes: RichT }; open: boolean }) {
+  const say = useSayFor(g.title);
+  return (
+    <details className="card m-detail" open={open}>
+      <summary id={g.id ? `n-${g.id}` : undefined}>{g.title}</summary>
+      {say ? <SpeakButton term={g.title.replace(/^\d+\.\s*/, '')} say={say} /> : null}
+      <Blocks nodes={g.nodes} />
+    </details>
   );
 }
 

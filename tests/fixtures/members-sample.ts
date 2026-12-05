@@ -37,6 +37,8 @@ export const sampleVault: MembersVault = {
     pg_sections: 'Sections of {x}',
     pg_search_rows: 'Search {n} rows',
     pg_search_entries: 'Search {n} entries',
+    say_hear: 'Hear it',
+    say_label: 'Hear how {term} is pronounced',
   },
   notes: {
     lion: { title: 'The Lion (sample note)', toc: [[2, 'one', 'One']], body: [{ t: 'h2', id: 'one', c: ['One'] }, { t: 'p', c: ['Body text with ', { t: 'a', h: '@one', c: ['an anchor'] }, '.'] }] },
@@ -103,6 +105,7 @@ export const sampleVault: MembersVault = {
     sample: {
       id: 'sample', title: 'Sample wing', emoji: '⚡', color: '#38bdf8', kicker: 'Sample', group: 'Study wings', blurb: 'A sample.',
       starts: [{ label: 'Work with it', intent: 'I work with it.', aim: '' }],
+      say: { 'Entry 0': { respell: 'EN-tree', speak: 'en-tree' } },
       body: [
         { t: 'p', c: ['What this is.'] },
         { t: 'h2', id: 'one', c: ['1. Directory'] },

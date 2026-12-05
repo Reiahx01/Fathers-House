@@ -262,3 +262,7 @@ a.primary { color: var(--moon-ink); }
   line-height: 1.65;
 }
 .members .m-body :is(ul, ol) > li > :is(ul, ol) { margin-top: 0.5em; }
+
+/* audio-only pronunciation in directories */
+.m-say { margin: 4px 0 10px; }
+.m-say-note { margin: 0 0 6px; }

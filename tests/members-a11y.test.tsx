@@ -92,3 +92,31 @@ describe('wing pages', () => {
     expect(t.container.querySelectorAll('.m-paged tbody tr').length).toBe(1);
   });
 });
+
+describe('audio-only pronunciation', () => {
+  it('speaks the respelling with the browser voice, no video player', () => {
+    const spoken: string[] = [];
+    const g = globalThis as unknown as Record<string, unknown>;
+    g.SpeechSynthesisUtterance = class {
+      rate = 1;
+      lang = '';
+      onend = null;
+      onerror = null;
+      text: string;
+      constructor(text: string) {
+        this.text = text;
+      }
+    };
+    g.speechSynthesis = { speaking: false, cancel() {}, speak(u: { text: string }) { spoken.push(u.text); } };
+    try {
+      const { container } = renderUnlocked('sample/2');
+      const btn = screen.getByRole('button', { name: 'Hear how Entry 0 is pronounced' });
+      fireEvent.click(btn);
+      expect(spoken).toEqual(['en-tree']);
+      expect(container.querySelector('iframe')).toBeNull();
+    } finally {
+      delete g.speechSynthesis;
+      delete g.SpeechSynthesisUtterance;
+    }
+  });
+});

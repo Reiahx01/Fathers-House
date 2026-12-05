@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.1 — 2026-12-05
+- **Members: Neteru Encyclopedia pronunciations.** Every one of the 71 entries has a 🔊 "Hear it" button and a written
+  respelling. It's audio only: the browser's own speech voice reads the respelling (no files, no video player). If a
+  browser has no speech voice, only the respelling shows.
+
 ## 0.10.0 — 2026-12-05
 - **Hear him say it:** a 🔊 button beside each Kemetic word plays the few seconds of a public video where Nelson says it
   (Kemet, neter/neteru, Heru, Set, Smai Tawi, the four Sons and each one, Tehuti, Amen/Ra/Ptah), with a rough respelling.
