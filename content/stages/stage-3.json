@@ -180,89 +180,6 @@
       "safety": "Noticing only, never forcing. If something feels off or frightening, stop, turn your attention to Yeshua, and end the practice."
     },
     {
-      "id": "p3-tag",
-      "title": "Angel tag",
-      "why": "A game he played with friends: a gentle scan of the room by faith, asking simple questions. It’s about noticing what may already be there, not calling anything in.",
-      "sources": [
-        {
-          "youtube_id": "yWityhdEhZw"
-        }
-      ],
-      "short": {
-        "minutes": 5,
-        "steps": [
-          {
-            "text": "Sit still. Focus on the presence in the room. Ask Holy Spirit to lead you.",
-            "timer": "1:00"
-          },
-          {
-            "text": "By faith, let your attention move through the room like a gentle sonar scan. Are any angels here? How many? Let the answer come; don’t guess.",
-            "timer": "1:30",
-            "phase": "listen"
-          },
-          {
-            "text": "Where are they? One here, one there.",
-            "timer": "1:00",
-            "phase": "listen"
-          },
-          {
-            "text": "Pick one. Ask: holy or unholy? If anything feels unholy or frightening, stop here, ask Yeshua or Holy Spirit to deal with it, and end the practice.",
-            "timer": "1:00"
-          },
-          {
-            "text": "If it feels holy: what is its name? What is its purpose? Write down what came.",
-            "timer": "0:30"
-          }
-        ]
-      },
-      "deeper": {
-        "minutes": 20,
-        "steps": [
-          {
-            "text": "Sit somewhere quiet with your journal. Remember you can stop at any step.",
-            "timer": "1:00"
-          },
-          {
-            "text": "Settle into the presence. Ask Holy Spirit to lead and to show you only what’s good for you.",
-            "timer": "3:00"
-          },
-          {
-            "text": "By faith, scan the room. Are there any here? How many?",
-            "timer": "3:00",
-            "phase": "listen"
-          },
-          {
-            "text": "Where are they in the room? Note each place.",
-            "timer": "3:00",
-            "phase": "listen"
-          },
-          {
-            "text": "Take them one at a time. First: holy or unholy? If anything feels unholy or frightening, stop, ask Yeshua or Holy Spirit to deal with it, and leave the practice.",
-            "timer": "3:00"
-          },
-          {
-            "text": "For one that feels holy, ask: What is your name? What is your purpose? Why are you here? He says to sit with questions longer.",
-            "timer": "5:00",
-            "phase": "listen"
-          },
-          {
-            "text": "Say thank you. Write down what you noticed.",
-            "timer": "2:00"
-          }
-        ]
-      },
-      "what_came": "How many did I sense, where were they, and what did I learn?",
-      "quote": {
-        "text": "Is that one holy or unholy? Okay, what is its name? What is its purpose? Why is it here?",
-        "video_title": "Mechanics of the Presence of God",
-        "youtube_id": "yWityhdEhZw",
-        "start": "16:00",
-        "start_s": 960,
-        "confirmed": true
-      },
-      "safety": "This is noticing and asking, never chasing or summoning. Don’t try to call anything to you. If anything feels unholy, frightening or distressing, stop, turn to Yeshua or Holy Spirit, and end the practice. If unsettling experiences continue, talk to a doctor or someone you trust."
-    },
-    {
       "id": "p3-entourage",
       "title": "Notice the whole entourage",
       "why": "He teaches that the royal family never travels alone. When you’re with one of them, look around: who did they bring? Acknowledging them is part of the relationship.",
@@ -502,7 +419,7 @@
     "sections": {
       "practices": {
         "heading": "Practice",
-        "lead": "Four practices for seeing and creating. Pick one, choose short or deeper, and begin. Go gently: you can stop at any step.",
+        "lead": "Three practices for seeing and creating. Pick one, choose short or deeper, and begin. Go gently: you can stop at any step.",
         "short": "Short · about {m} min",
         "deeper": "Deeper · about {m} min",
         "begin": "Begin",
