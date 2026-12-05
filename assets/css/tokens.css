@@ -1,0 +1,30 @@
+:root {
+  /* colour */
+  --ink: #e8ecf5;
+  --soft: #b9c3d6;
+  --dim: #8c97ad;
+  --moon: #a9c4e8;
+  --moon-ink: #0b1226;
+  --night: #0b1226;
+  --deep: #05070f;
+  --line: rgba(169, 196, 232, 0.18);
+  --raise: rgba(169, 196, 232, 0.07);
+  --raise-on: rgba(169, 196, 232, 0.2);
+  --panel: #121b36;
+  --ok: #6fcf97;
+  --warn: #e9c46a;
+  --stage-0: #cfd6e2;
+  --stage-1: #6fcf97;
+  --stage-2: #6aa8ff;
+  --stage-3: #ff7a6b;
+  --stage-4: #f4f6fb;
+
+  /* type */
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+
+  /* shape */
+  --radius: 18px;
+  --radius-sm: 12px;
+  --tap: 44px; /* minimum touch target */
+}
