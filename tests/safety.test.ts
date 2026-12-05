@@ -1,11 +1,12 @@
+// @vitest-environment node
 /** Source scan for patterns this project bans (belt and braces with the lint rules). */
 import { describe, expect, it } from 'vitest';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { CSP, CSP_DIRECTIVES } from '../csp';
 
-const root = fileURLToPath(new URL('..', import.meta.url));
+// Vitest runs from the repo root.
+const root = process.cwd();
 
 function walk(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {

@@ -43,7 +43,11 @@ export function SessionDialog({ state, dispatch, onFinish, tone, stageSafety }: 
   useEffect(() => {
     const d = ref.current;
     if (!d) return;
-    if (open && !d.hasAttribute('open')) openDialog(d);
+    if (open && !d.hasAttribute('open')) {
+      openDialog(d);
+      // Child effects ran before the dialog opened, so focus the main action now that it can take focus.
+      d.querySelector<HTMLElement>('.row .primary')?.focus();
+    }
     if (!open && d.hasAttribute('open')) closeDialog(d);
     document.body.classList.toggle('no-scroll', open);
   }, [open]);

@@ -1,14 +1,15 @@
+// @vitest-environment node
 /** Every content file must pass the same checks the browser runs (and a few more). */
 import { describe, expect, it } from 'vitest';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { checkStage, loadShared, STAGE_SLUGS } from '../src/content/load';
 import { collectQuotes } from '../src/content/rules';
 import { parseClock } from '../src/core/format';
 import type { Stage } from '../src/content/types';
 
-const root = fileURLToPath(new URL('..', import.meta.url));
+// Vitest runs from the repo root.
+const root = process.cwd();
 const readJson = (rel: string): unknown => JSON.parse(readFileSync(join(root, rel), 'utf8'));
 const shared = loadShared();
 const stageFiles = readdirSync(join(root, 'content/stages')).filter((f) => f.endsWith('.json'));
