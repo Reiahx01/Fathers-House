@@ -34,10 +34,16 @@ Rules: no circular imports; features never fetch content themselves; pages hold 
 - **`features/glossary.js`**: pure `tokenize()` + accessible popover.
 
 ## Adding a stage
-1. Add `content/stages/stage-N.json` (same shape as stage-0; see docs/CONTENT.md).
-2. Add any new public videos to `content/public-sources.json`.
-3. Add a page (e.g. `stage-1/index.html` with `data-stage="stage-1"` and paths adjusted), or add routing when there are several stages.
-4. `npm run check`.
+1. Add `content/stages/stage-N.json` (see docs/CONTENT.md). List the sections you want in `page.layout`, in order.
+2. Add any new public videos to `content/public-sources.json` (maintainer only).
+3. Add `stage-N/index.html`: copy `stage-1/index.html` and change `data-stage` and the title/description. Keep `data-root="../"`.
+4. Give the stage a `path` in `content/site.json` → `ui.nav.stages` so the menu links to it.
+5. `npm run check`.
+
+## Page layout
+`src/pages/stage.js` renders the hero and introduction, then each id in `page.layout` through a small registry
+(`care`, `sense`, `practices`, `notice`, `cards`, `ready`, `journal`). A new kind of section means: a module in
+`src/features/`, an entry in that registry, and the id added to `SECTIONS` in `src/content/schemas.js`.
 
 ## Security model
 See [SECURITY.md](../SECURITY.md). The CSP in `index.html` is the outer wall; `dom.js` and the safety scan are the inner one.

@@ -8,7 +8,7 @@ All visible words live in `content/`. Code never contains copy.
 | `site.json` | Site name, teacher, UI labels (`ui.session`, `ui.journal`, `ui.video`, `ui.glossary`), footer, About |
 | `glossary.json` | Terms: `term`, `plain`, optional `bridges` (`church`, `other_path`), optional `quote`, `match` (words that link to it) |
 | `public-sources.json` | `{ youtube_id, title }` for every public video the site may reference |
-| `stages/stage-N.json` | One stage: intro, cards, practices, ready-when, journal prompts, safety line, page copy |
+| `stages/stage-N.json` | One stage: intro, optional `care` note, cards, practices, ready-when, journal prompts, safety line, page copy and `page.layout` |
 
 ## The quote object
 ```json
@@ -29,3 +29,10 @@ All visible words live in `content/`. Code never contains copy.
 
 ## Checking your change
 `npm run validate` reports every problem with its path, e.g. `stage-0.practices[1].short.steps[2].timer: does not match …`.
+
+## Stage page layout
+`page.layout` lists the sections to show, in order. Allowed ids: `care`, `sense`, `practices`, `notice`, `cards`, `ready`, `journal`.
+- `care` needs the stage's `care` object: `{ "title", "text", "help": ["…"] }` (crisis lines).
+- `sense` needs `page.sense_options`; `notice` needs `page.notice_items`.
+- Every section except `care` needs its headings in `page.sections.<id>`.
+- A practice may have a `safety` line: it's shown above the steps and at the foot of the session in place of the stage's own line.
