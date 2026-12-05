@@ -24,3 +24,8 @@ test('catches a duplicated section', () => {
   const stage = { n: 1, page: { layout: ['cards', 'cards'], sections: { cards: {} } } };
   assert.ok(checkStageRules('stage-1', stage).some((p) => p.includes('twice')));
 });
+
+test('catches a fruit section without page.fruit', () => {
+  const stage = { n: 1, page: { layout: ['fruit'], sections: { fruit: {} } } };
+  assert.ok(checkStageRules('stage-1', stage).some((p) => p.includes('"fruit"')));
+});
