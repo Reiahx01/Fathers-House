@@ -193,3 +193,11 @@ a.primary { color: var(--moon-ink); }
 .m-steps li { margin: 8px 0; color: var(--soft); }
 .m-steps b { color: var(--ink); }
 @media (max-width: 520px) { .m-work-bar li { font-size: 0; padding: 4px; } .m-work-bar li.now { font-size: 12px; } }
+
+.m-quote { font-family: var(--serif); font-style: italic; font-size: 19px; color: var(--ink) !important; border-left: 3px solid color-mix(in srgb, var(--accent) 60%, transparent); padding: 2px 0 2px 14px; margin: 14px 0; text-align: left; }
+.m-hero .m-quote { max-width: 620px; margin: 14px auto; }
+.m-work .sess-text { font-size: 17px; line-height: 1.55; max-width: 640px; margin: 0 auto; }
+.m-work .sess-text p { font-size: 17px; }
+.m-work .sess-text > p:first-of-type { font-size: 19px; color: var(--ink); }
+.m-work .sess-text button { font-size: 15px; }
+.m-work .m-work-timer button { font-size: 16px; min-height: var(--tap); }
