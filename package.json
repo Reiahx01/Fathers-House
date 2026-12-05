@@ -1,0 +1,17 @@
+{
+  "name": "fathers-house",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Father's House: a gentle guide to sonship from Nelson J. Castille's public teachings.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/",
+    "validate": "node scripts/validate-content.mjs",
+    "check:safety": "node scripts/check-safety.mjs",
+    "check": "npm run validate && npm run check:safety && npm test"
+  }
+}
