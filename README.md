@@ -3,10 +3,10 @@
 A gentle, phone-first guide to **sonship**, built from Nelson J. Castille's **public** teachings.
 Each step offers short practices, a private journal, and his own words linked to the exact moment in his videos.
 
-> **Status: early preview (Stage 0, "Come home").** Expect heavy changes.
+> **Status: early preview (Stage 0 "Come home" and Stage 1 "Imsety").** Expect heavy changes.
 > Not an official Cave of Mystery site. Not medical or mental-health advice.
 
-**Live preview:** https://reiahx01.github.io/Fathers-House/
+**Live preview:** https://reiahx01.github.io/Fathers-House/ · Stage 1: https://reiahx01.github.io/Fathers-House/stage-1/
 
 ## Principles
 - **Public sources only.** Every video must be listed in [`content/public-sources.json`](content/public-sources.json). The build fails, and the page refuses to render, if anything else slips in.
@@ -25,13 +25,14 @@ Opening `index.html` straight from disk won't work, because browsers block loadi
 
 ## Project layout
 ```
-index.html               page shell (strict Content-Security-Policy)
+index.html               Stage 0 page shell (strict Content-Security-Policy)
+stage-1/index.html       Stage 1 page shell
 assets/css/              tokens → base → components → session
 content/                 ALL words live here, as JSON (see docs/CONTENT.md)
   site.json              site-wide labels, About, footer
   glossary.json          tap-to-explain terms
   public-sources.json    allowlist of public videos
-  stages/stage-0.json    one file per stage
+  stages/stage-N.json    one file per stage (sections chosen by page.layout)
 src/
   main.js                entry point: load → validate → render (fails closed)
   core/                  dom (safe element builder), storage, validate, sources, format

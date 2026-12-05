@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 — 2026-12-05
+- Added **Stage 1 · Imsety** (`stage-1/`): six teaching cards, four heart-work practices, a care note with crisis-line links, and practice-specific safety notes shown before you begin and during the session.
+- Stage pages are now built from `page.layout` in each stage's JSON, so stages can include different sections without code changes.
+- Added a "path" menu across the stages (later stages marked coming soon) and a per-stage accent colour.
+- Content checks now verify file name ↔ stage number and that every layout section has its content.
+- CI actions updated to `actions/checkout@v7` and `actions/setup-node@v7` (Dependabot).
+
 ## 0.2.0 — 2026-12-04
 - Restructured into a modular, dependency-free codebase: content in JSON, small ES modules, safe DOM builder.
 - Added content schemas, a public-source allowlist guard, a safety scan, unit tests and CI.
