@@ -65,7 +65,7 @@ export function Hero({ emoji, kicker, title, lead, chips, line }: { emoji: strin
         </ul>
       ) : null}
       {line?.length ? (
-        <p className="quote quote-md">
+        <p className="m-quote">
           <Rich nodes={line} />
         </p>
       ) : null}
