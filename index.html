@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Come home · Father's House</title>
+<meta name="description" content="Stage 0 of Father's House: learning to sit, talk and listen in the presence, from Nelson J. Castille's public teachings.">
+<style>
+:root{--ink:#e8ecf5;--soft:#b9c3d6;--dim:#8c97ad;--moon:#a9c4e8;--moonink:#0b1226;--night:#0b1226;--deep:#05070f;--line:rgba(169,196,232,.18);--raise:rgba(169,196,232,.07);--s0:#cfd6e2;--ok:#6fcf97;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:radial-gradient(120% 80% at 50% 0%,var(--night) 0%,var(--deep) 70%) fixed;color:var(--ink);font-family:var(--sans);line-height:1.55;min-height:100vh;overflow-x:hidden}
+.sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:28px 20px 80px}
+a{color:var(--moon)}button{font:inherit;color:inherit;cursor:pointer}
+.brand{font-family:var(--serif);color:var(--dim);font-size:15px;letter-spacing:.3px;display:flex;justify-content:space-between;align-items:center}
+.preview{font-size:12px;color:#e9c46a;border:1px solid rgba(233,196,106,.4);border-radius:999px;padding:2px 10px}
+.hero{text-align:center;padding:40px 0 10px}
+.orb{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;background:radial-gradient(circle at 50% 45%,rgba(207,214,226,.95) 0%,rgba(207,214,226,.35) 38%,rgba(207,214,226,0) 70%);filter:drop-shadow(0 0 30px rgba(207,214,226,.45))}
+.kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--s0)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(36px,7vw,52px);margin:6px 0 4px}
+h2{font-family:var(--serif);font-weight:400;font-size:28px;margin:56px 0 6px}
+h2+p.lead{margin-top:0}
+.lead{color:var(--soft);font-size:16px}
+.quote{font-family:var(--serif);font-size:22px;line-height:1.45;margin:18px 0 6px}
+.quote::before{content:"\201C"}.quote::after{content:"\201D"}
+.cite{color:var(--dim);font-size:13px;margin:0 0 6px}
+.guide p{font-size:17px;margin:10px 0;color:var(--ink)}
+.card{background:var(--raise);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:14px 0}
+.card h3{font-family:var(--serif);font-weight:400;font-size:22px;margin:0 0 6px}
+.card p{margin:6px 0;color:var(--soft)}
+.term{background:none;border:0;padding:0;color:inherit;border-bottom:1px dashed var(--moon)}
+.primary{background:var(--moon);color:var(--moonink);border:0;border-radius:999px;padding:13px 22px;font-weight:600;min-height:48px}
+.ghost{background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 16px;min-height:44px;color:var(--ink)}
+.ghost:hover,.chip:hover{border-color:rgba(169,196,232,.5)}
+.watch{background:none;border:0;color:var(--moon);padding:8px 0;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.vid{position:relative;aspect-ratio:16/9;margin:10px 0;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:15px;color:var(--soft);min-height:42px}
+.chip[aria-pressed="true"]{background:rgba(169,196,232,.2);color:var(--ink);border-color:rgba(169,196,232,.55)}
+.seg{display:inline-flex;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{background:none;border:0;border-radius:999px;padding:9px 14px;font-size:14px;color:var(--soft)}
+.seg button[aria-pressed="true"]{background:rgba(169,196,232,.2);color:var(--ink)}
+.picker{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+@media(max-width:560px){.picker{grid-template-columns:1fr}}
+.pick{text-align:left;background:var(--raise);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.pick b{display:block;font-family:var(--serif);font-weight:400;font-size:19px;margin-bottom:4px}
+.pick span{color:var(--soft);font-size:14px}
+.pick[aria-pressed="true"]{border-color:rgba(207,214,226,.7);background:rgba(207,214,226,.12)}
+/* session */
+.session{position:fixed;inset:0;z-index:30;background:radial-gradient(100% 70% at 50% 30%,#0e1730 0%,#03050b 80%);display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+.session.on{display:flex}
+.session .top{position:absolute;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;color:var(--dim);font-size:14px}
+.session .stext{font-family:var(--serif);font-size:clamp(22px,4.4vw,30px);line-height:1.4;max-width:560px;margin:18px 0}
+.breath{width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(207,214,226,.55) 0%,rgba(207,214,226,.08) 60%,transparent 72%);margin:8px auto}
+.phase{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--s0);min-height:20px}
+.phase.listen{color:var(--moon)}
+.clock{font-variant-numeric:tabular-nums;font-size:40px;font-family:var(--serif);margin:4px 0 10px}
+.bar{width:min(420px,80vw);height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin:0 auto 18px}
+.bar i{display:block;height:100%;width:0;background:var(--s0);transition:width 1s linear}
+.phasebar{display:flex;width:min(420px,80vw);gap:4px;margin:0 auto 8px}
+.phasebar span{height:6px;border-radius:4px;background:var(--line)}
+.phasebar span.talk{background:rgba(207,214,226,.45)}.phasebar span.listen{background:rgba(169,196,232,.75)}
+.phasebar span.now{outline:2px solid var(--ink)}
+.safety{color:var(--dim);font-size:13px;margin-top:22px;max-width:460px}
+textarea,input[type=text]{width:100%;background:var(--raise);border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--ink);font:inherit;font-size:16px}
+textarea{min-height:90px;resize:vertical}
+textarea::placeholder,input::placeholder{color:var(--dim)}
+.saved{color:var(--ok);font-size:13px;min-height:18px}
+/* room */
+.room{display:grid;grid-template-columns:1fr minmax(0,280px);gap:18px;align-items:center}
+@media(max-width:620px){.room{grid-template-columns:1fr}}
+svg.roomviz{width:100%;max-width:280px;margin:0 auto;display:block}
+.zone{cursor:pointer;transition:fill-opacity .3s}
+.ready li{list-style:none;margin:10px 0;display:flex;gap:12px;align-items:flex-start}
+.ready ul{padding:0}
+.ready input{width:22px;height:22px;margin-top:3px;accent-color:var(--s0);flex:none}
+.ready small{display:block;color:var(--dim);font-size:13px;margin-top:2px}
+.entries .e{border-top:1px solid var(--line);padding:10px 0}
+.entries .e small{color:var(--dim)}
+.entries .e p{margin:4px 0;color:var(--ink);white-space:pre-wrap}
+.pop{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:min(520px,calc(100% - 32px));background:#121b36;border:1px solid rgba(169,196,232,.35);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px rgba(0,0,0,.55);z-index:40;display:none}
+.pop.on{display:block}.pop h4{margin:0 0 6px;font-family:var(--serif);font-weight:400;font-size:21px}
+.pop p{margin:0 0 8px;color:var(--soft)}.pop .br{font-size:13px;color:var(--dim)}
+.pop .x{position:absolute;right:10px;top:6px;background:none;border:0;color:var(--soft);font-size:24px}
+footer{margin-top:60px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+footer p{margin:6px 0}
+@media (prefers-reduced-motion:no-preference){
+ .twinkle{animation:tw 9s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.35}50%{opacity:.9}}
+ .drift{animation:drift 240s linear infinite}@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-60px)}}
+ .orb,.breath.go{animation:br 8s ease-in-out infinite}@keyframes br{0%,100%{transform:scale(.84);opacity:.6}50%{transform:scale(1.04);opacity:1}}
+ .fade{animation:fade .5s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style></head>
+<body>
+<svg class="sky" aria-hidden="true"><g class="drift" id="stars"></g></svg>
+<main>
+<div class="brand"><span>Father's House</span><span class="preview">Preview · not published</span></div>
+
+<section class="hero">
+ <div class="orb" aria-hidden="true"></div>
+ <div class="kicker">Stage 0</div>
+ <h1>Come home</h1>
+ <p class="quote" id="hw"></p><p class="cite" id="hwc"></p>
+</section>
+<section class="guide" id="guide"></section>
+
+<h2>Where do you sense them?</h2>
+<p class="lead">You're not outside the presence, so there's nothing to reach for. Instead, notice. When you sit, where do you sense them most? Don't make a picture. Just notice, and tap the closest.</p>
+<div class="room">
+ <div><div class="chips" id="sense"></div><p class="lead" id="senseout" aria-live="polite"></p></div>
+ <svg class="roomviz" id="roomviz" viewBox="-110 -110 220 220" role="img" aria-label="A room seen from above, with you in the middle"></svg>
+</div>
+<div class="card" id="senseq"></div>
+
+<h2>Practice</h2>
+<p class="lead">Four ways to sit with them. Pick one, choose short or deeper, and begin. Each step is one screen; a timer shows only where a step needs one.</p>
+<div class="picker" id="picker"></div>
+<div class="card" id="pinfo"></div>
+
+<h2>What you might notice</h2>
+<p class="lead">He names a few early signs. Tap one to read about it. If one comes, don't stop there: stay.</p>
+<div class="chips" id="notice"></div>
+<div class="card" id="noticeout" aria-live="polite"><p>Some people feel these and some don't. Either way, you're with them.</p></div>
+
+<h2>The teaching</h2>
+<p class="lead">Five short cards, each with his own words and the moment in the video they come from.</p>
+<div id="cards"></div>
+
+<h2>You'll know you're ready when…</h2>
+<p class="lead">Not a test. Tick what feels true. When most of it does, Stage 1 (Imsety) is open to you.</p>
+<div class="ready card"><ul id="ready"></ul></div>
+
+<h2>Your journal</h2>
+<p class="lead" id="jpriv"></p>
+<div class="card">
+ <label for="jprompt" class="sr">Prompt</label>
+ <div class="chips" id="jprompts"></div>
+ <textarea id="jtext" placeholder="Anything at all, even “nothing yet.”"></textarea>
+ <div class="row" style="margin-top:10px"><button class="primary" id="jsave">Save to journal</button><button class="ghost" id="jexport">Download my journal</button><span class="saved" id="jsaved"></span></div>
+ <div class="entries" id="entries"></div>
+</div>
+
+<footer id="foot"></footer>
+</main>
+
+<div class="session" id="sess" role="dialog" aria-modal="true" aria-label="Practice session">
+ <div class="top"><span id="scount"></span><button class="ghost" id="send" style="padding:6px 14px;min-height:36px">End</button></div>
+ <div class="phasebar" id="sphasebar"></div>
+ <div class="phase" id="sphase"></div>
+ <div class="breath" id="sbreath" aria-hidden="true"></div>
+ <div class="stext fade" id="stext"></div>
+ <div id="stimer"><div class="clock" id="sclock"></div><div class="bar"><i id="sbar"></i></div></div>
+ <div class="row" style="justify-content:center" id="sbtns"></div>
+ <p class="safety" id="ssafe"></p>
+</div>
+<div class="pop" id="pop" role="dialog" aria-modal="false"></div>
+
+<script>
+const D={"stage": {"n": 0, "slug": "come-home", "name": "Come home", "color": "silver", "intro": {"his_words": {"text": "Sonship is really the journey from coming from humanity to divinity.", "video": "seven", "video_title": "7 Spirits of God Excerpt", "youtube_id": "vR6HEZix6cw", "start": "1:02", "start_s": 62, "confirmed": true, "source_note": "Standalone-Teachings/Seven-Spirits-of-God-Excerpt.md"}, "guide": ["This is the doorway. There’s nothing to earn here and nowhere to travel.", "He teaches that you’re never outside God’s presence. What changes is how aware you are of it.", "So we start small: sit, talk, and listen, like you would with family."], "heart_line": {"text": "It’s not a matter of distance. It’s a matter of awareness.", "video": "hard", "video_title": "You’re Trying Too Hard", "youtube_id": "oQgeLYROdKo", "start": "10:58", "start_s": 658, "confirmed": true, "source_note": "Standalone-Teachings/Youre-Trying-Too-Hard.md"}, "flag": "The plan’s heart-line is confirmed in the captions (You’re Trying Too Hard, 10:58), so it’s back in quote marks as a second line under the intro."}, "cards": [{"title": "Prayer is a conversation", "summary": "He doesn’t teach prayer as begging. Prayer is talking with the Royal Family, then listening, because they talk back. Ask your questions, and stay a few moments longer for the answer.", "quote": {"text": "Change your expectation. You change your reality.", "video": "pray", "video_title": "How to Pray – Building Relationship with Elohim", "youtube_id": "WmEBW1j_ejQ", "start": "6:24", "start_s": 384, "confirmed": true, "source_note": "Standalone-Teachings/How-to-Pray.md"}}, {"title": "You’re already in the presence", "summary": "God is everywhere, so you can’t be outside the presence. What grows is your awareness. He stopped singing “come” to a Spirit who never left, and started looking for who was already there.", "quote": {"text": "You experience the presence of God to the magnitude that you’re aware of it.", "video": "mech", "video_title": "Mechanics of the Presence of God", "youtube_id": "yWityhdEhZw", "start": "5:14", "start_s": 314, "confirmed": true, "source_note": "Standalone-Teachings/Mechanics-of-the-Presence-of-God.md"}}, {"title": "It’s as easy as you let it be", "summary": "Most of us add steps, study instead of experience, or come to God afraid. He says they want time with you more than you want it with them. Practice simply, the way you want to live with it every day.", "quote": {"text": "It’s as easy as you let it be.", "video": "hard", "video_title": "You’re Trying Too Hard", "youtube_id": "oQgeLYROdKo", "start": "4:31", "start_s": 271, "confirmed": true, "source_note": "Standalone-Teachings/Youre-Trying-Too-Hard.md"}}, {"title": "A Father, a Mother and an older brother", "summary": "He teaches Elohim as a family: the Father, Holy Spirit as Mother, and Yeshua the firstborn. In sonship you learn to think like your Father and feel like your Mother. If “Mother” is new to you, take it slowly; it’s his teaching, offered gently.", "quote": {"text": "A lot of our theology changes when we have encounters with God, as it should.", "video": "mom", "video_title": "Holy Spirit- The Divine Mother", "youtube_id": "995cxsuUEEs", "start": "19:19", "start_s": 1159, "confirmed": true, "source_note": "Standalone-Teachings/Holy-Spirit-The-Divine-Mother.md"}, "flag": "Decided 2026-12-03: stays in Stage 0, 4th, as planned. It’s the card most likely to surprise church visitors, so its wording stays gentle."}, {"title": "Sonship is school", "summary": "He pictures sonship like an adoption. Seven teachers, the Seven Spirits of God, agree to train you, so you and the Father come to think alike. Sonship is learning what you’ve already been given.", "quote": {"text": "You’re just learning all that you’ve been given already.", "video": "seven", "video_title": "7 Spirits of God Excerpt", "youtube_id": "vR6HEZix6cw", "start": "1:02", "start_s": 62, "confirmed": true, "source_note": "Standalone-Teachings/Seven-Spirits-of-God-Excerpt.md"}}], "practices": [{"id": "p0-sit", "title": "Sit in the presence", "why": "His first way to pray: no words, just being with them.", "sources": [{"note": "Standalone-Teachings/How-to-Pray.md", "video": "How to Pray – Building Relationship with Elohim", "youtube_id": "WmEBW1j_ejQ"}, {"note": "Standalone-Teachings/Practicing-the-Presence-of-God.md", "video": "Practicing the Presence of God", "youtube_id": "wqWKS7CYLI8"}], "short": {"minutes": 5, "steps": [{"text": "Find a quiet spot. Dim the light if you can. Sit in a chair."}, {"text": "Close your eyes. Let your body get still.", "timer": "1:00"}, {"text": "Remember: you’re not outside their presence. There’s nothing to reach for."}, {"text": "Turn your attention to who you’re with: the Father, Yeshua or Holy Spirit. Just be with them.", "timer": "3:00"}, {"text": "Say thank you. Open your eyes when you’re ready."}]}, "deeper": {"minutes": 20, "steps": [{"text": "Choose a quiet, dark place with few distractions. Phone on do-not-disturb. Sit in a chair."}, {"text": "Close your eyes. Settle your body and your breath.", "timer": "2:00"}, {"text": "Choose who you’re coming to meet: the Father, Yeshua or Holy Spirit."}, {"text": "Wait on the presence. Let it become real to you. If thoughts come, let them pass and come back to who you’re with.", "timer": "15:00"}, {"text": "You might sway, hum, feel heat or tingling, or cry. He calls these early signs: don’t stop there, stay. Some people see them and some don’t. Just receive."}, {"text": "Thank them. Sit a moment before you get up.", "timer": "1:00"}]}, "what_came": "What did I notice in the stillness?", "quote": {"text": "There’s nothing you lack being in that space with them.", "video": "pray", "video_title": "How to Pray – Building Relationship with Elohim", "youtube_id": "WmEBW1j_ejQ", "start": "10:53", "start_s": 653, "confirmed": true, "source_note": "Standalone-Teachings/How-to-Pray.md"}}, {"id": "p0-wait", "title": "The waiting room: talk first, then listen", "why": "Get all your talking done first. Then wait, like someone waiting for their name to be called.", "sources": [{"note": "Standalone-Teachings/Practicing-the-Presence-of-God.md", "video": "Practicing the Presence of God", "youtube_id": "wqWKS7CYLI8"}, {"note": "Standalone-Teachings/Cave-of-Mystery-Body-Soul-Spirit.md", "video": "Cave of Mystery: Body Soul Spirit", "youtube_id": "CZ6EgZ9CkJU"}], "short": {"minutes": 5, "steps": [{"text": "Sit somewhere private."}, {"text": "Talk first. Say what’s on your mind: questions, worries, thanks. Out loud or inside.", "timer": "2:00", "phase": "talk"}, {"text": "Now stop talking. Listen. An answer might be words, a feeling, or a sudden knowing.", "timer": "3:00", "phase": "listen"}, {"text": "Thank them, even if nothing seemed to come. Sometimes it comes later."}]}, "deeper": {"minutes": 25, "steps": [{"text": "Go somewhere private (he used a closet: dark, quiet, nothing to look at)."}, {"text": "Talk first. Vent, ask, pray in tongues if you do. Get it all out.", "timer": "7:00", "phase": "talk"}, {"text": "Now listen. Want the answer more than the comfort of the moment. Wait.", "timer": "15:00", "phase": "listen"}, {"text": "If something comes, ask a follow-up question. Build the conversation instead of stopping at one line.", "timer": "3:00", "phase": "listen"}, {"text": "End when the timer sounds or when you sense you’re released."}]}, "what_came": "What did I ask, and did anything answer?", "quote": {"text": "I wanted the answer more than I wanted the comfort of my day.", "video": "bss", "video_title": "Cave of Mystery: Body Soul Spirit", "youtube_id": "CZ6EgZ9CkJU", "start": "1:24:01", "start_s": 5041, "confirmed": true, "source_note": "Standalone-Teachings/Cave-of-Mystery-Body-Soul-Spirit.md"}, "safety": "He tells of waiting for hours, even whole nights. That’s his story, not a requirement. Keep your sleep. Short and often is enough.", "flag": "Timers are phase timers (talk → listen)."}, {"id": "p0-never-left", "title": "Stop re-inviting what never left", "why": "Swap “please come” for “you’re already here.”", "sources": [{"note": "Standalone-Teachings/Mechanics-of-the-Presence-of-God.md", "video": "Mechanics of the Presence of God", "youtube_id": "yWityhdEhZw"}], "short": {"minutes": 4, "steps": [{"text": "Notice how you usually start: “Come, be with me…”"}, {"text": "Say instead: “You’re already here. Thank you.”"}, {"text": "Sit with that for a moment. You couldn’t get rid of them if you tried.", "timer": "2:00"}, {"text": "Ask yourself: where in the room do I sense them most? Don’t force a picture. Just notice.", "timer": "1:00"}]}, "deeper": {"minutes": 15, "steps": [{"text": "Sit still. Say: “You’re already here. Thank you.”"}, {"text": "Let the reality sink in: you’re surrounded, not alone.", "timer": "5:00"}, {"text": "Look gently. Where do you sense them most? Near you, across the room, above?", "timer": "5:00"}, {"text": "He trained his spirit to notice first, not his imagination. If you catch yourself making a picture, let it go and just notice."}, {"text": "Thank them for being there.", "timer": "3:00"}]}, "what_came": "Where did I notice them, and what was it like?", "quote": {"text": "It’s not so much that God draws near. He’s drawing near to you. The family, Elohim, is getting closer to you because you’ve shown some level of interest.", "video": "mech", "video_title": "Mechanics of the Presence of God", "youtube_id": "yWityhdEhZw", "start": "6:13", "start_s": 373, "confirmed": true, "source_note": "Standalone-Teachings/Mechanics-of-the-Presence-of-God.md"}}, {"id": "p0-kid", "title": "Be a kid again", "why": "Talk to them like family. Ask the questions you think are too small.", "sources": [{"note": "Standalone-Teachings/Youre-Trying-Too-Hard.md", "video": "You’re Trying Too Hard", "youtube_id": "oQgeLYROdKo"}, {"note": "Standalone-Teachings/How-to-Pray.md", "video": "How to Pray – Building Relationship with Elohim", "youtube_id": "WmEBW1j_ejQ"}], "short": {"minutes": 5, "steps": [{"text": "Pick one “dumb” question. Ideas: What’s your favorite color? What did you do today? Tell me something about you I can’t read anywhere."}, {"text": "Ask it, then listen.", "timer": "2:00"}, {"text": "Ask his daily check-in: “Do you have anything for me today?”"}, {"text": "Listen again.", "timer": "2:00"}]}, "deeper": {"minutes": 20, "steps": [{"text": "Write down five questions you’ve never dared to ask. Small ones count."}, {"text": "Ask the first. Listen. Write down whatever comes, even if it seems like nothing.", "timer": "3:00"}, {"text": "Keep going, one question at a time.", "timer": "12:00"}, {"text": "End with: “Do you have anything for me today? Any advice, correction, input?”", "timer": "3:00"}]}, "what_came": "What did I ask, and what came back?", "quote": {"text": "You can read about swimming all day long, but there comes a moment where you just need to get in the water.", "video": "hard", "video_title": "You’re Trying Too Hard", "youtube_id": "oQgeLYROdKo", "start": "1:12", "start_s": 72, "confirmed": true, "source_note": "Standalone-Teachings/Youre-Trying-Too-Hard.md"}}], "ready_when": [{"text": "You can sit without trying to make something happen.", "from": {"text": "It’s as easy as you let it be.", "video": "hard", "video_title": "You’re Trying Too Hard", "youtube_id": "oQgeLYROdKo", "start": "4:31", "start_s": 271, "confirmed": true, "source_note": "Standalone-Teachings/Youre-Trying-Too-Hard.md"}}, {"text": "You’ve stopped asking them to come, and started noticing who’s already there.", "from": {"text": "You experience the presence of God to the magnitude that you’re aware of it.", "video": "mech", "video_title": "Mechanics of the Presence of God", "youtube_id": "yWityhdEhZw", "start": "5:14", "start_s": 314, "confirmed": true, "source_note": "Standalone-Teachings/Mechanics-of-the-Presence-of-God.md"}}, {"text": "You talk to them like family, and you wait for an answer.", "from": {"text": "Change your expectation. You change your reality.", "video": "pray", "video_title": "How to Pray – Building Relationship with Elohim", "youtube_id": "WmEBW1j_ejQ", "start": "6:24", "start_s": 384, "confirmed": true, "source_note": "Standalone-Teachings/How-to-Pray.md"}}, {"text": "A few quiet minutes feel like time with someone, not a task.", "from": {"text": "Have quality time often.", "video": "pray", "video_title": "How to Pray – Building Relationship with Elohim", "youtube_id": "WmEBW1j_ejQ", "start": "14:31", "start_s": 871, "confirmed": true, "source_note": "Standalone-Teachings/How-to-Pray.md"}}], "journal_prompts": ["What did I notice in the stillness?", "What did I ask, and did anything answer?", "Where do I add steps I don’t need?", "If I could ask them anything today, what would it be?"], "safety": "If anything in a practice frightens you, open your eyes and stop. That’s always allowed."}, "gloss": {"Sonship": {"term": "Sonship", "plain": "His word for growing up as a child of God: learning to think and live like your Father. He calls it a journey, not an arrival.", "quote": {"text": "Sonship is really the journey from coming from humanity to divinity.", "video": "seven", "video_title": "7 Spirits of God Excerpt", "youtube_id": "vR6HEZix6cw", "start": "1:02", "start_s": 62, "confirmed": true, "source_note": "Standalone-Teachings/Seven-Spirits-of-God-Excerpt.md"}, "bridges": {"other_path": "“Son” here isn’t about gender. Everyone is invited."}}, "Elohim": {"term": "Elohim", "plain": "A Hebrew name for God that is plural in form. He reads it as a family: Father, Holy Spirit (Mother), Yeshua, and more.", "bridges": {"church": "The same word as “God” in Genesis 1."}}, "The Royal Family": {"term": "The Royal Family", "plain": "His name for Elohim as a family you can talk to: the Father, Holy Spirit (Mom) and Yeshua, with the beings around them.", "bridges": {"church": "Close to what many call the Trinity, though he includes more."}}, "Yeshua": {"term": "Yeshua", "plain": "The Hebrew name of Jesus. He calls him the firstborn and our older brother.", "quote": {"text": "He was moved by his compassion, not his numbness.", "video": "gifts", "video_title": "The Gifts of the Spirit", "youtube_id": "pthfZ2wWynE", "start": "31:00", "start_s": 1860, "confirmed": true, "source_note": "Standalone-Teachings/The-Gifts-of-the-Spirit.md"}, "bridges": {"church": "Jesus.", "other_path": "Jesus of Nazareth, in his original language."}}, "The Father": {"term": "The Father", "plain": "The first member of the Royal Family. In sonship you learn to think like him."}, "Holy Spirit (Mom)": {"term": "Holy Spirit (Mom)", "plain": "He teaches that Holy Spirit is our Mother: the one who comforts, gives birth to new life and teaches. He calls her Mom.", "quote": {"text": "Holy Spirit is the gift that keeps giving.", "video": "gifts", "video_title": "The Gifts of the Spirit", "youtube_id": "pthfZ2wWynE", "start": "35:02", "start_s": 2102, "confirmed": true, "source_note": "Standalone-Teachings/The-Gifts-of-the-Spirit.md"}, "bridges": {"church": "The Hebrew word for spirit, ruach, is feminine. He builds on that.", "other_path": "The divine feminine, in his teaching."}}, "The presence": {"term": "The presence", "plain": "The nearness of God, like warmth from a person. He teaches you’re never outside it; you only notice it more or less.", "quote": {"text": "You experience the presence of God to the magnitude that you’re aware of it.", "video": "mech", "video_title": "Mechanics of the Presence of God", "youtube_id": "yWityhdEhZw", "start": "5:14", "start_s": 314, "confirmed": true, "source_note": "Standalone-Teachings/Mechanics-of-the-Presence-of-God.md"}}, "Practicing the presence": {"term": "Practicing the presence", "plain": "Setting time aside to sit, talk and listen with God, again and again, until it becomes how you live.", "quote": {"text": "To know God is a practice. You have to be committed, you have to want it. It’s easy, but it takes dedication.", "video": "practice", "video_title": "Practicing the Presence of God", "youtube_id": "wqWKS7CYLI8", "start": "12:33", "start_s": 753, "confirmed": true, "source_note": "Standalone-Teachings/Practicing-the-Presence-of-God.md"}}, "The entourage": {"term": "The entourage", "plain": "His word for the angels and saints who come with the Royal Family. He says to greet them too, not only Yeshua.", "also": "Taught more fully in a later stage."}, "Praying in tongues": {"term": "Praying in tongues", "plain": "Praying in a language your mind doesn’t know, which he calls the language of the spirit. It’s one of the gifts of the Spirit.", "bridges": {"church": "From Acts 2 and 1 Corinthians 14."}, "also": "Covered fully in Stage 2."}, "The Seven Spirits of God": {"term": "The Seven Spirits of God", "plain": "Seven spirits before God’s throne (Revelation 4:5; Isaiah 11:2). He teaches them as your teachers in sonship.", "quote": {"text": "Seven people agreed to teach you everything you needed to know.", "video": "seven", "video_title": "7 Spirits of God Excerpt", "youtube_id": "vR6HEZix6cw", "start": "0:00", "start_s": 0, "confirmed": true, "source_note": "Standalone-Teachings/Seven-Spirits-of-God-Excerpt.md"}}}, "ui": {"begin": "Begin", "next": "Next", "back": "Back", "pause": "Pause", "resume": "Resume", "skip_timer": "Skip timer", "end": "End session", "end_confirm": "End now? What you’ve done still counts.", "end_yes": "End", "end_no": "Keep going", "timer_done": "Time. Take your time coming back.", "what_came_title": "What came?", "what_came_placeholder": "Anything at all, even “nothing yet.”", "save_entry": "Save to journal", "skip_entry": "Not now", "offer_deeper": "Want to stay longer? Try the deeper version.", "phase_talk": "Talk", "phase_listen": "Listen", "tone_toggle": "End-of-timer tone", "step_count": "Step {i} of {n}"}, "jr": {"title": "Your journal", "search": "Search your journal", "filter_all": "All stages", "no_results": "Nothing matches that.", "private": "Your journal never leaves this device.", "delete": "Delete entry", "delete_confirm": "Delete this entry? This can’t be undone.", "edit": "Edit", "saved": "Saved."}, "footer": "Based on Nelson J. Castille’s public teachings · Not an official Cave of Mystery site · Not medical or mental-health advice", "about": {"not_official": "Based on his public teachings; not an official Cave of Mystery site.", "how_made": "Every card, practice and quote comes from one of his public YouTube videos, and links to the moment it’s from. Quotes are his exact words. The short explanations around them are ours.", "safety": "This site shares spiritual teaching. It isn’t medical or mental-health advice, and it doesn’t replace a doctor, counselor or therapist. Please keep taking care of your body and mind in the usual ways. If you’re struggling: in the US call or text 988; elsewhere see findahelpline.com.", "privacy": ["Your journal never leaves this device. It’s saved in this browser only.", "We can’t see what you write, and nobody else can either.", "Clearing your browser data erases it, so use Export now and then to keep a copy.", "We count page visits anonymously (no names, no cookies) so we know if people are using the site.", "Videos play through YouTube’s privacy-enhanced player (youtube-nocookie.com)."], "links": [{"label": "caveofmystery.org", "url": "https://www.caveofmystery.org"}, {"label": "YouTube: @caveofmystery", "url": "https://www.youtube.com/@caveofmystery"}]}, "notice": [["Peace", "Often the first thing. A settling, a quiet that wasn't there a minute ago."], ["Swaying or rocking", "Your body may start to move gently. He names it as an early sign."], ["Yawning", "It can come in waves as you settle."], ["Tears", "Crying without a clear reason. You don't have to explain it."], ["Heat or tingling", "Warmth, or a light buzz on the skin."], ["Humming", "A low sound that rises on its own."], ["Nothing yet", "Also normal. Some people feel these and some don't. You're still with them."]], "sense": [["near", "Close to me", "Right beside you, or touching your shoulder."], ["front", "In front of me", "Across from you, like someone sitting facing you."], ["across", "Across the room", "A little way off, in one part of the room."], ["above", "Above", "Over you, or higher than the room."], ["all", "All around", "Not in one place: everywhere at once."], ["unsure", "Not sure yet", "That's an answer too. Keep noticing."]]};
+const S=D.stage,U=D.ui;
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+// stars
+(function(){function field(W,H,n){let s='';for(let i=0;i<n;i++){const x=Math.random()*W,y=Math.random()*H,roll=Math.random();
+ const r=roll<.72?Math.random()*.55+.25:roll<.95?Math.random()*.8+.7:Math.random()*1.2+1.3;
+ const o=(roll<.72?.35+Math.random()*.3:.6+Math.random()*.35).toFixed(2),del=(Math.random()*11).toFixed(1),tw=Math.random()<.45?' twinkle':'';
+ const col=Math.random()<.12?'#ffe9c9':(Math.random()<.18?'#c9dcff':'#e6edff');
+ s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="${col}" class="${tw}" style="animation-delay:-${del}s;opacity:${o}"/>`}return s}
+ function band(W,H,n){let s='';for(let i=0;i<n;i++){const t=Math.random(),x=t*W,y=H*(.15+.55*t)+(Math.random()-.5)*H*.18;
+ s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(Math.random()*.45+.2).toFixed(2)}" fill="#dfe8ff" style="opacity:${(.18+Math.random()*.25).toFixed(2)}"/>`}return s}
+ const W=innerWidth,H=innerHeight+80;$('#stars').innerHTML=field(W,H,Math.round(W*H/4200))+band(W,H,Math.round(W/3));$('.sky').setAttribute('viewBox',`0 0 ${W} ${H}`)})();
+// glossary
+const TERMS=[['Royal Family','The Royal Family'],['Elohim','Elohim'],['Holy Spirit','Holy Spirit (Mom)'],['the Father','The Father'],['Father','The Father'],['Yeshua','Yeshua'],['presence','The presence'],['Seven Spirits of God','The Seven Spirits of God'],['tongues','Praying in tongues'],['Sonship','Sonship'],['sonship','Sonship']];
+function terms(text){let h=esc(text);const used=new Set();
+ for(const [w,t] of TERMS){if(!D.gloss[t]||used.has(t))continue;const re=new RegExp('(^|[^\\w>])('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![\\w<])');
+  if(re.test(h)){h=h.replace(re,(m,a,b)=>`${a}<button class="term" data-term="${esc(t)}">${b}</button>`);used.add(t)}}return h}
+function pop(t){const g=D.gloss[t];if(!g)return;const P=$('#pop');
+ const br=g.bridges?Object.entries(g.bridges).map(([k,v])=>`<p class="br">${k==='church'?'If you grew up in church':'If you come from another path'}: ${esc(v)}</p>`).join(''):'';
+ const q=g.quote?`<p class="br">“${esc(g.quote.text)}” · ${esc(g.quote.video_title)}</p>`:'';
+ P.innerHTML=`<button class="x" aria-label="Close">×</button><h4>${esc(g.term)}</h4><p>${esc(g.plain)}</p>${br}${q}`;P.classList.add('on');$('.x',P).onclick=()=>P.classList.remove('on');$('.x',P).focus()}
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t){pop(t.dataset.term);return}if(!e.target.closest('#pop'))$('#pop').classList.remove('on')});
+// video
+function watch(q,id){return q&&q.youtube_id?`<button class="watch" data-yt="${q.youtube_id}" data-s="${q.start_s||0}" data-box="${id}">▶ Watch from ${esc(q.start||'0:00')}</button><div id="${id}"></div>`:''}
+document.addEventListener('click',e=>{const b=e.target.closest('.watch');if(!b)return;const box=document.getElementById(b.dataset.box);
+ if(box.innerHTML){box.innerHTML='';return}
+ box.innerHTML=`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.yt}?start=${b.dataset.s}&rel=0" title="Nelson J. Castille video" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`});
+function cite(q){return `${esc(q.video_title)} · ${esc(q.start)}`}
+// hero + guide
+$('#hw').textContent=S.intro.his_words.text;$('#hwc').textContent='Nelson J. Castille · '+cite(S.intro.his_words);
+$('#guide').innerHTML=S.intro.guide.map(p=>`<p>${terms(p)}</p>`).join('')+`<p class="quote">${esc(S.intro.heart_line.text)}</p><p class="cite">${cite(S.intro.heart_line)}</p>${watch(S.intro.heart_line,'v-heart')}`;
+// sense
+(function(){const K='fh-sense',today=new Date().toISOString().slice(0,10);let cur=store.get(K,{})[today]||'';
+ const Z={near:[0,0,30],front:[0,-62,26],across:[58,40,26],above:[0,0,0],all:[0,0,0],unsure:[0,0,0]};
+ function draw(){let s=`<rect x="-100" y="-100" width="200" height="200" rx="16" fill="none" stroke="rgba(169,196,232,.35)"/>`;
+  s+=`<text x="0" y="-104" text-anchor="middle" font-size="9" fill="#8c97ad">the room, from above</text>`;
+  if(cur==='all')s+=`<rect x="-100" y="-100" width="200" height="200" rx="16" fill="#cfd6e2" fill-opacity=".16"/>`;
+  if(cur==='above')s+=`<circle r="90" fill="none" stroke="#a9c4e8" stroke-width="2" stroke-dasharray="3 5"/><text x="0" y="-80" text-anchor="middle" font-size="10" fill="#a9c4e8">above</text>`;
+  ['near','front','across'].forEach(k=>{const [x,y,r]=Z[k];const on=cur===k;s+=`<circle class="zone" data-k="${k}" cx="${x}" cy="${y}" r="${r}" fill="#cfd6e2" fill-opacity="${on?.38:.06}" stroke="#cfd6e2" stroke-opacity="${on?.9:.25}"/>`});
+  s+=`<circle r="7" fill="#e8ecf5"/><text y="22" text-anchor="middle" font-size="10" fill="#e8ecf5">you</text>`;
+  $('#roomviz').innerHTML=s;$('#roomviz').querySelectorAll('.zone').forEach(z=>z.onclick=()=>set(z.dataset.k));
+  $('#sense').innerHTML=D.sense.map(o=>`<button class="chip" aria-pressed="${cur===o[0]}" data-k="${o[0]}">${esc(o[1])}</button>`).join('');
+  $('#sense').querySelectorAll('button').forEach(b=>b.onclick=()=>set(b.dataset.k));
+  const o=D.sense.find(x=>x[0]===cur);$('#senseout').textContent=o?o[2]+' Saved for today, on this device only.':''}
+ function set(k){cur=cur===k?'':k;const all=store.get(K,{});all[today]=cur;store.set(K,all);draw()}
+ draw();
+ const p=S.practices.find(x=>x.id==='p0-never-left');const c=S.cards[1];
+ $('#senseq').innerHTML=`<p class="quote" style="font-size:19px">${esc(p.quote.text)}</p><p class="cite">${cite(p.quote)}</p>${watch(p.quote,'v-sense')}<p>${terms(c.summary)}</p>`})();
+// practices
+let P=S.practices[0],LEN='short';
+function renderPicker(){$('#picker').innerHTML=S.practices.map(p=>`<button class="pick" aria-pressed="${p.id===P.id}" data-id="${p.id}"><b>${esc(p.title)}</b><span>${esc(p.why)}</span></button>`).join('');
+ $('#picker').querySelectorAll('.pick').forEach(b=>b.onclick=()=>{P=S.practices.find(x=>x.id===b.dataset.id);renderPicker()});
+ const v=P[LEN];
+ $('#pinfo').innerHTML=`<h3>${esc(P.title)}</h3><p>${terms(P.why)}</p>
+ <div class="row" style="margin:12px 0"><div class="seg" role="group" aria-label="Length"><button data-l="short" aria-pressed="${LEN==='short'}">Short · about ${P.short.minutes} min</button><button data-l="deeper" aria-pressed="${LEN==='deeper'}">Deeper · about ${P.deeper.minutes} min</button></div></div>
+ <ol style="color:var(--soft);padding-left:20px;margin:8px 0">${v.steps.map(s=>`<li>${esc(s.text)}${s.timer?` <span style="color:var(--dim)">(${s.timer}${s.phase?' · '+s.phase:''})</span>`:''}</li>`).join('')}</ol>
+ <div class="row"><button class="primary" id="begin">Begin</button></div>
+ <p class="quote" style="font-size:18px">${esc(P.quote.text)}</p><p class="cite">${cite(P.quote)}</p>${watch(P.quote,'v-p')}`;
+ $('#pinfo').querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{LEN=b.dataset.l;renderPicker()});
+ $('#begin').onclick=()=>start(P,LEN)}
+renderPicker();
+// session
+let SE=null,TI=null,AC=null;
+function secs(t){const [m,s]=t.split(':').map(Number);return m*60+s}
+function fmt(n){return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+function tone(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=432;
+ g.gain.setValueAtTime(0,AC.currentTime);g.gain.linearRampToValueAtTime(.18,AC.currentTime+.4);g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+3.2);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+3.3)}catch(e){}}
+function start(p,len){SE={p,len,steps:p[len].steps,i:0,left:0,run:false};$('#sess').classList.add('on');document.body.style.overflow='hidden';
+ $('#ssafe').textContent=S.safety;$('#send').onclick=end;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)()}catch(e){}show()}
+function show(){clearInterval(TI);TI=null;const st=SE.steps[SE.i],n=SE.steps.length;
+ $('#scount').textContent=U.step_count.replace('{i}',SE.i+1).replace('{n}',n);
+ const T=$('#stext');T.classList.remove('fade');void T.offsetWidth;T.classList.add('fade');T.innerHTML=terms(st.text);
+ const ph=SE.steps.filter(s=>s.phase);
+ $('#sphasebar').innerHTML=ph.length?SE.steps.map((s,j)=>s.phase?`<span class="${s.phase}${j===SE.i?' now':''}" style="flex:${secs(s.timer)}"></span>`:'').join(''):'';
+ $('#sphase').textContent=st.phase?(st.phase==='talk'?U.phase_talk:U.phase_listen):'';$('#sphase').className='phase'+(st.phase==='listen'?' listen':'');
+ const hasT=!!st.timer;$('#stimer').style.display=hasT?'':'none';$('#sbreath').classList.toggle('go',hasT);
+ const last=SE.i===n-1;
+ if(hasT){SE.total=secs(st.timer);SE.left=SE.total;SE.run=false;tick(true);
+  $('#sbtns').innerHTML=`${SE.i?`<button class="ghost" id="sb">${U.back}</button>`:''}<button class="primary" id="sgo">Start timer</button><button class="ghost" id="sskip">${U.skip_timer}</button>`;
+  $('#sgo').onclick=toggle;$('#sskip').onclick=next}
+ else $('#sbtns').innerHTML=`${SE.i?`<button class="ghost" id="sb">${U.back}</button>`:''}<button class="primary" id="sn">${last?'Finish':U.next}</button>`,$('#sn').onclick=next;
+ if($('#sb'))$('#sb').onclick=()=>{SE.i--;show()}}
+function tick(init){$('#sclock').textContent=fmt(SE.left);$('#sbar').style.width=(100*(1-SE.left/SE.total))+'%'}
+function toggle(){if(SE.run){clearInterval(TI);SE.run=false;$('#sgo').textContent=U.resume;return}
+ SE.run=true;$('#sgo').textContent=U.pause;TI=setInterval(()=>{SE.left--;tick();if(SE.left<=0){clearInterval(TI);SE.run=false;tone();
+  $('#stext').innerHTML=esc(U.timer_done);$('#sbtns').innerHTML=`<button class="primary" id="sn">${U.next}</button>`;$('#sn').onclick=next}},1000)}
+function next(){if(SE.i<SE.steps.length-1){SE.i++;show()}else done()}
+function done(){clearInterval(TI);$('#sphasebar').innerHTML='';$('#sphase').textContent='';$('#stimer').style.display='none';$('#sbreath').classList.remove('go');
+ $('#scount').textContent=U.what_came_title;
+ $('#stext').innerHTML=`<div>${esc(SE.p.what_came)}</div><textarea id="wc" style="margin-top:16px;font-family:var(--sans)" placeholder="${esc(U.what_came_placeholder)}"></textarea>`;
+ $('#sbtns').innerHTML=`<button class="primary" id="wsave">${U.save_entry}</button><button class="ghost" id="wskip">${U.skip_entry}</button>`+(SE.len==='short'?`<p style="width:100%;color:var(--dim);font-size:14px">${esc(U.offer_deeper)}</p>`:'');
+ $('#wsave').onclick=()=>{const t=$('#wc').value.trim();if(t)addEntry(SE.p.what_came,t,SE.p.title);close()};$('#wskip').onclick=close;logDay()}
+function end(){if(SE&&SE.i>0&&!confirm(U.end_confirm))return;close()}
+function close(){clearInterval(TI);$('#sess').classList.remove('on');document.body.style.overflow='';SE=null}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#sess').classList.contains('on'))end();$('#pop').classList.remove('on')}});
+function logDay(){const d=store.get('fh-days',[]),t=new Date().toISOString().slice(0,10);if(!d.includes(t)){d.push(t);store.set('fh-days',d)}}
+// notice
+$('#notice').innerHTML=D.notice.map((n,i)=>`<button class="chip" aria-pressed="false" data-i="${i}">${esc(n[0])}</button>`).join('');
+$('#notice').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('#notice').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const n=D.notice[+b.dataset.i];
+ $('#noticeout').innerHTML=`<h3>${esc(n[0])}</h3><p>${esc(n[1])}</p><p style="color:var(--ink)">Don't stop there. Stay, and keep your attention on who you're with.</p><p style="font-size:13px;color:var(--dim)">${esc(S.safety)}</p>`});
+// cards
+$('#cards').innerHTML=S.cards.map((c,i)=>`<div class="card"><h3>${esc(c.title)}</h3><p>${terms(c.summary)}</p><p class="quote" style="font-size:19px">${esc(c.quote.text)}</p><p class="cite">${cite(c.quote)}</p>${watch(c.quote,'v-c'+i)}</div>`).join('');
+// ready
+(function(){const K='fh-ready-0';let R=store.get(K,{});
+ $('#ready').innerHTML=S.ready_when.map((r,i)=>`<li><input type="checkbox" id="r${i}" ${R[i]?'checked':''}><label for="r${i}">${esc(r.text)}<small>“${esc(r.from.text)}” · ${cite(r.from)}</small></label></li>`).join('');
+ $('#ready').querySelectorAll('input').forEach((x,i)=>x.onchange=()=>{R[i]=x.checked;store.set(K,R)})})();
+// journal
+const JK='fh-journal';let JP=S.journal_prompts[0];
+$('#jpriv').textContent=D.jr.private;
+function renderJ(){$('#jprompts').innerHTML=S.journal_prompts.map(p=>`<button class="chip" aria-pressed="${p===JP}">${esc(p)}</button>`).join('');
+ $('#jprompts').querySelectorAll('button').forEach(b=>b.onclick=()=>{JP=b.textContent;renderJ()});
+ const E=store.get(JK,[]);$('#entries').innerHTML=E.length?E.slice().reverse().map(e=>`<div class="e"><small>${new Date(e.t).toLocaleString()} · ${esc(e.from||'Stage 0')}</small><p><b>${esc(e.q)}</b></p><p>${esc(e.a)}</p></div>`).join(''):`<p style="color:var(--dim)">Your journal is empty. After a practice, “What came?” will land here.</p>`}
+function addEntry(q,a,from){const E=store.get(JK,[]);E.push({t:Date.now(),q,a,from,stage:0});const ok=store.set(JK,E);renderJ();$('#jsaved').textContent=ok?D.jr.saved:'Your browser blocked saving.'}
+$('#jsave').onclick=()=>{const t=$('#jtext').value.trim();if(!t)return;addEntry(JP,t,'Stage 0 journal');$('#jtext').value=''};
+$('#jexport').onclick=()=>{const E=store.get(JK,[]);const txt="Father's House journal\n\n"+E.map(e=>`${new Date(e.t).toLocaleString()} · ${e.from}\n${e.q}\n${e.a}\n`).join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/plain'}));a.download='fathers-house-journal.txt';a.click();URL.revokeObjectURL(a.href)};
+renderJ();
+// footer
+const A=D.about;$('#foot').innerHTML=`<p>${esc(D.footer)}</p><p>${esc(A.how_made||'')}</p><p>${esc(A.safety||'')}</p><p>${(A.links||[]).map(l=>`<a href="${l.url}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ')}</p><p>Your journal, practice days and choices stay in this browser only.</p>`;
+</script>
+</body></html>
