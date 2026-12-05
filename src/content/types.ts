@@ -1,0 +1,243 @@
+/** TypeScript shapes of the files in content/. Keep in step with schemas.ts and docs/CONTENT.md. */
+
+import type { SectionId } from './sections';
+
+export interface Quote {
+  text: string;
+  video_title: string;
+  youtube_id: string;
+  start: string;
+  start_s: number;
+  confirmed: boolean;
+}
+
+export type Phase = 'talk' | 'listen';
+export type PracticeLength = 'short' | 'deeper';
+
+export interface Step {
+  text: string;
+  timer?: string;
+  phase?: Phase;
+}
+
+export interface PracticeVersion {
+  minutes: number;
+  steps: Step[];
+}
+
+export interface Practice {
+  id: string;
+  title: string;
+  why: string;
+  sources: { youtube_id: string }[];
+  short: PracticeVersion;
+  deeper: PracticeVersion;
+  what_came: string;
+  quote: Quote;
+  safety?: string;
+}
+
+export interface Card {
+  title: string;
+  summary: string;
+  quote: Quote;
+}
+
+export interface Care {
+  title: string;
+  text: string;
+  help: string[];
+}
+
+export interface ReadyItem {
+  text: string;
+  from: Quote;
+}
+
+export interface Labelled {
+  label: string;
+  detail: string;
+}
+
+export interface SenseOption {
+  id: string;
+  label: string;
+  detail: string;
+}
+
+export interface Choice {
+  id: string;
+  label: string;
+}
+
+export interface FruitConfig {
+  items: Choice[];
+  states: Choice[];
+}
+
+export interface SectionCopy {
+  heading: string;
+  lead?: string;
+}
+
+export interface PracticesCopy extends SectionCopy {
+  short: string;
+  deeper: string;
+  begin: string;
+  length_label: string;
+}
+
+export interface NoticeCopy extends SectionCopy {
+  idle: string;
+  stay: string;
+}
+
+export interface SenseCopy extends SectionCopy {
+  saved: string;
+  room_label: string;
+  room_caption: string;
+  you: string;
+  above: string;
+  quote: Quote;
+  summary: string;
+}
+
+export interface FruitCopy extends SectionCopy {
+  summary: string;
+  thin_prompt: string;
+  history: string;
+  clear: string;
+  saved: string;
+  quote: Quote;
+}
+
+export interface SectionsCopy {
+  practices?: PracticesCopy;
+  cards?: SectionCopy;
+  ready?: SectionCopy;
+  journal?: SectionCopy;
+  notice?: NoticeCopy;
+  sense?: SenseCopy;
+  fruit?: FruitCopy;
+}
+
+export interface StagePageConfig {
+  kicker: string;
+  layout: SectionId[];
+  sections: SectionsCopy;
+  sense_options?: SenseOption[];
+  notice_items?: Labelled[];
+  fruit?: FruitConfig;
+}
+
+export interface Stage {
+  n: number;
+  slug: string;
+  name: string;
+  subtitle?: string;
+  color: string;
+  intro: { his_words: Quote; guide: string[]; heart_line?: Quote };
+  care?: Care;
+  cards: Card[];
+  practices: Practice[];
+  ready_when: ReadyItem[];
+  journal_prompts: string[];
+  safety: string;
+  page: StagePageConfig;
+}
+
+export interface GlossaryEntry {
+  term: string;
+  plain: string;
+  bridges?: Record<string, string>;
+  quote?: Quote;
+  match?: string[];
+}
+
+export interface NavStage {
+  /** route id, e.g. "stage-2" */
+  slug: string;
+  label: string;
+}
+
+export interface SessionUi {
+  dialog_label: string;
+  next: string;
+  back: string;
+  pause: string;
+  resume: string;
+  skip_timer: string;
+  end: string;
+  end_confirm: string;
+  end_yes: string;
+  end_no: string;
+  timer_done: string;
+  what_came_title: string;
+  what_came_placeholder: string;
+  save_entry: string;
+  skip_entry: string;
+  offer_deeper: string;
+  phase_talk: string;
+  phase_listen: string;
+  step_count: string;
+  start_timer: string;
+  finish: string;
+}
+
+export interface JournalUi {
+  private: string;
+  saved: string;
+  prompts_label: string;
+  write_label: string;
+  placeholder: string;
+  save: string;
+  download: string;
+  blocked: string;
+  empty: string;
+  source_label: string;
+  export_title: string;
+  export_filename: string;
+}
+
+export interface ShellUi {
+  skip: string;
+  preview_badge: string;
+  loading: string;
+  error_title: string;
+  error_body: string;
+  not_found_title: string;
+  not_found_body: string;
+  home_link: string;
+  intro_label: string;
+}
+
+export interface SiteUi {
+  shell: ShellUi;
+  session: SessionUi;
+  journal: JournalUi;
+  video: { watch: string; hide: string; frame_title: string };
+  glossary: { close: string; bridge_church: string; bridge_other_path: string };
+  footer: string;
+  storage_note: string;
+  nav: { label: string; soon: string; stages: NavStage[] };
+  care: { help_label: string };
+  practice_note_label: string;
+}
+
+export interface Site {
+  version: string;
+  site_name: string;
+  teacher: string;
+  ui: SiteUi;
+  about: {
+    not_official: string;
+    how_made: string;
+    safety: string;
+    links: { label: string; url: string }[];
+  };
+}
+
+export interface PublicSource {
+  youtube_id: string;
+  title: string;
+}

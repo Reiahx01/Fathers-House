@@ -1,0 +1,83 @@
+/**
+ * A stage page: path menu, hero, introduction, then each section listed in page.layout,
+ * then the footer. Holds no copy: every word comes from content/.
+ */
+
+import { useEffect, useRef } from 'react';
+import { useApp } from '../app/AppContext';
+import { StageProvider, useStage } from './StageContext';
+import { useStageContent } from './useStageContent';
+import { SECTION_COMPONENTS } from '../sections/registry';
+import { SessionProvider } from '../features/practices/SessionContext';
+import { StageNav } from '../layout/StageNav';
+import { SiteFooter } from '../layout/SiteFooter';
+import { QuoteBlock } from '../components/QuoteBlock';
+import { RichText } from '../features/glossary/GlossaryContext';
+
+export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
+  const { site } = useApp();
+  const state = useStageContent(slug);
+  if (state.status === 'loading') {
+    return (
+      <p className="loading" role="status">
+        {site.ui.shell.loading}
+      </p>
+    );
+  }
+  if (state.status === 'error') {
+    return (
+      <div className="card error" role="alert">
+        <h2>{site.ui.shell.error_title}</h2>
+        <p>{site.ui.shell.error_body}</p>
+      </div>
+    );
+  }
+  return (
+    <StageProvider stage={state.stage}>
+      <SessionProvider>
+        <StageView slug={slug} focusOnShow={focusOnShow} />
+      </SessionProvider>
+    </StageProvider>
+  );
+}
+
+/** Exported for tests. */
+export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
+  const { site } = useApp();
+  const stage = useStage();
+  const heading = useRef<HTMLHeadingElement>(null);
+
+  useEffect(() => {
+    document.documentElement.style.setProperty('--accent', `var(--stage-${stage.n})`);
+    document.title = `${stage.name} · ${site.site_name}`;
+    if (focusOnShow) heading.current?.focus();
+  }, [stage, site.site_name, focusOnShow]);
+
+  return (
+    <>
+      <StageNav current={slug} />
+      <header className="hero">
+        <div className="orb" aria-hidden="true" />
+        <p className="kicker">{stage.page.kicker}</p>
+        <h1 ref={heading} tabIndex={-1}>
+          {stage.name}
+        </h1>
+        {stage.subtitle ? <p className="subtitle">{stage.subtitle}</p> : null}
+        <QuoteBlock quote={stage.intro.his_words} size="lg" teacher={site.teacher} watch={false} />
+      </header>
+      <section className="guide" aria-label={site.ui.shell.intro_label}>
+        {stage.intro.guide.map((p) => (
+          <p key={p}>
+            <RichText text={p} />
+          </p>
+        ))}
+        {stage.intro.heart_line ? <QuoteBlock quote={stage.intro.heart_line} /> : null}
+      </section>
+      {stage.page.layout.map((id) => {
+        const SectionComponent = SECTION_COMPONENTS[id];
+        return <SectionComponent key={id} />;
+      })}
+      <SiteFooter />
+    </>
+  );
+}

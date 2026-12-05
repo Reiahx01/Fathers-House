@@ -19,7 +19,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--moon); outline-offset: 3px; border-radius: 6px; }
 
 main { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; padding: 8px 20px 80px; }
-main:focus { outline: none; }
+main:focus, [tabindex='-1']:focus:not(:focus-visible) { outline: none; }
+h1[tabindex='-1']:focus { outline: none; }
 
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 h1 { font-size: clamp(36px, 7vw, 52px); margin: 6px 0 4px; }
@@ -44,6 +45,9 @@ h3 { font-size: 22px; margin: 0 0 6px; }
 .loading, .muted { color: var(--dim); }
 .small { font-size: 13px; color: var(--dim); }
 
+@media (prefers-reduced-motion: reduce) {
+  .bar i { transition: none; }
+}
 @media (prefers-reduced-motion: no-preference) {
   .twinkle { animation: twinkle 9s ease-in-out infinite; }
   .drift { animation: drift 240s linear infinite; }

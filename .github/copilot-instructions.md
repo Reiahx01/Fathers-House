@@ -1,1 +1,1 @@
-Follow the rules in AGENTS.md at the repo root. In short: public sources only, never alter quoted words, no HTML strings (use src/core/dom.js), keep the CSP strict, no new dependencies, visitor data stays on the device, and run `npm run check` before proposing changes.
+Follow the rules in AGENTS.md at the repo root. In short: public sources only, never alter quoted words, no HTML strings, keep the CSP in csp.ts strict, no network requests, no new dependencies, visitor data stays on the device, and run `npm run check` before proposing changes.

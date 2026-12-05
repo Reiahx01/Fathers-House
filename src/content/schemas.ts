@@ -1,0 +1,170 @@
+/** Schemas for every content file. Keep in step with types.ts and docs/CONTENT.md. */
+
+import type { Schema } from '../core/validate';
+import { YOUTUBE_ID } from '../core/sources';
+import { SECTION_IDS } from './sections';
+
+const text: Schema = { type: 'string', min: 1, max: 2000 };
+const shortText: Schema = { type: 'string', min: 1, max: 200 };
+const clock: Schema = { type: 'string', pattern: /^\d{1,2}(:\d{2}){1,2}$/ };
+const slug: Schema = { type: 'string', pattern: /^[a-z0-9-]+$/ };
+const videoId: Schema = { type: 'string', pattern: YOUTUBE_ID };
+
+/** An object whose listed keys are all required short strings. */
+function labels(keys: readonly string[]): Schema {
+  return { type: 'object', props: Object.fromEntries(keys.map((k) => [k, shortText])) };
+}
+
+export const quote: Schema = {
+  type: 'object',
+  props: {
+    text,
+    video_title: shortText,
+    youtube_id: videoId,
+    start: clock,
+    start_s: { type: 'number', integer: true, min: 0 },
+    confirmed: 'boolean',
+  },
+  extra: false,
+};
+
+const step: Schema = {
+  type: 'object',
+  props: { text, timer: clock, phase: { type: 'enum', values: ['talk', 'listen'] } },
+  optional: ['timer', 'phase'],
+  extra: false,
+};
+
+const version: Schema = {
+  type: 'object',
+  props: { minutes: { type: 'number', min: 1, max: 120 }, steps: { type: 'array', items: step, min: 1 } },
+};
+
+const practice: Schema = {
+  type: 'object',
+  props: {
+    id: slug,
+    title: shortText,
+    why: text,
+    sources: { type: 'array', items: { type: 'object', props: { youtube_id: videoId } } },
+    short: version,
+    deeper: version,
+    what_came: text,
+    quote,
+    safety: text,
+  },
+  optional: ['safety'],
+};
+
+const card: Schema = { type: 'object', props: { title: shortText, summary: text, quote } };
+const care: Schema = { type: 'object', props: { title: shortText, text, help: { type: 'array', items: text, min: 1 } } };
+const labelled: Schema = { type: 'object', props: { label: shortText, detail: text } };
+const choice: Schema = { type: 'object', props: { id: { type: 'string', pattern: /^[a-z_]+$/ }, label: shortText } };
+
+export const stage: Schema = {
+  type: 'object',
+  props: {
+    n: { type: 'number', integer: true, min: 0, max: 9 },
+    slug,
+    name: shortText,
+    subtitle: shortText,
+    color: shortText,
+    intro: {
+      type: 'object',
+      props: { his_words: quote, guide: { type: 'array', items: text, min: 1 }, heart_line: quote },
+      optional: ['heart_line'],
+    },
+    care,
+    cards: { type: 'array', items: card, min: 1 },
+    practices: { type: 'array', items: practice, min: 1 },
+    ready_when: { type: 'array', items: { type: 'object', props: { text, from: quote } }, min: 1 },
+    journal_prompts: { type: 'array', items: text, min: 1 },
+    safety: text,
+    page: {
+      type: 'object',
+      props: {
+        kicker: shortText,
+        layout: { type: 'array', items: { type: 'enum', values: SECTION_IDS }, min: 1 },
+        sections: { type: 'map', values: 'any' },
+        sense_options: { type: 'array', items: { type: 'object', props: { id: shortText, label: shortText, detail: text } } },
+        notice_items: { type: 'array', items: labelled },
+        fruit: {
+          type: 'object',
+          props: { items: { type: 'array', items: choice, min: 1 }, states: { type: 'array', items: choice, min: 2 } },
+        },
+      },
+      optional: ['sense_options', 'notice_items', 'fruit'],
+    },
+  },
+  optional: ['subtitle', 'care'],
+};
+
+export const glossary: Schema = {
+  type: 'array',
+  min: 1,
+  items: {
+    type: 'object',
+    props: {
+      term: shortText,
+      plain: text,
+      bridges: { type: 'map', values: text },
+      quote,
+      match: { type: 'array', items: shortText, min: 1 },
+    },
+    optional: ['bridges', 'quote', 'match'],
+    extra: false,
+  },
+};
+
+export const site: Schema = {
+  type: 'object',
+  props: {
+    version: shortText,
+    site_name: shortText,
+    teacher: shortText,
+    ui: {
+      type: 'object',
+      props: {
+        shell: labels(['skip', 'preview_badge', 'loading', 'error_title', 'error_body', 'not_found_title', 'not_found_body', 'home_link', 'intro_label']),
+        session: labels([
+          'dialog_label', 'next', 'back', 'pause', 'resume', 'skip_timer', 'end', 'end_confirm', 'end_yes', 'end_no',
+          'timer_done', 'what_came_title', 'what_came_placeholder', 'save_entry', 'skip_entry', 'offer_deeper',
+          'phase_talk', 'phase_listen', 'step_count', 'start_timer', 'finish',
+        ]),
+        journal: labels([
+          'private', 'saved', 'prompts_label', 'write_label', 'placeholder', 'save', 'download', 'blocked', 'empty',
+          'source_label', 'export_title', 'export_filename',
+        ]),
+        video: labels(['watch', 'hide', 'frame_title']),
+        glossary: labels(['close', 'bridge_church', 'bridge_other_path']),
+        footer: text,
+        storage_note: text,
+        nav: {
+          type: 'object',
+          props: {
+            label: shortText,
+            soon: shortText,
+            stages: { type: 'array', min: 1, items: { type: 'object', props: { slug, label: shortText }, extra: false } },
+          },
+        },
+        care: labels(['help_label']),
+        practice_note_label: shortText,
+      },
+    },
+    about: {
+      type: 'object',
+      props: {
+        not_official: text,
+        how_made: text,
+        safety: text,
+        links: { type: 'array', items: { type: 'object', props: { label: shortText, url: { type: 'string', pattern: /^https:\/\// } } } },
+      },
+    },
+  },
+};
+
+export const publicSources: Schema = {
+  type: 'array',
+  min: 1,
+  items: { type: 'object', props: { youtube_id: videoId, title: shortText }, extra: false },
+};

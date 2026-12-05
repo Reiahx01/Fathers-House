@@ -1,0 +1,48 @@
+/** Content rules a schema can't express. Pure: used by the loader (fail closed) and by tests. */
+
+import { formatStart } from '../core/format';
+import type { Quote, Stage } from './types';
+
+/** Every quote object inside a value, with its path. */
+export function collectQuotes(value: unknown, path = '$', out: { path: string; quote: Quote }[] = []): { path: string; quote: Quote }[] {
+  if (Array.isArray(value)) {
+    value.forEach((v: unknown, i) => collectQuotes(v, `${path}[${i}]`, out));
+  } else if (value && typeof value === 'object') {
+    const obj = value as Record<string, unknown>;
+    if (typeof obj.youtube_id === 'string' && typeof obj.text === 'string' && typeof obj.start_s === 'number') {
+      out.push({ path, quote: obj as unknown as Quote });
+    }
+    for (const [k, v] of Object.entries(obj)) collectQuotes(v, `${path}.${k}`, out);
+  }
+  return out;
+}
+
+/** Problems with a stage file; empty means fine. `name` is the file name without .json. */
+export function checkStageRules(name: string, stage: Stage): string[] {
+  const problems: string[] = [];
+  const m = /^stage-(\d)$/.exec(name);
+  if (!m) problems.push(`${name}: file must be named stage-N.json`);
+  else if (Number(m[1]) !== stage.n) problems.push(`${name}: "n" is ${stage.n} but the file says stage ${m[1]}`);
+
+  const layout = stage.page.layout;
+  if (new Set(layout).size !== layout.length) problems.push(`${name}: a section appears twice in page.layout`);
+  const needs: Partial<Record<string, unknown>> = {
+    care: stage.care,
+    sense: stage.page.sense_options,
+    notice: stage.page.notice_items,
+    fruit: stage.page.fruit,
+  };
+  for (const id of layout) {
+    if (id in needs && !needs[id]) problems.push(`${name}: layout has "${id}" but its content is missing`);
+    if (id !== 'care' && !stage.page.sections[id]) problems.push(`${name}: layout has "${id}" but page.sections.${id} is missing`);
+  }
+
+  const ids = stage.practices.map((p) => p.id);
+  if (new Set(ids).size !== ids.length) problems.push(`${name}: duplicate practice ids`);
+
+  for (const { path, quote } of collectQuotes(stage, name)) {
+    if (!quote.confirmed) problems.push(`${path}: quote is not confirmed`);
+    if (formatStart(quote.start_s) !== quote.start) problems.push(`${path}: start "${quote.start}" does not match start_s ${quote.start_s}`);
+  }
+  return problems;
+}

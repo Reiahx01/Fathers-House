@@ -1,46 +1,53 @@
 # Father's House
 
 A gentle, phone-first guide to **sonship**, built from Nelson J. Castille's **public** teachings.
-Each step offers short practices, a private journal, and his own words linked to the exact moment in his videos.
+Five stages, each with short practices, a private journal, and his own words linked to the exact moment in his videos.
 
-> **Status: early preview (Stage 0 "Come home" and Stage 1 "Imsety").** Expect heavy changes.
+> **Status: early preview.** Stage 0 "Come home" and the four Sons of Heru: Imsety, Hapi, Duamutef, Qebehsenuef.
 > Not an official Cave of Mystery site. Not medical or mental-health advice.
 
-**Live preview:** https://reiahx01.github.io/Fathers-House/ · Stage 1: https://reiahx01.github.io/Fathers-House/stage-1/
+**Live preview:** https://reiahx01.github.io/Fathers-House/
 
 ## Principles
-- **Public sources only.** Every video must be listed in [`content/public-sources.json`](content/public-sources.json). The build fails, and the page refuses to render, if anything else slips in.
+- **Public sources only.** Every video must be listed in [`content/public-sources.json`](content/public-sources.json). Tests fail, and the page refuses to render, if anything else slips in.
 - **His words stay his words.** Quotes are exact and carry a timestamp; the explanations around them are ours.
-- **Private by design.** No accounts, no server, no trackers. A visitor's journal and choices stay in their own browser.
-- **Calm and accessible.** Large tap targets, keyboard support, reduced-motion support, readable at night.
+- **Private by design.** No accounts, no server, no trackers, no network calls. A visitor's journal and choices stay in their own browser.
+- **Calm and accessible.** Keyboard and screen-reader friendly, large tap targets, reduced-motion support, AA contrast, readable at night.
 
 ## Run it locally
-Needs [Node.js 20+](https://nodejs.org). There are **no dependencies** to install.
+Needs [Node.js 22.12+](https://nodejs.org).
 
 ```sh
-npm start          # serves the site at http://localhost:8080
-npm run check      # content validation + safety scan + unit tests (what CI runs)
+npm install        # exact versions; install scripts are disabled (.npmrc)
+npm run dev        # local site with hot reload
+npm run check      # lint → type check → tests → build (what CI runs)
 ```
-Opening `index.html` straight from disk won't work, because browsers block loading the content files over `file://`.
+
+## How it's built
+- **React 19 + TypeScript**, bundled by **Vite**. Pages are hash routes (`#/stage-2`), so GitHub Pages needs no server rules.
+- **Content is data.** Every word lives in `content/` as JSON, validated against schemas before it renders (fail closed).
+- **Each stage is its own lazily loaded chunk.** Adding a stage is one JSON file plus a menu label.
+- **CI** (GitHub Actions) lints, type-checks, tests, builds, audits and then publishes `dist/` to Pages from `main`.
 
 ## Project layout
 ```
-index.html               Stage 0 page shell (strict Content-Security-Policy)
-stage-1/index.html       Stage 1 page shell
-assets/css/              tokens → base → components → session
-content/                 ALL words live here, as JSON (see docs/CONTENT.md)
-  site.json              site-wide labels, About, footer
-  glossary.json          tap-to-explain terms
-  public-sources.json    allowlist of public videos
-  stages/stage-N.json    one file per stage (sections chosen by page.layout)
+index.html               page shell (the CSP is added at build time)
+csp.ts                   the Content-Security-Policy
+vite.config.ts           build + test config
+content/                 ALL words live here (see docs/CONTENT.md)
 src/
-  main.js                entry point: load → validate → render (fails closed)
-  core/                  dom (safe element builder), storage, validate, sources, format
-  content/               schemas + loader
-  features/              one module per piece of UI (session, journal, glossary, video…)
-  pages/stage.js         composes a stage page from features
-tests/                   node:test unit tests for the pure modules and content
-scripts/                 validate-content, check-safety, a tiny local server
+  main.tsx               entry point
+  app/                   App, router, shared context, error boundary
+  core/                  pure helpers: storage, validation, URLs, sources, format, guards
+  content/               types, schemas, rules and the loader
+  components/            reusable UI (Section, QuoteBlock, WatchButton, ToggleButton)
+  layout/                starfield, top bar, path menu, footer
+  features/<name>/       one folder per feature (practices, journal, glossary, fruit, …)
+  sections/registry.tsx  section id → component
+  pages/StagePage.tsx    composes a stage from its page.layout
+  hooks/                 useStoredState, useCountdown, useWakeLock, useTone
+assets/css/              tokens → base → components → session
+tests/                   unit, content rules, safety scan, accessibility (axe-core)
 docs/                    ARCHITECTURE.md, CONTENT.md
 AGENTS.md                rules for AI coding assistants working in this repo
 ```
@@ -53,5 +60,5 @@ Teaching: **Nelson J. Castille**, [caveofmystery.org](https://www.caveofmystery.
 All quoted words and linked videos belong to him.
 
 ## License
-- **Code:** [MIT](LICENSE) © 2026 Ahnrei Williams. Covers `src/`, `scripts/`, `tests/`, `assets/css/`, the HTML shells and config.
+- **Code:** [MIT](LICENSE) © 2026 Ahnrei Williams. Covers `src/`, `tests/`, `assets/css/`, the HTML shell and config.
 - **Content (`content/`):** not covered by the MIT license. Nelson J. Castille's quotes and videos remain his; the guide text is © Ahnrei Williams, all rights reserved for now. See [content/NOTICE.md](content/NOTICE.md).

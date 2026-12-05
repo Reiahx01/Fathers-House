@@ -303,5 +303,77 @@
     "match": [
       "repentance"
     ]
+  },
+  {
+    "term": "Hapi",
+    "plain": "The second of the four Sons of Heru, shown with a baboon’s head. In his teaching it stands for air, the lungs and heart, speaking up and caring for others: Stage 2.",
+    "match": [
+      "Hapi"
+    ]
+  },
+  {
+    "term": "Duamutef",
+    "plain": "The third of the four Sons of Heru, shown with a jackal’s head. In his teaching it stands for fire, energy, creativity and beginning to see in the spirit: Stage 3.",
+    "match": [
+      "Duamutef"
+    ]
+  },
+  {
+    "term": "Qebehsenuef",
+    "plain": "The fourth of the four Sons of Heru, shown with a falcon’s head like Heru himself. In his teaching it stands for water, purity and living from above: Stage 4.",
+    "match": [
+      "Qebehsenuef"
+    ]
+  },
+  {
+    "term": "Tehuti (Thoth)",
+    "plain": "An Egyptian neter of wisdom, writing and measure. In the story he tells, Tehuti gives Heru a new eye.",
+    "match": [
+      "Tehuti"
+    ]
+  },
+  {
+    "term": "Amen, Ra and Ptah",
+    "plain": "Three Egyptian neteru he uses in a guided meditation: Amen, the hidden depths; Ra, the spark of light; and Ptah, the sculptor who gives it form.",
+    "match": [
+      "Amen, Ra and Ptah",
+      "Amen-Ra-Ptah"
+    ]
+  },
+  {
+    "term": "Perichoresis",
+    "plain": "A Greek word Christian writers used for the way the Father, Son and Holy Spirit live in one another. He uses it for the oneness you’re invited into.",
+    "bridges": {
+      "church": "It’s an old word from church teaching on the Trinity, sometimes pictured as a dance."
+    },
+    "match": [
+      "Perichoresis",
+      "perichoresis"
+    ]
+  },
+  {
+    "term": "Discerning of spirits",
+    "plain": "One of the nine gifts of the Spirit: perceiving what’s behind what you see, whether it’s a person’s soul, their fears, or spirit.",
+    "match": [
+      "discerning of spirits",
+      "Discerning",
+      "discerning"
+    ]
+  },
+  {
+    "term": "Interpretation of tongues",
+    "plain": "One of the nine gifts of the Spirit: understanding what is being said when someone prays in tongues, including your own.",
+    "match": [
+      "interpretation"
+    ]
+  },
+  {
+    "term": "Angels",
+    "plain": "Spiritual beings in his teaching who serve with the Royal Family. He teaches noticing them gently, never calling them to you or chasing them.",
+    "match": [
+      "angels",
+      "Angels",
+      "angel"
+    ]
   }
 ]
