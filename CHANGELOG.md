@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 — 2026-12-05
+- Stage 3: the angel tag practice moved out of the public site (planned for the members area).
+- README rewritten for visitors (the path, what to expect, the planned members area); developer notes moved to `docs/DEVELOPING.md`.
+
 ## 0.4.0 — 2026-12-05
 - **Stages 2–4 are open:** Hapi (advocacy and community), Duamutef (energy, creativity and seeing, with a care note) and
   Qebehsenuef (purity and dwelling above). Each has six teaching cards, four practices, ready-when checks and journal prompts.
