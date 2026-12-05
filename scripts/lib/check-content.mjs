@@ -16,10 +16,10 @@ export function checkStageRules(name, stage) {
   else if (Number(m[1]) !== stage.n) problems.push(`${name}: "n" is ${stage.n} but the file says stage ${m[1]}`);
   const layout = stage.page?.layout ?? [];
   if (new Set(layout).size !== layout.length) problems.push(`${name}: a section appears twice in page.layout`);
-  const needs = { care: () => stage.care, sense: () => stage.page?.sense_options, notice: () => stage.page?.notice_items };
+  const needs = { care: () => stage.care, sense: () => stage.page?.sense_options, notice: () => stage.page?.notice_items, fruit: () => stage.page?.fruit };
   for (const id of layout) {
     if (needs[id] && !needs[id]()) problems.push(`${name}: layout has "${id}" but its content is missing`);
-    if (['sense', 'practices', 'notice', 'cards', 'ready', 'journal'].includes(id) && !stage.page?.sections?.[id]) {
+    if (['sense', 'practices', 'fruit', 'notice', 'cards', 'ready', 'journal'].includes(id) && !stage.page?.sections?.[id]) {
       problems.push(`${name}: layout has "${id}" but page.sections.${id} is missing`);
     }
   }
