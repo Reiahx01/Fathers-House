@@ -1,0 +1,518 @@
+{
+  "n": 0,
+  "slug": "come-home",
+  "name": "Come home",
+  "color": "silver",
+  "intro": {
+    "his_words": {
+      "text": "Sonship is really the journey from coming from humanity to divinity.",
+      "video_title": "7 Spirits of God Excerpt",
+      "youtube_id": "vR6HEZix6cw",
+      "start": "1:02",
+      "start_s": 62,
+      "confirmed": true
+    },
+    "guide": [
+      "This is the doorway. There’s nothing to earn here and nowhere to travel.",
+      "He teaches that you’re never outside God’s presence. What changes is how aware you are of it.",
+      "So we start small: sit, talk, and listen, like you would with family."
+    ],
+    "heart_line": {
+      "text": "It’s not a matter of distance. It’s a matter of awareness.",
+      "video_title": "You’re Trying Too Hard",
+      "youtube_id": "oQgeLYROdKo",
+      "start": "10:58",
+      "start_s": 658,
+      "confirmed": true
+    }
+  },
+  "cards": [
+    {
+      "title": "Prayer is a conversation",
+      "summary": "He doesn’t teach prayer as begging. Prayer is talking with the Royal Family, then listening, because they talk back. Ask your questions, and stay a few moments longer for the answer.",
+      "quote": {
+        "text": "Change your expectation. You change your reality.",
+        "video_title": "How to Pray – Building Relationship with Elohim",
+        "youtube_id": "WmEBW1j_ejQ",
+        "start": "6:24",
+        "start_s": 384,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "You’re already in the presence",
+      "summary": "God is everywhere, so you can’t be outside the presence. What grows is your awareness. He stopped singing “come” to a Spirit who never left, and started looking for who was already there.",
+      "quote": {
+        "text": "You experience the presence of God to the magnitude that you’re aware of it.",
+        "video_title": "Mechanics of the Presence of God",
+        "youtube_id": "yWityhdEhZw",
+        "start": "5:14",
+        "start_s": 314,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "It’s as easy as you let it be",
+      "summary": "Most of us add steps, study instead of experience, or come to God afraid. He says they want time with you more than you want it with them. Practice simply, the way you want to live with it every day.",
+      "quote": {
+        "text": "It’s as easy as you let it be.",
+        "video_title": "You’re Trying Too Hard",
+        "youtube_id": "oQgeLYROdKo",
+        "start": "4:31",
+        "start_s": 271,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "A Father, a Mother and an older brother",
+      "summary": "He teaches Elohim as a family: the Father, Holy Spirit as Mother, and Yeshua the firstborn. In sonship you learn to think like your Father and feel like your Mother. If “Mother” is new to you, take it slowly; it’s his teaching, offered gently.",
+      "quote": {
+        "text": "A lot of our theology changes when we have encounters with God, as it should.",
+        "video_title": "Holy Spirit- The Divine Mother",
+        "youtube_id": "995cxsuUEEs",
+        "start": "19:19",
+        "start_s": 1159,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Sonship is school",
+      "summary": "He pictures sonship like an adoption. Seven teachers, the Seven Spirits of God, agree to train you, so you and the Father come to think alike. Sonship is learning what you’ve already been given.",
+      "quote": {
+        "text": "You’re just learning all that you’ve been given already.",
+        "video_title": "7 Spirits of God Excerpt",
+        "youtube_id": "vR6HEZix6cw",
+        "start": "1:02",
+        "start_s": 62,
+        "confirmed": true
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "p0-sit",
+      "title": "Sit in the presence",
+      "why": "His first way to pray: no words, just being with them.",
+      "sources": [
+        {
+          "youtube_id": "WmEBW1j_ejQ"
+        },
+        {
+          "youtube_id": "wqWKS7CYLI8"
+        }
+      ],
+      "short": {
+        "minutes": 5,
+        "steps": [
+          {
+            "text": "Find a quiet spot. Dim the light if you can. Sit in a chair."
+          },
+          {
+            "text": "Close your eyes. Let your body get still.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Remember: you’re not outside their presence. There’s nothing to reach for."
+          },
+          {
+            "text": "Turn your attention to who you’re with: the Father, Yeshua or Holy Spirit. Just be with them.",
+            "timer": "3:00"
+          },
+          {
+            "text": "Say thank you. Open your eyes when you’re ready."
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 20,
+        "steps": [
+          {
+            "text": "Choose a quiet, dark place with few distractions. Phone on do-not-disturb. Sit in a chair."
+          },
+          {
+            "text": "Close your eyes. Settle your body and your breath.",
+            "timer": "2:00"
+          },
+          {
+            "text": "Choose who you’re coming to meet: the Father, Yeshua or Holy Spirit."
+          },
+          {
+            "text": "Wait on the presence. Let it become real to you. If thoughts come, let them pass and come back to who you’re with.",
+            "timer": "15:00"
+          },
+          {
+            "text": "You might sway, hum, feel heat or tingling, or cry. He calls these early signs: don’t stop there, stay. Some people see them and some don’t. Just receive."
+          },
+          {
+            "text": "Thank them. Sit a moment before you get up.",
+            "timer": "1:00"
+          }
+        ]
+      },
+      "what_came": "What did I notice in the stillness?",
+      "quote": {
+        "text": "There’s nothing you lack being in that space with them.",
+        "video_title": "How to Pray – Building Relationship with Elohim",
+        "youtube_id": "WmEBW1j_ejQ",
+        "start": "10:53",
+        "start_s": 653,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "p0-wait",
+      "title": "The waiting room: talk first, then listen",
+      "why": "Get all your talking done first. Then wait, like someone waiting for their name to be called.",
+      "sources": [
+        {
+          "youtube_id": "wqWKS7CYLI8"
+        },
+        {
+          "youtube_id": "CZ6EgZ9CkJU"
+        }
+      ],
+      "short": {
+        "minutes": 5,
+        "steps": [
+          {
+            "text": "Sit somewhere private."
+          },
+          {
+            "text": "Talk first. Say what’s on your mind: questions, worries, thanks. Out loud or inside.",
+            "timer": "2:00",
+            "phase": "talk"
+          },
+          {
+            "text": "Now stop talking. Listen. An answer might be words, a feeling, or a sudden knowing.",
+            "timer": "3:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Thank them, even if nothing seemed to come. Sometimes it comes later."
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 25,
+        "steps": [
+          {
+            "text": "Go somewhere private (he used a closet: dark, quiet, nothing to look at)."
+          },
+          {
+            "text": "Talk first. Vent, ask, pray in tongues if you do. Get it all out.",
+            "timer": "7:00",
+            "phase": "talk"
+          },
+          {
+            "text": "Now listen. Want the answer more than the comfort of the moment. Wait.",
+            "timer": "15:00",
+            "phase": "listen"
+          },
+          {
+            "text": "If something comes, ask a follow-up question. Build the conversation instead of stopping at one line.",
+            "timer": "3:00",
+            "phase": "listen"
+          },
+          {
+            "text": "End when the timer sounds or when you sense you’re released."
+          }
+        ]
+      },
+      "what_came": "What did I ask, and did anything answer?",
+      "quote": {
+        "text": "I wanted the answer more than I wanted the comfort of my day.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "1:24:01",
+        "start_s": 5041,
+        "confirmed": true
+      },
+      "safety": "He tells of waiting for hours, even whole nights. That’s his story, not a requirement. Keep your sleep. Short and often is enough."
+    },
+    {
+      "id": "p0-never-left",
+      "title": "Stop re-inviting what never left",
+      "why": "Swap “please come” for “you’re already here.”",
+      "sources": [
+        {
+          "youtube_id": "yWityhdEhZw"
+        }
+      ],
+      "short": {
+        "minutes": 4,
+        "steps": [
+          {
+            "text": "Notice how you usually start: “Come, be with me…”"
+          },
+          {
+            "text": "Say instead: “You’re already here. Thank you.”"
+          },
+          {
+            "text": "Sit with that for a moment. You couldn’t get rid of them if you tried.",
+            "timer": "2:00"
+          },
+          {
+            "text": "Ask yourself: where in the room do I sense them most? Don’t force a picture. Just notice.",
+            "timer": "1:00"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 15,
+        "steps": [
+          {
+            "text": "Sit still. Say: “You’re already here. Thank you.”"
+          },
+          {
+            "text": "Let the reality sink in: you’re surrounded, not alone.",
+            "timer": "5:00"
+          },
+          {
+            "text": "Look gently. Where do you sense them most? Near you, across the room, above?",
+            "timer": "5:00"
+          },
+          {
+            "text": "He trained his spirit to notice first, not his imagination. If you catch yourself making a picture, let it go and just notice."
+          },
+          {
+            "text": "Thank them for being there.",
+            "timer": "3:00"
+          }
+        ]
+      },
+      "what_came": "Where did I notice them, and what was it like?",
+      "quote": {
+        "text": "It’s not so much that God draws near. He’s drawing near to you. The family, Elohim, is getting closer to you because you’ve shown some level of interest.",
+        "video_title": "Mechanics of the Presence of God",
+        "youtube_id": "yWityhdEhZw",
+        "start": "6:13",
+        "start_s": 373,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "p0-kid",
+      "title": "Be a kid again",
+      "why": "Talk to them like family. Ask the questions you think are too small.",
+      "sources": [
+        {
+          "youtube_id": "oQgeLYROdKo"
+        },
+        {
+          "youtube_id": "WmEBW1j_ejQ"
+        }
+      ],
+      "short": {
+        "minutes": 5,
+        "steps": [
+          {
+            "text": "Pick one “dumb” question. Ideas: What’s your favorite color? What did you do today? Tell me something about you I can’t read anywhere."
+          },
+          {
+            "text": "Ask it, then listen.",
+            "timer": "2:00"
+          },
+          {
+            "text": "Ask his daily check-in: “Do you have anything for me today?”"
+          },
+          {
+            "text": "Listen again.",
+            "timer": "2:00"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 20,
+        "steps": [
+          {
+            "text": "Write down five questions you’ve never dared to ask. Small ones count."
+          },
+          {
+            "text": "Ask the first. Listen. Write down whatever comes, even if it seems like nothing.",
+            "timer": "3:00"
+          },
+          {
+            "text": "Keep going, one question at a time.",
+            "timer": "12:00"
+          },
+          {
+            "text": "End with: “Do you have anything for me today? Any advice, correction, input?”",
+            "timer": "3:00"
+          }
+        ]
+      },
+      "what_came": "What did I ask, and what came back?",
+      "quote": {
+        "text": "You can read about swimming all day long, but there comes a moment where you just need to get in the water.",
+        "video_title": "You’re Trying Too Hard",
+        "youtube_id": "oQgeLYROdKo",
+        "start": "1:12",
+        "start_s": 72,
+        "confirmed": true
+      }
+    }
+  ],
+  "ready_when": [
+    {
+      "text": "You can sit without trying to make something happen.",
+      "from": {
+        "text": "It’s as easy as you let it be.",
+        "video_title": "You’re Trying Too Hard",
+        "youtube_id": "oQgeLYROdKo",
+        "start": "4:31",
+        "start_s": 271,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "You’ve stopped asking them to come, and started noticing who’s already there.",
+      "from": {
+        "text": "You experience the presence of God to the magnitude that you’re aware of it.",
+        "video_title": "Mechanics of the Presence of God",
+        "youtube_id": "yWityhdEhZw",
+        "start": "5:14",
+        "start_s": 314,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "You talk to them like family, and you wait for an answer.",
+      "from": {
+        "text": "Change your expectation. You change your reality.",
+        "video_title": "How to Pray – Building Relationship with Elohim",
+        "youtube_id": "WmEBW1j_ejQ",
+        "start": "6:24",
+        "start_s": 384,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "A few quiet minutes feel like time with someone, not a task.",
+      "from": {
+        "text": "Have quality time often.",
+        "video_title": "How to Pray – Building Relationship with Elohim",
+        "youtube_id": "WmEBW1j_ejQ",
+        "start": "14:31",
+        "start_s": 871,
+        "confirmed": true
+      }
+    }
+  ],
+  "journal_prompts": [
+    "What did I notice in the stillness?",
+    "What did I ask, and did anything answer?",
+    "Where do I add steps I don’t need?",
+    "If I could ask them anything today, what would it be?"
+  ],
+  "safety": "If anything in a practice frightens you, open your eyes and stop. That’s always allowed.",
+  "page": {
+    "kicker": "Stage 0",
+    "sections": {
+      "sense": {
+        "heading": "Where do you sense them?",
+        "lead": "You're not outside the presence, so there's nothing to reach for. Instead, notice. When you sit, where do you sense them most? Don't make a picture. Just notice, and tap the closest.",
+        "saved": "Saved for today, on this device only.",
+        "room_label": "A room seen from above, with you in the middle",
+        "room_caption": "the room, from above",
+        "you": "you",
+        "above": "above",
+        "quote": {
+          "text": "It’s not so much that God draws near. He’s drawing near to you. The family, Elohim, is getting closer to you because you’ve shown some level of interest.",
+          "video_title": "Mechanics of the Presence of God",
+          "youtube_id": "yWityhdEhZw",
+          "start": "6:13",
+          "start_s": 373,
+          "confirmed": true
+        },
+        "summary": "God is everywhere, so you can’t be outside the presence. What grows is your awareness. He stopped singing “come” to a Spirit who never left, and started looking for who was already there."
+      },
+      "practices": {
+        "heading": "Practice",
+        "lead": "Four ways to sit with them. Pick one, choose short or deeper, and begin. Each step is one screen; a timer shows only where a step needs one.",
+        "short": "Short · about {m} min",
+        "deeper": "Deeper · about {m} min",
+        "begin": "Begin",
+        "length_label": "Length"
+      },
+      "notice": {
+        "heading": "What you might notice",
+        "lead": "He names a few early signs. Tap one to read about it. If one comes, don't stop there: stay.",
+        "idle": "Some people feel these and some don't. Either way, you're with them.",
+        "stay": "Don't stop there. Stay, and keep your attention on who you're with."
+      },
+      "cards": {
+        "heading": "The teaching",
+        "lead": "Five short cards, each with his own words and the moment in the video they come from."
+      },
+      "ready": {
+        "heading": "You'll know you're ready when…",
+        "lead": "Not a test. Tick what feels true. When most of it does, Stage 1 (Imsety) is open to you."
+      },
+      "journal": {
+        "heading": "Your journal"
+      }
+    },
+    "sense_options": [
+      {
+        "id": "near",
+        "label": "Close to me",
+        "detail": "Right beside you, or touching your shoulder."
+      },
+      {
+        "id": "front",
+        "label": "In front of me",
+        "detail": "Across from you, like someone sitting facing you."
+      },
+      {
+        "id": "across",
+        "label": "Across the room",
+        "detail": "A little way off, in one part of the room."
+      },
+      {
+        "id": "above",
+        "label": "Above",
+        "detail": "Over you, or higher than the room."
+      },
+      {
+        "id": "all",
+        "label": "All around",
+        "detail": "Not in one place: everywhere at once."
+      },
+      {
+        "id": "unsure",
+        "label": "Not sure yet",
+        "detail": "That's an answer too. Keep noticing."
+      }
+    ],
+    "notice_items": [
+      {
+        "label": "Peace",
+        "detail": "Often the first thing. A settling, a quiet that wasn't there a minute ago."
+      },
+      {
+        "label": "Swaying or rocking",
+        "detail": "Your body may start to move gently. He names it as an early sign."
+      },
+      {
+        "label": "Yawning",
+        "detail": "It can come in waves as you settle."
+      },
+      {
+        "label": "Tears",
+        "detail": "Crying without a clear reason. You don't have to explain it."
+      },
+      {
+        "label": "Heat or tingling",
+        "detail": "Warmth, or a light buzz on the skin."
+      },
+      {
+        "label": "Humming",
+        "detail": "A low sound that rises on its own."
+      },
+      {
+        "label": "Nothing yet",
+        "detail": "Also normal. Some people feel these and some don't. You're still with them."
+      }
+    ]
+  }
+}
