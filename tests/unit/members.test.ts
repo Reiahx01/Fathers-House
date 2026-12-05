@@ -8,6 +8,7 @@ import { parseHash } from '../../src/app/router';
 import { addEntry, parseLog, removeEntry } from '../../src/members/work/workLog';
 import { createTone } from '../../src/hooks/useTone';
 import { clipUrl } from '../../src/core/url';
+import { pickVoice } from '../../src/members/SpeakButton';
 import { clampPage, groupByH3, pageCount, pageOf, splitPages } from '../../src/members/paging';
 
 const b64 = (u: Uint8Array) => Buffer.from(u).toString('base64');
@@ -145,5 +146,16 @@ describe('pronunciation clips', () => {
     expect(u.searchParams.get('end')).toBe('142');
     expect(u.searchParams.get('autoplay')).toBe('1');
     expect(() => clipUrl('bad id', 0, 1)).toThrow();
+  });
+});
+
+describe('pronunciation voice', () => {
+  it('prefers a soft female English voice, natural first', () => {
+    const v = (name: string, lang = 'en-US') => ({ name, lang });
+    expect(pickVoice([v('Microsoft David - English (United States)'), v('Microsoft Zira - English (United States)')])?.name).toMatch(/Zira/);
+    expect(pickVoice([v('Microsoft Zira'), v('Microsoft Aria Online (Natural) - English (United States)')])?.name).toMatch(/Aria/);
+    expect(pickVoice([v('Microsoft David'), v('Google US English')])?.name).toBe('Google US English');
+    expect(pickVoice([v('Microsoft David'), v('Thomas', 'fr-FR')])?.name).toBe('Microsoft David');
+    expect(pickVoice([])).toBeUndefined();
   });
 });

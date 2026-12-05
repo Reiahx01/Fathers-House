@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.2 — 2026-12-05
+- Neteru pronunciations: the voice now reads whole words (e.g. "Sekmet", "Ahmen") instead of hyphenated syllables, which
+  some voices spelled out letter by letter. It now prefers a soft female voice (natural Aria/Jenny, Samantha, Google US
+  English, Zira…), slightly slower and quieter. Speech no longer stops when the button switches to "Stop".
+
 ## 0.10.1 — 2026-12-05
 - **Members: Neteru Encyclopedia pronunciations.** Every one of the 71 entries has a 🔊 "Hear it" button and a written
   respelling. It's audio only: the browser's own speech voice reads the respelling (no files, no video player). If a

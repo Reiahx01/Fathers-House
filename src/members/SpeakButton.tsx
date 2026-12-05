@@ -15,7 +15,7 @@ export interface SayEntry {
 export const SayContext = createContext<Record<string, SayEntry> | null>(null);
 export const useSayFor = (title: string): SayEntry | undefined => useContext(SayContext)?.[title];
 
-type UtterCtor = new (text: string) => { rate: number; lang: string; voice?: unknown; onend: (() => void) | null; onerror: (() => void) | null };
+type UtterCtor = new (text: string) => { rate: number; pitch?: number; volume?: number; lang: string; voice?: unknown; onend: (() => void) | null; onerror: (() => void) | null };
 
 type Voice = { lang: string; name: string; localService?: boolean };
 type Synth = { speak(u: unknown): void; cancel(): void; speaking: boolean; getVoices?: () => Voice[] };
@@ -25,11 +25,25 @@ function speech(): { synth: Synth; Utter: UtterCtor } | null {
   return g.speechSynthesis && g.SpeechSynthesisUtterance ? { synth: g.speechSynthesis, Utter: g.SpeechSynthesisUtterance } : null;
 }
 
-/** An English voice, preferring one that runs on the device (it starts faster and works offline). */
-function englishVoice(synth: Synth): Voice | undefined {
-  const all = synth.getVoices?.() ?? [];
+/**
+ * A soft English voice. Prefers natural/neural female voices (Edge "Aria"/"Jenny", Apple "Samantha",
+ * Chrome "Google US English", Windows "Zira"), then any female-sounding English voice, then any English voice.
+ */
+const SOFT = [/aria/i, /jenny/i, /ava/i, /emma/i, /samantha/i, /google us english/i, /zira/i, /susan/i, /hazel/i, /female/i, /victoria/i, /karen/i, /moira/i, /tessa/i];
+
+export function pickVoice(all: Voice[]): Voice | undefined {
   const en = all.filter((v) => /^en(-|_|$)/i.test(v.lang));
-  return en.find((v) => v.localService && /en-us/i.test(v.lang)) ?? en.find((v) => /en-us/i.test(v.lang)) ?? en[0];
+  for (const re of SOFT) {
+    const natural = en.find((v) => re.test(v.name) && /natural|neural|online/i.test(v.name));
+    if (natural) return natural;
+    const hit = en.find((v) => re.test(v.name));
+    if (hit) return hit;
+  }
+  return en.find((v) => /en-us/i.test(v.lang)) ?? en[0];
+}
+
+function englishVoice(synth: Synth): Voice | undefined {
+  return pickVoice(synth.getVoices?.() ?? []);
 }
 
 export function SpeakButton({ term, say }: { term: string; say: SayEntry }) {
@@ -55,7 +69,9 @@ export function SpeakButton({ term, say }: { term: string; say: SayEntry }) {
     }
     if (sp.synth.speaking) sp.synth.cancel();
     const u = new sp.Utter(say.speak);
-    u.rate = 0.8;
+    u.rate = 0.85;
+    u.pitch = 1;
+    u.volume = 0.9;
     u.lang = 'en-US';
     const voice = englishVoice(sp.synth);
     if (voice) u.voice = voice;
