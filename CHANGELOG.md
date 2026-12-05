@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 — 2026-12-05
+- Added the **nine-fruit tracker** to Stage 1: tap shows · growing · thin for each fruit; saved per day on the device (last 120 days), with a summary, a prompt when something is thin, and a count of days you've taken stock.
+- New `fruit` page section and `page.fruit` content; content checks require it when the layout lists it.
+
 ## 0.3.0 — 2026-12-05
 - Added **Stage 1 · Imsety** (`stage-1/`): six teaching cards, four heart-work practices, a care note with crisis-line links, and practice-specific safety notes shown before you begin and during the session.
 - Stage pages are now built from `page.layout` in each stage's JSON, so stages can include different sections without code changes.
