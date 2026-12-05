@@ -11,6 +11,7 @@ import { quoteBlock } from '../features/quote.js';
 import { renderCare } from '../features/care.js';
 import { renderSense } from '../features/sense.js';
 import { renderPractices } from '../features/practices.js';
+import { renderFruit } from '../features/fruit.js';
 import { renderNotice } from '../features/notice.js';
 import { renderCards } from '../features/cards.js';
 import { renderReady } from '../features/ready.js';
@@ -80,6 +81,7 @@ export function renderStagePage(root, data) {
     care: () => renderCare(ctx),
     sense: () => renderSense(ctx),
     practices: () => renderPractices(ctx, session),
+    fruit: () => renderFruit(ctx),
     notice: () => renderNotice(ctx),
     cards: () => renderCards(ctx),
     ready: () => renderReady(ctx),
