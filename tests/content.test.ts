@@ -37,6 +37,19 @@ describe('shared content', () => {
   });
 });
 
+describe('pronunciation clips', () => {
+  it('are short, end after they start, and only use public videos', () => {
+    const withSay = shared.glossary.filter((e) => e.say);
+    expect(withSay.length).toBeGreaterThanOrEqual(10);
+    for (const e of withSay) {
+      const s = e.say!;
+      expect(shared.allowlist.has(s.youtube_id), e.term).toBe(true);
+      expect(s.end_s - s.start_s, e.term).toBeGreaterThan(0);
+      expect(s.end_s - s.start_s, e.term).toBeLessThanOrEqual(10);
+    }
+  });
+});
+
 describe.each(contentFiles)('%s', (file) => {
   const slug = file.replace(/^.*\//, '').replace('.json', '');
   const raw = readJson(`content/${file}`);

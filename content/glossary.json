@@ -167,7 +167,13 @@
     "match": [
       "Kemetic",
       "Kemet"
-    ]
+    ],
+    "say": {
+      "youtube_id": "EaUAH1KQDNs",
+      "start_s": 59,
+      "end_s": 66,
+      "respell": "KEM-it · keh-MET-ik"
+    }
   },
   {
     "term": "Neter / neteru",
@@ -178,14 +184,26 @@
     "match": [
       "neteru",
       "neter"
-    ]
+    ],
+    "say": {
+      "youtube_id": "AufQK2IKxBo",
+      "start_s": 13,
+      "end_s": 19,
+      "respell": "NEH-ter · neh-TEH-roo"
+    }
   },
   {
     "term": "Heru",
     "plain": "The falcon-headed son of Ausar and Aset (Horus, in Greek). He reads Heru as a picture of sonship: the higher self.",
     "match": [
       "Heru"
-    ]
+    ],
+    "say": {
+      "youtube_id": "hSkri1NjMeA",
+      "start_s": 30,
+      "end_s": 35,
+      "respell": "HEH-roo"
+    }
   },
   {
     "term": "Set",
@@ -197,6 +215,12 @@
       "start": "13:16",
       "start_s": 796,
       "confirmed": true
+    },
+    "say": {
+      "youtube_id": "tVFCttJytY4",
+      "start_s": 214,
+      "end_s": 219,
+      "respell": "set"
     }
   },
   {
@@ -204,7 +228,13 @@
     "plain": "“The union of the two lands.” He reads it as heaven meeting earth, and Heru and Set working together.",
     "match": [
       "Smai Tawi"
-    ]
+    ],
+    "say": {
+      "youtube_id": "EaUAH1KQDNs",
+      "start_s": 50,
+      "end_s": 56,
+      "respell": "smy TAH-wee"
+    }
   },
   {
     "term": "The four Sons of Heru",
@@ -219,7 +249,13 @@
     },
     "match": [
       "Sons of Heru"
-    ]
+    ],
+    "say": {
+      "youtube_id": "hSkri1NjMeA",
+      "start_s": 106,
+      "end_s": 111,
+      "respell": "em-SET-ee · HAH-pee · dwah-MOO-tef · keb-SEN-oo-ef"
+    }
   },
   {
     "term": "Imsety",
@@ -234,7 +270,13 @@
     },
     "match": [
       "Imsety"
-    ]
+    ],
+    "say": {
+      "youtube_id": "hSkri1NjMeA",
+      "start_s": 138,
+      "end_s": 142,
+      "respell": "em-SET-ee"
+    }
   },
   {
     "term": "Soul",
@@ -309,28 +351,52 @@
     "plain": "The second of the four Sons of Heru, shown with a baboon’s head. In his teaching it stands for air, the lungs and heart, speaking up and caring for others: Stage 2.",
     "match": [
       "Hapi"
-    ]
+    ],
+    "say": {
+      "youtube_id": "hSkri1NjMeA",
+      "start_s": 189,
+      "end_s": 195,
+      "respell": "HAH-pee"
+    }
   },
   {
     "term": "Duamutef",
     "plain": "The third of the four Sons of Heru, shown with a jackal’s head. In his teaching it stands for fire, energy, creativity and beginning to see in the spirit: Stage 3.",
     "match": [
       "Duamutef"
-    ]
+    ],
+    "say": {
+      "youtube_id": "hSkri1NjMeA",
+      "start_s": 254,
+      "end_s": 258,
+      "respell": "dwah-MOO-tef"
+    }
   },
   {
     "term": "Qebehsenuef",
     "plain": "The fourth of the four Sons of Heru, shown with a falcon’s head like Heru himself. In his teaching it stands for water, purity and living from above: Stage 4.",
     "match": [
       "Qebehsenuef"
-    ]
+    ],
+    "say": {
+      "youtube_id": "hSkri1NjMeA",
+      "start_s": 313,
+      "end_s": 318,
+      "respell": "keb-SEN-oo-ef"
+    }
   },
   {
     "term": "Tehuti (Thoth)",
     "plain": "An Egyptian neter of wisdom, writing and measure. In the story he tells, Tehuti gives Heru a new eye.",
     "match": [
       "Tehuti"
-    ]
+    ],
+    "say": {
+      "youtube_id": "tVFCttJytY4",
+      "start_s": 225,
+      "end_s": 230,
+      "respell": "teh-HOO-tee"
+    }
   },
   {
     "term": "Amen, Ra and Ptah",
@@ -338,7 +404,13 @@
     "match": [
       "Amen, Ra and Ptah",
       "Amen-Ra-Ptah"
-    ]
+    ],
+    "say": {
+      "youtube_id": "AufQK2IKxBo",
+      "start_s": 27,
+      "end_s": 32,
+      "respell": "AH-men · rah · PAH-tah"
+    }
   },
   {
     "term": "Perichoresis",

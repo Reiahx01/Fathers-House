@@ -133,3 +133,25 @@ textarea::placeholder { color: var(--dim); }
 
 /* path menu: focus pages beside the stages */
 .stage-nav .nav-extra { margin-left: 6px; padding-left: 10px; border-left: 1px solid var(--line); }
+
+/* "Hear him say it" pronunciation buttons */
+.say { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0 10px; }
+.hero .say { justify-content: center; width: 100%; }
+.say-btn {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--raise); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer;
+}
+.say-btn:hover { border-color: var(--accent, var(--moon)); }
+.say-respell { font-size: 14px; color: var(--soft); letter-spacing: 0.02em; }
+.say-frame { flex-basis: 100%; display: flex; justify-content: center; }
+.say-frame iframe { width: 240px; height: 135px; border: 0; border-radius: var(--radius-sm); background: #000; }
+.pop .say { margin: 2px 0 8px; }
+.pop .say-frame { justify-content: flex-start; }
+
+/* Breathing room between bullet points, so words are easier to read */
+main :is(ul, ol):not([class]) > li,
+main .care-help > li,
+main .ready li {
+  margin-block: 0.7em;
+  line-height: 1.65;
+}

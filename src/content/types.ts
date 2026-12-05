@@ -152,6 +152,15 @@ export interface GlossaryEntry {
   bridges?: Record<string, string>;
   quote?: Quote;
   match?: string[];
+  /** A few seconds of a public video where he says the word, plus a rough respelling. */
+  say?: SayClip;
+}
+
+export interface SayClip {
+  youtube_id: string;
+  start_s: number;
+  end_s: number;
+  respell: string;
 }
 
 export interface NavStage {
@@ -232,6 +241,7 @@ export interface SiteUi {
   journal: JournalUi;
   video: { watch: string; hide: string; frame_title: string };
   glossary: { close: string; bridge_church: string; bridge_other_path: string };
+  say: { button: string; stop: string; label: string; frame_title: string; respell_label: string };
   footer: string;
   storage_note: string;
   nav: { label: string; soon: string; stages: NavStage[]; extras?: NavStage[] };

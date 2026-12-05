@@ -7,6 +7,7 @@ import { parseMembersPath } from '../../src/members/route';
 import { parseHash } from '../../src/app/router';
 import { addEntry, parseLog, removeEntry } from '../../src/members/work/workLog';
 import { createTone } from '../../src/hooks/useTone';
+import { clipUrl } from '../../src/core/url';
 import { clampPage, groupByH3, pageCount, pageOf, splitPages } from '../../src/members/paging';
 
 const b64 = (u: Uint8Array) => Buffer.from(u).toString('base64');
@@ -133,5 +134,16 @@ describe('paging', () => {
     const g = groupByH3([{ t: 'p', c: ['intro'] }, { t: 'h3', c: ['Ra'] }, { t: 'p', c: ['Sun'] }, { t: 'h3', c: ['Ptah'] }]);
     expect(g.intro.length).toBe(1);
     expect(g.groups.map((x) => x.title)).toEqual(['Ra', 'Ptah']);
+  });
+});
+
+describe('pronunciation clips', () => {
+  it('builds a privacy-enhanced clip URL that starts, stops and autoplays', () => {
+    const u = new URL(clipUrl('hSkri1NjMeA', 138.9, 142));
+    expect(u.origin).toBe('https://www.youtube-nocookie.com');
+    expect(u.searchParams.get('start')).toBe('138');
+    expect(u.searchParams.get('end')).toBe('142');
+    expect(u.searchParams.get('autoplay')).toBe('1');
+    expect(() => clipUrl('bad id', 0, 1)).toThrow();
   });
 });

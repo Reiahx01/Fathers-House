@@ -7,6 +7,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { useApp } from '../../app/AppContext';
 import type { GlossaryEntry } from '../../content/types';
 import { tokenize } from './tokenize';
+import { SayButton } from '../../components/SayButton';
 
 interface GlossaryApi {
   entries: readonly GlossaryEntry[];
@@ -75,6 +76,7 @@ function GlossaryPanel({ entry, onClose }: { entry: GlossaryEntry; onClose: () =
         ×
       </button>
       <h4 id="pop-title">{entry.term}</h4>
+      {entry.say ? <SayButton term={entry.term} say={entry.say} /> : null}
       <p>{entry.plain}</p>
       {Object.entries(entry.bridges ?? {}).map(([lens, line]) => (
         <p className="pop-bridge" key={lens}>

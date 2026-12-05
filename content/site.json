@@ -111,6 +111,13 @@
       "error": "The members area couldn't open. Please refresh and try again.",
       "note": "Unlocking happens in your browser. Your password is never sent anywhere, and it's forgotten when you close this tab.",
       "home_link": "Go to the members home"
+    },
+    "say": {
+      "button": "Hear him say it",
+      "stop": "Stop",
+      "label": "How Nelson says {term}",
+      "frame_title": "Nelson J. Castille says {term}",
+      "respell_label": "Sounds roughly like"
     }
   },
   "about": {

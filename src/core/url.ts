@@ -27,3 +27,17 @@ export function embedUrl(youtubeId: string, startSeconds: number): string {
   url.searchParams.set('rel', '0');
   return url.toString();
 }
+
+/** A short clip of a public video: starts playing at `start`, stops at `end` (seconds). */
+export function clipUrl(youtubeId: string, startSeconds: number, endSeconds: number): string {
+  if (!YOUTUBE_ID.test(youtubeId)) throw new Error('video: bad id');
+  const start = Math.max(0, Math.floor(startSeconds || 0));
+  const end = Math.max(start + 1, Math.floor(endSeconds || 0));
+  const url = new URL(`https://www.youtube-nocookie.com/embed/${youtubeId}`);
+  url.searchParams.set('start', String(start));
+  url.searchParams.set('end', String(end));
+  url.searchParams.set('autoplay', '1');
+  url.searchParams.set('rel', '0');
+  url.searchParams.set('playsinline', '1');
+  return url.toString();
+}

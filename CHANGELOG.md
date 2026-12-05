@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.0 — 2026-12-05
+- **Hear him say it:** a 🔊 button beside each Kemetic word plays the few seconds of a public video where Nelson says it
+  (Kemet, neter/neteru, Heru, Set, Smai Tawi, the four Sons and each one, Tehuti, Amen/Ra/Ptah), with a rough respelling.
+  It's in the tap-to-explain box and beside the stage names (Imsety, Hapi, Duamutef, Qebehsenuef). Clips are timed from
+  the transcripts, use the same public-video allowlist, and play in the privacy-enhanced player only after a tap.
+- **More space between bullet points** across the public pages and the members area, so lists are easier to read.
+- Stage 0: the "You're Trying Too Hard" video is open by default. The a11y test skips third-party frames.
+
 ## 0.9.0 — 2026-12-05
 - **New public page: Tongues & interpretation** (`#/tongues`), linked from the path menu on every stage and from Stage 2.
   Receiving the gift (intimacy, not technique), letting it grow, aiming it, interpretation as the other half, asking for

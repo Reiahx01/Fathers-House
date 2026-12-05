@@ -110,8 +110,18 @@ export const glossary: Schema = {
       bridges: { type: 'map', values: text },
       quote,
       match: { type: 'array', items: shortText, min: 1 },
+      say: {
+        type: 'object',
+        props: {
+          youtube_id: videoId,
+          start_s: { type: 'number', integer: true, min: 0 },
+          end_s: { type: 'number', integer: true, min: 1 },
+          respell: shortText,
+        },
+        extra: false,
+      },
     },
-    optional: ['bridges', 'quote', 'match'],
+    optional: ['bridges', 'quote', 'match', 'say'],
     extra: false,
   },
 };
@@ -138,6 +148,7 @@ export const site: Schema = {
         ]),
         video: labels(['watch', 'hide', 'frame_title']),
         glossary: labels(['close', 'bridge_church', 'bridge_other_path']),
+        say: labels(['button', 'stop', 'label', 'frame_title', 'respell_label']),
         footer: text,
         storage_note: text,
         nav: {

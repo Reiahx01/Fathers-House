@@ -13,6 +13,7 @@ import { StageNav } from '../layout/StageNav';
 import { SiteFooter } from '../layout/SiteFooter';
 import { QuoteBlock } from '../components/QuoteBlock';
 import { RichText } from '../features/glossary/GlossaryContext';
+import { SayButton } from '../components/SayButton';
 
 export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
   const { site } = useApp();
@@ -43,7 +44,7 @@ export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: bo
 
 /** Exported for tests. */
 export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
-  const { site } = useApp();
+  const { site, glossary } = useApp();
   const stage = useStage();
   const heading = useRef<HTMLHeadingElement>(null);
 
@@ -62,6 +63,10 @@ export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: bo
         <h1 ref={heading} tabIndex={-1}>
           {stage.name}
         </h1>
+        {(() => {
+          const e = glossary.find((g) => g.term === stage.name && g.say);
+          return e?.say ? <SayButton term={e.term} say={e.say} /> : null;
+        })()}
         {stage.subtitle ? <p className="subtitle">{stage.subtitle}</p> : null}
         <QuoteBlock quote={stage.intro.his_words} size="lg" teacher={site.teacher} watch={false} />
       </header>

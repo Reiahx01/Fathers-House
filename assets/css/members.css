@@ -248,3 +248,17 @@ a.primary { color: var(--moon-ink); }
 .m-note-sec { margin: 0 0 6px; }
 .m-wings-sm .m-wing { padding: 16px; }
 .m-wings-sm .m-wing-art { font-size: 32px; }
+
+/* Breathing room between bullet points (members) */
+.members .m-body :is(ul, ol) > li,
+.members .m-list > li,
+.members .m-steps > li,
+.members .m-worksteps > li,
+.members .m-flags li,
+.members .m-intro > li,
+.members .m-paged :is(ul, ol) > li,
+.members .m-dir :is(ul, ol) > li {
+  margin-block: 0.75em;
+  line-height: 1.65;
+}
+.members .m-body :is(ul, ol) > li > :is(ul, ol) { margin-top: 0.5em; }
