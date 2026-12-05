@@ -1,8 +1,9 @@
 {
   "name": "fathers-house",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "private": true,
   "description": "Father's House: a gentle guide to sonship from Nelson J. Castille's public teachings.",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=20"

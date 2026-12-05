@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.2 — 2026-12-05
+- Licensed the **code** under MIT (`LICENSE`). Content in `content/` is excluded: Nelson J. Castille's quotes and videos remain his, and the guide text is all rights reserved for now (`content/NOTICE.md`).
+
 ## 0.3.1 — 2026-12-05
 - Added the **nine-fruit tracker** to Stage 1: tap shows · growing · thin for each fruit; saved per day on the device (last 120 days), with a summary, a prompt when something is thin, and a count of days you've taken stock.
 - New `fruit` page section and `page.fruit` content; content checks require it when the layout lists it.

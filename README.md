@@ -53,4 +53,5 @@ Teaching: **Nelson J. Castille**, [caveofmystery.org](https://www.caveofmystery.
 All quoted words and linked videos belong to him.
 
 ## License
-Not chosen yet. Until one is added, all rights are reserved. Quoted teaching remains the property of its author.
+- **Code:** [MIT](LICENSE) © 2026 Ahnrei Williams. Covers `src/`, `scripts/`, `tests/`, `assets/css/`, the HTML shells and config.
+- **Content (`content/`):** not covered by the MIT license. Nelson J. Castille's quotes and videos remain his; the guide text is © Ahnrei Williams, all rights reserved for now. See [content/NOTICE.md](content/NOTICE.md).

@@ -19,6 +19,7 @@ There is no server, no build step and no package dependencies. Pages are plain E
 5. **No new dependencies, frameworks or build tools** without the maintainer's explicit approval.
 6. **Visitor data stays on the device.** Use `src/core/storage.js` (namespaced `fh:v1:`). Never send journal or choices anywhere.
 7. **No secrets, tokens, personal notes or private links** in the repo, ever.
+8. **Licensing:** the code is MIT; `content/` is not (see `content/NOTICE.md`). Never relabel content as MIT or add another license without the maintainer.
 
 ## 3. Where things go
 | Change | Put it in |
