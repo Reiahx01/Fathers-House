@@ -407,6 +407,14 @@
   "safety": "If anything in a practice frightens you, open your eyes and stop. That’s always allowed.",
   "page": {
     "kicker": "Stage 0",
+    "layout": [
+      "sense",
+      "practices",
+      "notice",
+      "cards",
+      "ready",
+      "journal"
+    ],
     "sections": {
       "sense": {
         "heading": "Where do you sense them?",
