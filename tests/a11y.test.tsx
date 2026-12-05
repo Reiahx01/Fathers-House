@@ -34,7 +34,8 @@ async function renderStage(slug: string) {
 describe.each(PAGE_SLUGS)('%s', (slug) => {
   it('has no detectable accessibility violations', async () => {
     const { container } = await renderStage(slug);
-    const results = await axe.run(container, { rules: { 'color-contrast': { enabled: false }, 'target-size': { enabled: false } } });
+    // iframes: false: the YouTube embed is a third-party frame jsdom can't enter.
+    const results = await axe.run(container, { iframes: false, rules: { 'color-contrast': { enabled: false }, 'target-size': { enabled: false } } });
     const summary = results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`);
     expect(summary).toEqual([]);
   });
