@@ -153,7 +153,9 @@ describe('pronunciation voice', () => {
   it('prefers a soft female English voice, natural first', () => {
     const v = (name: string, lang = 'en-US') => ({ name, lang });
     expect(pickVoice([v('Microsoft David - English (United States)'), v('Microsoft Zira - English (United States)')])?.name).toMatch(/Zira/);
-    expect(pickVoice([v('Microsoft Zira'), v('Microsoft Aria Online (Natural) - English (United States)')])?.name).toMatch(/Aria/);
+    expect(pickVoice([v('Microsoft Zira'), v('Microsoft Aria Online (Natural) - English (United States)')])?.name).toMatch(/Zira/);
+    expect(pickVoice([v('Google US English'), v('Microsoft Zira - English (United States)')])?.name).toMatch(/Zira/);
+    expect(pickVoice([v('Microsoft David'), v('Microsoft Aria Online (Natural) - English (United States)')])?.name).toMatch(/Aria/);
     expect(pickVoice([v('Microsoft David'), v('Google US English')])?.name).toBe('Google US English');
     expect(pickVoice([v('Microsoft David'), v('Thomas', 'fr-FR')])?.name).toBe('Microsoft David');
     expect(pickVoice([])).toBeUndefined();
