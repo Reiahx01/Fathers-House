@@ -23,6 +23,9 @@ The four stages after the doorway follow his teaching on the four Sons of Heru.
 ## Tongues & interpretation
 A page beside the path, [Tongues & interpretation](https://reiahx01.github.io/Fathers-House/#/tongues), on receiving the gift of tongues and hearing what it says: his teaching on asking for it, letting it grow, praying with a goal, and listening for the interpretation, with three guided practices.
 
+## Seeing in the spirit
+A page beside the path, [Seeing in the spirit](https://reiahx01.github.io/Fathers-House/#/seeing), on what spiritual sight is like and the many ways it shows up: light and colour, the corner of your eye, seeing in memory, feeling and sensing, knowing, and dreams, with three guided practices.
+
 ## What to expect
 - **His words, linked to the moment.** Every quote is exactly what he said, with a button to watch that part of the video. The short explanations around them are ours.
 - **Practices that fit your day.** Each one has a short version (about 5 minutes) and a deeper one, one step per screen, with gentle timers. You can stop at any step.

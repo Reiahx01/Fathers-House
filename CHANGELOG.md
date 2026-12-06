@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.11.0 — 2026-12-05
+- **New public page: Seeing in the spirit** (`#/seeing`), linked from the path menu and from Stage 3. What it's like and the
+  ways it shows up: it grows in stages, start in the dark, first light and colour, peripheral sight, **seeing in memory**
+  (the instant replay), feeling and sensing, awareness not imagination, the inner eye, dreams and visions, knowing, and
+  "AR rather than VR". Three practices (Sit in the dark, Replay the moment, Honor what already works), signs it's growing,
+  a journal and a care note (including an eye-health line). 20 caption-checked quotes.
+- New public source: *Early Life of a Seer* (QYlGc_jeaM0).
+
+## 0.10.3 — 2026-12-05
+- Neteru pronunciations use Windows' built-in "Zira" voice first (starts instantly, works offline); other devices still pick their own soft female voice.
+
 ## 0.10.2 — 2026-12-05
 - Neteru pronunciations: the voice now reads whole words (e.g. "Sekmet", "Ahmen") instead of hyphenated syllables, which
   some voices spelled out letter by letter. It now prefers a soft female voice (natural Aria/Jenny, Samantha, Google US
