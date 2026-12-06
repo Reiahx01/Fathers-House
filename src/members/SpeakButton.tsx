@@ -26,10 +26,10 @@ function speech(): { synth: Synth; Utter: UtterCtor } | null {
 }
 
 /**
- * A soft English voice. Prefers natural/neural female voices (Edge "Aria"/"Jenny", Apple "Samantha",
- * Chrome "Google US English", Windows "Zira"), then any female-sounding English voice, then any English voice.
+ * A soft English voice. Windows "Zira" first (built in, starts instantly, works offline), then other female voices
+ * (Edge "Aria"/"Jenny", Apple "Samantha", Chrome "Google US English"), then any English voice.
  */
-const SOFT = [/aria/i, /jenny/i, /ava/i, /emma/i, /samantha/i, /google us english/i, /zira/i, /susan/i, /hazel/i, /female/i, /victoria/i, /karen/i, /moira/i, /tessa/i];
+const SOFT = [/zira/i, /aria/i, /jenny/i, /ava/i, /emma/i, /samantha/i, /susan/i, /hazel/i, /google us english/i, /female/i, /victoria/i, /karen/i, /moira/i, /tessa/i];
 
 export function pickVoice(all: Voice[]): Voice | undefined {
   const en = all.filter((v) => /^en(-|_|$)/i.test(v.lang));
