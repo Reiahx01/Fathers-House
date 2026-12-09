@@ -405,7 +405,7 @@
     "Where do I add steps I don’t need?",
     "If I could ask them anything today, what would it be?"
   ],
-  "safety": "If anything in a practice frightens you, open your eyes and stop. That’s always allowed.",
+  "safety": "If anything in a practice frightens you, open your eyes and stop. That’s always allowed, however it will stop the encounter prematurely.",
   "page": {
     "kicker": "Stage 0",
     "layout": [

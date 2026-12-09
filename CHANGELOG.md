@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.12.1 — 2026-12-09
+- Stage 0 safety line: "That’s always allowed" now adds ", however it will stop the encounter prematurely."
+
 ## 0.12.0 — 2026-12-09
 - **New private Healing area** (`#/healing`), with its own 🔒 Healing button in the top bar and **its own password**, separate
   from the members area. Encrypted the same way (AES-256-GCM, PBKDF2-SHA-256 600k) in `src/healing/vault.enc.json`; the repo
