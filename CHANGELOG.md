@@ -4,7 +4,7 @@
 - **Path menu reworked for every screen size.** Stages and the pages beside the path are now two rows (no stray divider
   when they wrap). On screens up to 640px each row is a swipeable strip that opens scrolled to the current page, with
   soft fades at the edge that has more to see and snap scrolling. Pills grow to the 44px touch size, font scales with the
-  screen, hover/focus/current states animate smoothly (off for reduced motion). Top-bar buttons tighten on very small phones.
+  screen, hover/focus/current states animate smoothly (off for reduced motion). The site name stays on one line and the top-bar buttons tighten on small phones.
 
 ## 0.12.1 — 2026-12-09
 - Stage 0 safety line: "That’s always allowed" now adds ", however it will stop the encounter prematurely."

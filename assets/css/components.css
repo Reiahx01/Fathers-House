@@ -181,7 +181,13 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 
 /* top bar on small screens: keep the brand and both lock buttons on one tidy line */
 .topbar { gap: 10px; }
+.topbar .brand { white-space: nowrap; }
 @media (max-width: 420px) {
+  .topbar { padding-left: 16px; padding-right: 16px; }
+  .topbar .brand { font-size: 14px; }
   .topbar-end { gap: 6px; }
-  .members-btn { padding: 6px 11px; font-size: 13px; }
+  .members-btn { padding: 6px 10px; font-size: 13px; min-height: 40px; }
+}
+@media (max-width: 380px) {
+  .members-btn > [aria-hidden='true'] { display: none; }
 }
