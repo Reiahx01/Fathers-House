@@ -86,7 +86,8 @@
           "slug": "seeing",
           "label": "👁️ Seeing in the spirit"
         }
-      ]
+      ],
+      "extras_label": "Beside the path"
     },
     "care": {
       "help_label": "If you need help now"

@@ -95,14 +95,6 @@ textarea::placeholder { color: var(--dim); }
 .site-footer { margin-top: 60px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
 .site-footer p { margin: 6px 0; }
 
-/* stage nav */
-.stage-nav { margin: 14px 0 0; }
-.stage-nav ol { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; }
-.stage-nav a, .stage-nav span { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); }
-.stage-nav a { color: var(--soft); text-decoration: none; }
-.stage-nav a:hover { border-color: rgba(169, 196, 232, 0.5); color: var(--ink); }
-.stage-nav .here { color: var(--ink); border-color: color-mix(in srgb, var(--accent) 70%, transparent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
-.stage-nav .soon { color: var(--dim); border-style: dashed; }
 
 /* care note + practice notes */
 .care { border-color: color-mix(in srgb, var(--accent) 45%, transparent); margin-top: 28px; }
@@ -131,8 +123,6 @@ textarea::placeholder { color: var(--dim); }
 }
 .members-btn:hover { border-color: var(--moon); background: var(--raise); }
 
-/* path menu: focus pages beside the stages */
-.stage-nav .nav-extra { margin-left: 6px; padding-left: 10px; border-left: 1px solid var(--line); }
 
 /* "Hear him say it" pronunciation buttons */
 .say { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0 10px; }
@@ -154,4 +144,44 @@ main .care-help > li,
 main .ready li {
   margin-block: 0.7em;
   line-height: 1.65;
+}
+
+/* stage nav ("the path" menu): wraps on wide screens, swipeable strips on narrow ones */
+.stage-nav { margin: 14px 0 0; display: flex; flex-direction: column; gap: 8px; }
+.sn-strip { list-style: none; margin: 0; padding: 2px; display: flex; flex-wrap: wrap; gap: 8px; font-size: clamp(13px, 0.3vw + 12px, 15px); }
+.sn-strip li { flex: 0 0 auto; }
+.sn-extras { font-size: clamp(12.5px, 0.3vw + 11.5px, 14px); }
+.sn-item {
+  display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); padding: 8px 15px; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--soft); text-decoration: none; white-space: nowrap; line-height: 1.2;
+  background: transparent; transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+}
+a.sn-item:hover { border-color: rgba(169, 196, 232, 0.5); color: var(--ink); background: var(--raise); transform: translateY(-1px); }
+a.sn-item:active { transform: translateY(0); }
+a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
+.sn-item.here {
+  color: var(--ink); border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent); box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.sn-item.soon { color: var(--dim); border-style: dashed; }
+.sn-extras .sn-item { border-color: color-mix(in srgb, var(--line) 80%, transparent); }
+@media (max-width: 640px) {
+  .stage-nav { margin-left: -20px; margin-right: -20px; }
+  .sn-strip {
+    flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding-inline: 20px;
+    padding: 2px 20px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .sn-strip::-webkit-scrollbar { display: none; }
+  .sn-strip li { scroll-snap-align: start; }
+  .sn-strip[data-fade-end] { mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); }
+  .sn-strip[data-fade-start] { mask-image: linear-gradient(to right, transparent, #000 36px); }
+  .sn-strip[data-fade-start][data-fade-end] { mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
+}
+@media (prefers-reduced-motion: reduce) { .sn-item { transition: none; } a.sn-item:hover { transform: none; } }
+
+/* top bar on small screens: keep the brand and both lock buttons on one tidy line */
+.topbar { gap: 10px; }
+@media (max-width: 420px) {
+  .topbar-end { gap: 6px; }
+  .members-btn { padding: 6px 11px; font-size: 13px; }
 }

@@ -247,7 +247,7 @@ export interface SiteUi {
   say: { button: string; stop: string; label: string; frame_title: string; respell_label: string };
   footer: string;
   storage_note: string;
-  nav: { label: string; soon: string; stages: NavStage[]; extras?: NavStage[] };
+  nav: { label: string; soon: string; stages: NavStage[]; extras?: NavStage[]; extras_label?: string };
   care: { help_label: string };
   practice_note_label: string;
 }
