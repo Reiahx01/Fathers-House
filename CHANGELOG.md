@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.12.0 — 2026-12-09
+- **New private Healing area** (`#/healing`), with its own 🔒 Healing button in the top bar and **its own password**, separate
+  from the members area. Encrypted the same way (AES-256-GCM, PBKDF2-SHA-256 600k) in `src/healing/vault.enc.json`; the repo
+  holds no readable healing text and no password.
+- Five rooms: the healer's foundation (incl. a four-principles picker), how to heal (the flowchart as an injury / oppression
+  step-through, notes, etiquette, outs and when to say no), energy exercises (13, each with steps, a step-by-step guide, a
+  chiming timer and "I did this today"), body, chakras and diet (a chakra explorer), and my healing practice (a daily
+  healing-culture checklist with a week view, a 1–10 before/after healing log, journal, inspiration, the blessing, reading).
+  Everything a visitor saves stays on the device.
+- `Gate` now takes optional texts and an unlock function, so both areas share one sign-in component.
+  `scripts/seal-members.mjs` takes an optional output path.
+- Tests: `tests/unit/healing.test.ts` (routes, storage helpers) and `tests/healing-a11y.test.tsx` (gate and every room under
+  axe, the flow, the log), with made-up content in `tests/fixtures/healing-sample.ts`.
+
 ## 0.11.0 — 2026-12-05
 - **New public page: Seeing in the spirit** (`#/seeing`), linked from the path menu and from Stage 3. What it's like and the
   ways it shows up: it grows in stages, start in the dark, first light and colour, peripheral sight, **seeing in memory**

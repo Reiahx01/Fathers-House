@@ -54,3 +54,8 @@ and axe-core accessibility checks on every stage plus keyboard tests for the ses
 - Members text is a safe tree (`types.ts` `RichNode`) rendered by `Rich.tsx` with a tag whitelist and checked links. Never HTML strings.
 - Update the content or change the password with `node scripts/seal-members.mjs <plain.json> "<password>"`. Keep the plain JSON out of git (`members-src/`). Older encrypted versions stay in history.
 - Tests use made-up sample content (`tests/fixtures/members-sample.ts`), never the real content.
+
+## Healing area
+- `#/healing` (`src/healing/`) works like the members area but has **its own encrypted file and its own password**: `src/healing/vault.enc.json`, unlocked by `HealingContext.tsx` with the same `crypto.ts`. It shares `Gate.tsx` (passed its own texts and unlock) and `Rich.tsx`.
+- Rooms: `pages/HealingHome.tsx` plus five parts routed by `route.ts` (`foundations`, `how-to-heal`, `exercises`, `body`, `practice`). Visitor data (`h:day:<date>`, `h:log`, `h:journal`) is parsed by the pure `practiceLog.ts`.
+- Seal with `node scripts/seal-members.mjs <plain.json> "<password>" src/healing/vault.enc.json`. Tests use `tests/fixtures/healing-sample.ts`.

@@ -1,0 +1,37 @@
+/* Healing area (loaded with its chunk). Builds on members.css. */
+.healing { --accent: #6fcf97; }
+.h-care { text-align: center; max-width: 620px; margin: 4px auto 18px; padding: 10px 14px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--soft); }
+.h-aff { text-align: center; }
+.h-aff-line { font-family: var(--serif); font-size: 22px; margin: 6px 0; color: var(--ink); }
+.h-aff .m-tried { justify-content: center; }
+.h-ex summary { justify-content: space-between; flex-wrap: wrap; }
+.h-world { font-family: var(--sans); font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--soft); }
+.h-steps li { margin: 8px 0; color: var(--soft); }
+.h-guide { border-left: 3px solid var(--accent); padding-left: 14px; margin: 10px 0; }
+.h-timer { margin-top: 10px; }
+.h-timer-msg { min-height: 1.4em; text-align: center; }
+.h-timer .linkish { display: block; margin: 0 auto; }
+.h-flow h3 { margin-top: 6px; }
+.h-two { margin-top: 18px; }
+.h-h3 { font-size: 20px; margin-top: 0; }
+.h-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--dot, var(--accent)); margin-right: 6px; vertical-align: middle; box-shadow: 0 0 10px var(--dot, var(--accent)); }
+.h-chakra { border-left: 4px solid var(--dot, var(--accent)); }
+.h-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 10px 0 0; }
+.h-dl dt { color: var(--dim); font-size: 14px; }
+.h-dl dd { margin: 0; color: var(--soft); }
+@media (max-width: 560px) { .h-dl { grid-template-columns: 1fr; } .h-dl dd { margin-bottom: 8px; } }
+.h-today { list-style: none; padding: 0; margin: 10px 0; }
+.h-today li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.h-today li p { margin: 2px 0 0 32px; }
+.h-week { display: inline-flex; gap: 5px; vertical-align: middle; }
+.h-week span { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--line); }
+.h-week span.on { background: var(--accent); border-color: var(--accent); }
+.h-logform label { display: block; margin: 10px 0 4px; }
+.h-logform input[type='text'], .h-logform textarea, .h-logform select { width: 100%; box-sizing: border-box; min-height: var(--tap); background: var(--raise); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 12px; font: inherit; }
+.h-logform textarea { min-height: 90px; }
+.h-scores { gap: 14px; }
+.h-scores > span { flex: 1; min-width: 120px; }
+.h-log { list-style: none; padding: 0; }
+.h-log-who { font-family: var(--serif); font-size: 18px; margin: 4px 0; }
+.h-others { justify-content: center; margin-top: 28px; }
+.h-others .chip { text-decoration: none; display: inline-flex; align-items: center; }

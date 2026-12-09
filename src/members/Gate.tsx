@@ -1,13 +1,18 @@
-/** The members sign-in: one password, checked by trying to unlock the content in the browser. */
+/**
+ * A password sign-in, checked by trying to unlock encrypted content in the browser.
+ * Used by the members area (default) and the healing area (its own texts and password).
+ */
 
 import { useId, useState, type FormEvent } from 'react';
 import { useApp } from '../app/AppContext';
-import { useMembers } from './MembersContext';
+import { useMembers, type UnlockResult } from './MembersContext';
+import type { MembersGateUi } from '../content/types';
 
-export function Gate() {
+export function Gate({ texts, unlock: unlockOther }: { texts?: MembersGateUi; unlock?: (password: string) => Promise<UnlockResult> } = {}) {
   const { site } = useApp();
-  const ui = site.ui.members;
-  const { unlock } = useMembers();
+  const ui = texts ?? site.ui.members;
+  const members = useMembers();
+  const unlock = unlockOther ?? members.unlock;
   const [pw, setPw] = useState('');
   const [state, setState] = useState<'idle' | 'busy' | 'wrong' | 'error'>('idle');
   const id = useId();

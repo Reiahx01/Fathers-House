@@ -13,8 +13,10 @@ import { TopBar } from '../layout/TopBar';
 import { SkipLink } from '../layout/SkipLink';
 import { StagePage } from '../pages/StagePage';
 import { MembersProvider } from '../members/MembersContext';
+import { HealingProvider } from '../healing/HealingContext';
 
 const MembersArea = lazy(() => import('../members/MembersArea'));
+const HealingArea = lazy(() => import('../healing/HealingArea'));
 
 export function App() {
   return (
@@ -32,7 +34,9 @@ function Root() {
       <GlossaryProvider>
         <JournalProvider>
           <MembersProvider>
-            <Shell />
+            <HealingProvider>
+              <Shell />
+            </HealingProvider>
           </MembersProvider>
         </JournalProvider>
       </GlossaryProvider>
@@ -44,6 +48,11 @@ function Shell() {
   const { pageSlugs, site } = useApp();
   const { route, navigations } = useRoute(pageSlugs);
   const mainRef = useRef<HTMLElement>(null);
+  const loading = (
+    <p className="loading" role="status">
+      {site.ui.shell.loading}
+    </p>
+  );
   return (
     <>
       <Starfield />
@@ -53,14 +62,12 @@ function Shell() {
         {route.kind === 'stage' ? (
           <StagePage key={route.slug} slug={route.slug} focusOnShow={navigations > 0} />
         ) : route.kind === 'members' ? (
-          <Suspense
-            fallback={
-              <p className="loading" role="status">
-                {site.ui.shell.loading}
-              </p>
-            }
-          >
+          <Suspense fallback={loading}>
             <MembersArea path={route.path} focusOnShow={navigations > 0} />
+          </Suspense>
+        ) : route.kind === 'healing' ? (
+          <Suspense fallback={loading}>
+            <HealingArea path={route.path} focusOnShow={navigations > 0} />
           </Suspense>
         ) : (
           <div className="card" role="alert">

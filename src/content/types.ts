@@ -219,6 +219,7 @@ export interface ShellUi {
   home_link: string;
   intro_label: string;
   members_link: string;
+  healing_link: string;
 }
 
 export interface MembersGateUi {
@@ -237,6 +238,8 @@ export interface MembersGateUi {
 export interface SiteUi {
   shell: ShellUi;
   members: MembersGateUi;
+  /** The healing area's sign-in (its own password). */
+  healing: MembersGateUi;
   session: SessionUi;
   journal: JournalUi;
   video: { watch: string; hide: string; frame_title: string };

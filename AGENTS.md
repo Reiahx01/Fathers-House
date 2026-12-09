@@ -56,7 +56,10 @@ React 19 + TypeScript, built by Vite, published to GitHub Pages by CI. No server
 Warm, neutral, short lines, phone-sized. Keep his terms (Royal Family, Yeshua, Elohim, Smai Tawi…) and give each a glossary entry.
 Attribute teaching to him ("He teaches…"). Never promise outcomes, give medical or mental-health advice, or speak for Nelson.
 
-## Members area rules
-- Never commit decrypted members content or the password. Only `src/members/vault.enc.json` (encrypted) belongs in the repo.
-- Never put real members text in tests, fixtures, logs or docs. Use `tests/fixtures/members-sample.ts`.
-- Render members text only through `src/members/Rich.tsx`.
+## Members area rules (also the healing area, `src/healing/`)
+- Never commit decrypted members or healing content, or either password. Only `src/members/vault.enc.json` and
+  `src/healing/vault.enc.json` (encrypted) belong in the repo. Seal healing content with
+  `node scripts/seal-members.mjs <plain.json> "<password>" src/healing/vault.enc.json`.
+- Never put real members or healing text in tests, fixtures, logs or docs. Use `tests/fixtures/members-sample.ts` and
+  `tests/fixtures/healing-sample.ts`.
+- Render members and healing text only through `src/members/Rich.tsx`.

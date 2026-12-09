@@ -102,7 +102,8 @@
       "not_found_body": "The link may be old, or the stage may not be open yet.",
       "home_link": "Go to the start",
       "intro_label": "Introduction",
-      "members_link": "Members"
+      "members_link": "Members",
+      "healing_link": "Healing"
     },
     "members": {
       "kicker": "Members",
@@ -122,6 +123,18 @@
       "label": "How Nelson says {term}",
       "frame_title": "Nelson J. Castille says {term}",
       "respell_label": "Sounds roughly like"
+    },
+    "healing": {
+      "kicker": "Healing",
+      "title": "Healing",
+      "lead": "A private study page on healing yourself, healing others and staying healthy, from Nelson J. Castille's teaching. It has its own password, separate from the members area.",
+      "password_label": "Healing password",
+      "unlock": "Unlock",
+      "unlocking": "Unlocking…",
+      "wrong": "That password didn't work. Check it and try again.",
+      "error": "The healing page couldn't open. Please refresh and try again.",
+      "note": "Unlocking happens in your browser. Your password is never sent anywhere, and it's forgotten when you close this tab.",
+      "home_link": "Go to the healing home"
     }
   },
   "about": {

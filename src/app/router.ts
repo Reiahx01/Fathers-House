@@ -6,9 +6,15 @@
 
 import { useEffect, useState } from 'react';
 
-export type Route = { kind: 'stage'; slug: string } | { kind: 'members'; path: string } | { kind: 'not-found' };
+export type Route =
+  | { kind: 'stage'; slug: string }
+  | { kind: 'members'; path: string }
+  | { kind: 'healing'; path: string }
+  | { kind: 'not-found' };
 
 export const MEMBERS_HREF = '#/members';
+
+export const HEALING_HREF = '#/healing';
 
 export const HOME_SLUG = 'stage-0';
 
@@ -23,6 +29,7 @@ export function parseHash(hash: string, slugs: readonly string[]): Route | null 
   if (!hash.startsWith('#/')) return null;
   const id = hash.slice(2).replace(/\/+$/, '');
   if (id === 'members' || id.startsWith('members/')) return { kind: 'members', path: id.slice('members'.length).replace(/^\//, '') };
+  if (id === 'healing' || id.startsWith('healing/')) return { kind: 'healing', path: id.slice('healing'.length).replace(/^\//, '') };
   return slugs.includes(id) ? { kind: 'stage', slug: id } : { kind: 'not-found' };
 }
 
