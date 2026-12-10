@@ -178,6 +178,33 @@ export interface RankCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Heavens page: the seven-heavens explorer. */
+export interface HeavensCopy extends SectionCopy {
+  heavens: { n: number; name: string; meaning: string; label: string; what: string; for: string; quote?: Quote }[];
+  needs: { id: string; label: string; heaven: number }[];
+  pick_label: string;
+  need_label: string;
+  meaning_label: string;
+  what_label: string;
+  for_label: string;
+  visited: string;
+  visited_count: string;
+  visited_note: string;
+  stack_label: string;
+}
+
+/** Heavens page: the first-heaven storehouse compass. */
+export interface StorehousesCopy extends SectionCopy {
+  gates: { id: string; label: string; houses: { side: string; holds: string }[] }[];
+  gate_label: string;
+  needs: { id: string; label: string; gate: string; side: string; action: 'open' | 'close' }[];
+  need_label: string;
+  open: string;
+  close: string;
+  advice: string;
+  quote: Quote;
+}
+
 export interface SectionsCopy {
   practices?: PracticesCopy;
   cards?: SectionCopy;
@@ -191,6 +218,8 @@ export interface SectionsCopy {
   armor?: ArmorCopy;
   shield?: ShieldCopy;
   rank?: RankCopy;
+  heavens?: HeavensCopy;
+  storehouses?: StorehousesCopy;
 }
 
 export interface StagePageConfig {

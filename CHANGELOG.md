@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.17.0 — 2026-12-10
+- **New public page: The heavens** (`#/heavens`), sky-blue accent (`--stage-6`), in "Beside the path" before Warfare. From the public 7 Heavens seminar (`ZN2sxU9Lf34`, added to the allowlist; title shortened). Two new interactive sections in `src/features/heavens/`: `heavens` (climb the seven heavens; pick a need to jump to the right one; "I've been here" familiarity map) and `storehouses` (four-gate compass; pick what's happening and it shows which storehouse to open or close). 11 cards, 3 practices (See from where you're seated · Sightsee one heaven · Speak to the right gate), 29 caption-checked quotes. The courts of heaven are left out on purpose.
+
 ## 0.16.0 — 2026-12-10
 - Members area: new study wing **Spiritual Warfare** (`#/members/warfare`), the deeper treatment from all 7 course classes, the Advanced Warfare seminar, Dominion Codes, 7 Heavens and four more sources; 16 sections plus a disagreements page, with three "Put it to work" starts (self-deliverance, ask my rank, find my tribe's method).
 

@@ -20,6 +20,8 @@ import { DiscernSection } from '../features/warfare/DiscernSection';
 import { ArmorSection } from '../features/warfare/ArmorSection';
 import { ShieldSection } from '../features/warfare/ShieldSection';
 import { RankSection } from '../features/warfare/RankSection';
+import { HeavensSection } from '../features/heavens/HeavensSection';
+import { StorehousesSection } from '../features/heavens/StorehousesSection';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -35,4 +37,6 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   armor: ArmorSection,
   shield: ShieldSection,
   rank: RankSection,
+  heavens: HeavensSection,
+  storehouses: StorehousesSection,
 };
