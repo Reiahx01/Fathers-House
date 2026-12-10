@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.14.0 — 2026-12-10
+- **New public page: Prayer** (`#/prayer`), first in the "Beside the path" menu. 11 cards (no begging, dialogue not monologue, be yourself, "do you have anything for me?", sitting in the presence, awareness not distance, the Lord's Prayer as a blueprint, start with what's given, being picked up, surrender, quality time often), 3 practices (Talk then listen · Sit in the presence · Let them pick you up), signs it's growing, journal and a care note. 21 caption-checked quotes. New public source: How to Pray Like Christ (`UHqnoxNXhoA`).
+
 ## 0.13.0 — 2026-12-10
 - Members area: two new study wings, **The Royal Family & the Empire** (`#/members/royal-family`) and **The Kingdom Within & Creating Beings** (`#/members/kingdom-within`), each a master note a section per page with three "Put it to work" starts. Personal sections stripped; links to notes outside the members area shown as plain text.
 

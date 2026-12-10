@@ -79,6 +79,10 @@
       ],
       "extras": [
         {
+          "slug": "prayer",
+          "label": "🙏 Prayer"
+        },
+        {
           "slug": "tongues",
           "label": "🗣️ Tongues & interpretation"
         },
