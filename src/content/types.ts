@@ -205,6 +205,56 @@ export interface StorehousesCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Immortality page: the temple's three courts as three paths. */
+export interface CourtsCopy extends SectionCopy {
+  courts: { id: string; name: string; part: string; rules: string; path: string; what: string; looks: string; how: string[]; quote?: Quote }[];
+  pick_label: string;
+  part_label: string;
+  rules_label: string;
+  path_label: string;
+  what_label: string;
+  looks_label: string;
+  how_label: string;
+  prophecy: Quote;
+  prophecy_label: string;
+  choose_heading: string;
+  choose_lead: string;
+  choose_quote: Quote;
+  chosen: string;
+  clear: string;
+  temple_label: string;
+}
+
+/** Immortality page: turn over old readings to see how he rereads them. */
+export interface RereadCopy extends SectionCopy {
+  cards: { id: string; taught: string; his: string; check?: string; quote?: Quote }[];
+  taught_label: string;
+  his_label: string;
+  check_label: string;
+  turn: string;
+  turned: string;
+  reset: string;
+}
+
+/** Immortality page: fear or dominion, a list of fears handed to love. */
+export interface FragranceCopy extends SectionCopy {
+  add_label: string;
+  add_placeholder: string;
+  add: string;
+  fear_heading: string;
+  love_heading: string;
+  to_love: string;
+  back: string;
+  remove: string;
+  empty_fear: string;
+  empty_love: string;
+  meter_label: string;
+  meter: string;
+  ask: string;
+  note: string;
+  quote: Quote;
+}
+
 export interface SectionsCopy {
   practices?: PracticesCopy;
   cards?: SectionCopy;
@@ -220,6 +270,9 @@ export interface SectionsCopy {
   rank?: RankCopy;
   heavens?: HeavensCopy;
   storehouses?: StorehousesCopy;
+  courts?: CourtsCopy;
+  reread?: RereadCopy;
+  fragrance?: FragranceCopy;
 }
 
 export interface StagePageConfig {

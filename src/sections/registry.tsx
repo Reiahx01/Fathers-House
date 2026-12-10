@@ -22,6 +22,9 @@ import { ShieldSection } from '../features/warfare/ShieldSection';
 import { RankSection } from '../features/warfare/RankSection';
 import { HeavensSection } from '../features/heavens/HeavensSection';
 import { StorehousesSection } from '../features/heavens/StorehousesSection';
+import { CourtsSection } from '../features/immortality/CourtsSection';
+import { RereadSection } from '../features/immortality/RereadSection';
+import { FragranceSection } from '../features/immortality/FragranceSection';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -39,4 +42,7 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   rank: RankSection,
   heavens: HeavensSection,
   storehouses: StorehousesSection,
+  courts: CourtsSection,
+  reread: RereadSection,
+  fragrance: FragranceSection,
 };

@@ -285,3 +285,49 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 .sh-act { font-weight: 700; color: var(--accent); }
 .sh-say { border-left: 3px solid var(--accent); padding-left: 12px; color: var(--soft); }
 @media (prefers-reduced-motion: reduce) { .h7-band, .sh-gate, .sh-houses li { transition: none; } .h7-band:hover { transform: none; } }
+
+/* ---------- immortality page ---------- */
+.im-courts { display: grid; grid-template-columns: minmax(220px, 320px) 1fr; gap: 16px; align-items: start; }
+@media (max-width: 640px) { .im-courts { grid-template-columns: 1fr; } }
+.im-temple { display: grid; gap: 8px; }
+.im-ring {
+  display: grid; text-align: center; min-height: 64px; padding: 12px; border-radius: var(--radius-sm); color: var(--soft);
+  border: 1px solid var(--line); background: var(--raise); transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+.im-ring-0 { margin: 0; }
+.im-ring-1 { margin: 0 18px; background: color-mix(in srgb, var(--accent) 10%, var(--raise)); }
+.im-ring-2 { margin: 0 36px; background: color-mix(in srgb, var(--accent) 22%, var(--raise)); }
+.im-ring:hover { transform: translateY(-1px); border-color: rgba(169, 196, 232, 0.5); }
+.im-ring[aria-pressed='true'] { color: var(--ink); border-color: var(--accent); box-shadow: 0 0 22px color-mix(in srgb, var(--accent) 35%, transparent); }
+.im-ring.chosen .im-ring-name::after { content: ' ✦'; color: var(--accent); }
+.im-ring-name { font-family: var(--serif); font-size: 18px; color: var(--ink); }
+.im-ring-part { font-size: 13px; }
+.im-detail { margin: 0; border-top: 3px solid var(--accent); }
+.im-how-h { margin: 12px 0 4px; color: var(--dim); font-size: 14px; }
+.im-how { margin: 0 0 10px; padding-left: 20px; color: var(--soft); }
+.im-prophecy, .im-choose { border-left: 3px solid var(--accent); }
+.im-reread { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin: 10px 0 14px; }
+.im-rc { perspective: 1000px; display: grid; gap: 8px; align-content: start; }
+.im-rc-inner { display: grid; width: 100%; min-height: 190px; padding: 0; border: 0; background: none; color: inherit; text-align: left; transform-style: preserve-3d; transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); border-radius: var(--radius); cursor: pointer; }
+.im-rc-inner:focus-visible { outline: 2px solid var(--moon); outline-offset: 3px; }
+.im-face { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 8px; padding: 16px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); -webkit-backface-visibility: hidden; backface-visibility: hidden; transition: visibility 0s linear 0.27s; }
+.im-back { transform: rotateY(180deg); visibility: hidden; border-color: color-mix(in srgb, var(--accent) 60%, transparent); }
+.im-rc.is-flipped .im-rc-inner { transform: rotateY(180deg); }
+.im-rc.is-flipped .im-front { visibility: hidden; }
+.im-rc.is-flipped .im-back { visibility: visible; }
+.im-taught { font-family: var(--serif); font-size: 18px; color: var(--ink); }
+.im-his { color: var(--ink); }
+.im-check { font-size: 13px; color: var(--soft); border-left: 3px solid var(--warn); padding-left: 8px; }
+.im-hint { margin-top: auto; font-size: 12px; color: var(--dim); }
+.im-rc-quote { padding: 0 6px; }
+.im-add { align-items: center; }
+.im-add input { flex: 1 1 220px; min-height: var(--tap); }
+.im-meter { height: 12px; border-radius: 999px; background: var(--raise); border: 1px solid var(--line); overflow: hidden; margin: 12px 0 4px; }
+.im-meter-fill { display: block; height: 100%; width: var(--pct); background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 60%, transparent), var(--accent)); transition: width 0.5s ease; }
+.im-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0; }
+@media (max-width: 640px) { .im-cols { grid-template-columns: 1fr; } }
+.im-col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.im-col li { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; }
+.im-col.love { border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
+.im-fear { color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { .im-rc-inner, .im-face, .im-ring, .im-meter-fill { transition: none; } }
