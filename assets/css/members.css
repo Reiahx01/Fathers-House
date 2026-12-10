@@ -266,3 +266,31 @@ a.primary { color: var(--moon-ink); }
 /* audio-only pronunciation in directories */
 .m-say { margin: 4px 0 10px; }
 .m-say-note { margin: 0 0 6px; }
+
+/* Royal Family across cultures */
+.fm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin: 14px 0; }
+.fm-card { perspective: 1000px; }
+.fm-inner { display: grid; width: 100%; min-height: 200px; padding: 0; border: 0; background: none; color: inherit; text-align: left; transform-style: preserve-3d; transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); border-radius: var(--radius); }
+.fm-inner:focus-visible { outline: 2px solid var(--moon); outline-offset: 3px; }
+.fm-face { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); -webkit-backface-visibility: hidden; backface-visibility: hidden; transition: visibility 0s linear 0.27s; }
+.fm-back { transform: rotateY(180deg); visibility: hidden; border-color: color-mix(in srgb, var(--accent, #f5c76b) 60%, transparent); }
+.fm-card.is-flipped .fm-inner { transform: rotateY(180deg); }
+.fm-card.is-flipped .fm-front { visibility: hidden; }
+.fm-card.is-flipped .fm-back { visibility: visible; }
+.fm-card:not(.is-blank) .fm-front:hover { border-color: rgba(169, 196, 232, 0.5); }
+.fm-card.is-blank .fm-front { opacity: 0.6; border-style: dashed; }
+.fm-emoji { font-size: 30px; }
+.fm-role { font-family: var(--serif); font-size: 18px; color: var(--ink); }
+.fm-names { color: var(--soft); font-size: 15px; }
+.fm-dot { font-size: 12px; color: #f5c76b; }
+.fm-hint { margin-top: auto; font-size: 12px; color: var(--dim); }
+.fm-who-txt { color: var(--soft); font-size: 14px; }
+.fm-note { font-size: 14px; color: var(--ink); border-left: 3px solid #f5c76b; padding-left: 8px; }
+.fm-quiz { text-align: center; }
+.fm-q { font-family: var(--serif); font-size: 20px; color: var(--ink); }
+.fm-verdict { font-weight: 700; }
+button.fm-ok { border-color: var(--ok); color: var(--ok); }
+button.fm-no { border-color: var(--warn); color: var(--warn); }
+.fm-who { border-left: 3px solid #f5c76b; }
+.fm-pn { justify-content: space-between; margin-top: 18px; }
+@media (prefers-reduced-motion: reduce) { .fm-inner, .fm-face { transition: none; } }

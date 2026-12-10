@@ -172,6 +172,35 @@ export interface WingData {
   say?: Record<string, { respell: string; speak: string }>;
 }
 
+/** The Royal Family across cultures: roles, and each culture's names for them. */
+export interface FamilyRole {
+  id: string;
+  name: string;
+  emoji: string;
+  /** Who this is in his teaching. */
+  who: string;
+}
+
+export interface CultureData {
+  id: string;
+  name: string;
+  region: string;
+  emoji: string;
+  intro: string[];
+  /** role id -> names this culture uses */
+  names: Record<string, string[]>;
+  /** role id -> what his teaching adds or where it differs */
+  notes: Record<string, string>;
+  flags?: string[];
+  src: SrcRef[];
+}
+
+export interface CulturesData {
+  lead: string;
+  roles: FamilyRole[];
+  list: CultureData[];
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -188,4 +217,5 @@ export interface MembersVault {
   work: WorkData;
   temple: TempleData;
   wings: Record<string, WingData>;
+  cultures?: CulturesData;
 }

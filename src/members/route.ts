@@ -11,6 +11,7 @@ export type MembersRoute =
   | { page: 'face'; id: string }
   | { page: 'note'; id: string; n: number }
   | { page: 'wing'; id: string; n: number }
+  | { page: 'family'; id?: string }
   | { page: 'missing' };
 
 export function parseMembersPath(path: string): MembersRoute {
@@ -26,13 +27,15 @@ export function parseMembersPath(path: string): MembersRoute {
     if (a === 'faces') return { page: 'faces' };
   }
   const slug = (x: string | undefined) => Boolean(x && /^[a-z0-9-]+$/.test(x));
+  if (a === 'family' && parts.length === 1) return { page: 'family' };
+  if (a === 'family' && parts.length === 2 && slug(b)) return { page: 'family', id: b! };
   const num = (x: string | undefined) => (x && /^[1-9][0-9]{0,2}$/.test(x) ? Number(x) : 0);
   if (parts.length === 2 && slug(b)) {
     if (a === 'faces') return { page: 'face', id: b! };
     if (a === 'notes') return { page: 'note', id: b!, n: 1 };
   }
   if (a === 'notes' && parts.length === 3 && slug(b) && num(parts[2])) return { page: 'note', id: b!, n: num(parts[2]) };
-  if (slug(a) && !['faces', 'notes'].includes(a) && (parts.length === 1 || (parts.length === 2 && num(b)))) return { page: 'wing', id: a, n: num(b) || 1 };
+  if (slug(a) && !['faces', 'notes', 'family'].includes(a) && (parts.length === 1 || (parts.length === 2 && num(b)))) return { page: 'wing', id: a, n: num(b) || 1 };
   return { page: 'missing' };
 }
 

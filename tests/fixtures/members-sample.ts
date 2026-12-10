@@ -121,4 +121,12 @@ export const sampleVault: MembersVault = {
     nature: { lion: 'Honor', man: 'Love', ox: 'Faith', eagle: 'Desire', lamb: 'Selflessness', ram: 'Ascension', dove: 'Messenger', serpent: 'Change' },
     sequence: ['lion', 'ox', 'eagle', 'man', 'lamb', 'ram', 'dove', 'serpent'],
   },
+  cultures: {
+    lead: 'Sample lead.',
+    roles: [{ id: 'son', name: 'Supreme Son', emoji: '👑', who: 'Sample who.' }, { id: 'father', name: 'The Father', emoji: '🌌', who: 'Sample father.' }],
+    list: [
+      { id: 'alpha', name: 'Alpha', region: 'Region A', emoji: '🅰️', intro: ['Intro one.', 'Intro two.'], names: { son: ['Name A'] }, notes: { son: 'A note.' }, flags: ['A flag'], src: [{ l: 'Sample' }] },
+      { id: 'beta', name: 'Beta', region: 'Region B', emoji: '🅱️', intro: ['Intro.'], names: { son: ['Name B'], father: ['Name C'] }, notes: {}, src: [] },
+    ],
+  },
 };

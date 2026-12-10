@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.18.0 — 2026-12-10
+- Members area: **The Royal Family across cultures** (`#/members/family`, card on the members home). A page per culture (26, grouped by region, `#/members/family/<id>`) with a flip card for each of the ten family roles: the culture's names on the front, who the role is and his teaching on the back; flip-all, prev/next culture, fact flags. The hub has "Follow one family member" (every culture's names for one role) and a "Who's who?" quiz. Data from the Royal Family Chart plus SOTE W9, Summer W8, the June 2026 workshop and the Mother teachings. New optional `cultures` field; `FamilyHub.tsx`, `CulturePage.tsx`; tests cover the hub, a culture and a missing culture.
+
 ## 0.17.0 — 2026-12-10
 - **New public page: The heavens** (`#/heavens`), sky-blue accent (`--stage-6`), in "Beside the path" before Warfare. From the public 7 Heavens seminar (`ZN2sxU9Lf34`, added to the allowlist; title shortened). Two new interactive sections in `src/features/heavens/`: `heavens` (climb the seven heavens; pick a need to jump to the right one; "I've been here" familiarity map) and `storehouses` (four-gate compass; pick what's happening and it shows which storehouse to open or close). 11 cards, 3 practices (See from where you're seated · Sightsee one heaven · Speak to the right gate), 29 caption-checked quotes. The courts of heaven are left out on purpose.
 
