@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.0 — 2026-12-10
+- **New public page: Spiritual warfare** (`#/warfare`), last in "Beside the path", gold accent (`--stage-5`). From the free 7-class Spiritual Warfare & Deliverance course (all 7 class videos added to the public allowlist, maintainer's call). 8 teaching cards, 3 practices (Scan the room · Water baptism · Self-deliverance), signs it's growing, journal and a strong care note (mental health first, crisis lines).
+- **Five new interactive sections** in `src/features/warfare/`: `doors` (open-doors check with how to close each), `discern` (10 flip cards with score and best round), `armor` (tap to put on the six pieces; SVG figure lights up and names the gap; resets daily), `shield` (timed spinning-shield exercise with chime, speed-up and "around my home"), `rank` (rank ladder, what Holy Spirit said, faithful-in-little checklist, history). All saved on the device only; reduced-motion respected. 30 caption-checked quotes. Pure helpers in `warfareStore.ts` with tests.
+
 ## 0.14.1 — 2026-12-10
 - Prayer menu emoji now uses a skin tone: 🙏🏾.
 

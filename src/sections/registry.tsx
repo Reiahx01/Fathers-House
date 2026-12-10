@@ -15,6 +15,11 @@ import { NoticeSection } from '../features/notice/NoticeSection';
 import { CardsSection } from '../features/cards/CardsSection';
 import { ReadySection } from '../features/ready/ReadySection';
 import { JournalSection } from '../features/journal/JournalSection';
+import { DoorsSection } from '../features/warfare/DoorsSection';
+import { DiscernSection } from '../features/warfare/DiscernSection';
+import { ArmorSection } from '../features/warfare/ArmorSection';
+import { ShieldSection } from '../features/warfare/ShieldSection';
+import { RankSection } from '../features/warfare/RankSection';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -25,4 +30,9 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   cards: CardsSection,
   ready: ReadySection,
   journal: JournalSection,
+  doors: DoorsSection,
+  discern: DiscernSection,
+  armor: ArmorSection,
+  shield: ShieldSection,
+  rank: RankSection,
 };

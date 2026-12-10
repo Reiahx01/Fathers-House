@@ -191,3 +191,56 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 @media (max-width: 380px) {
   .members-btn > [aria-hidden='true'] { display: none; }
 }
+
+/* ---------- spiritual warfare page ---------- */
+.w-door-chips .chip[aria-pressed='true'] { border-color: color-mix(in srgb, var(--accent) 70%, transparent); background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--ink); }
+.w-door-count, .w-score, .w-armor-status { font-family: var(--serif); font-size: 19px; color: var(--ink); }
+.w-close-list li { margin: 8px 0; color: var(--soft); }
+.w-ask { border-left: 3px solid var(--accent); padding-left: 12px; color: var(--soft); }
+.w-flip { perspective: 1200px; }
+.w-flip-inner { display: grid; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); transform-style: preserve-3d; }
+.w-face { grid-area: 1 / 1; backface-visibility: hidden; margin: 0; min-height: 230px; display: flex; flex-direction: column; justify-content: center; }
+.w-back { transform: rotateY(180deg); }
+.w-flip.is-flipped .w-flip-inner { transform: rotateY(180deg); }
+.w-prompt { font-family: var(--serif); font-size: 20px; text-align: center; color: var(--ink); }
+.w-opt { min-width: 150px; }
+.w-verdict { font-size: 20px; font-weight: 700; text-align: center; margin: 0 0 6px; }
+.w-verdict.ok { color: var(--ok); }
+.w-verdict.no { color: var(--warn); }
+.w-big { font-family: var(--serif); font-size: 22px; text-align: center; }
+.w-flip-done { text-align: center; }
+.w-armor { display: grid; grid-template-columns: minmax(120px, 180px) 1fr; gap: 18px; align-items: start; }
+@media (max-width: 560px) { .w-armor { grid-template-columns: 1fr; } .w-figure { max-width: 150px; margin: 0 auto; } }
+.w-figure { width: 100%; height: auto; }
+.w-body { fill: color-mix(in srgb, var(--soft) 18%, transparent); stroke: var(--line); }
+.w-piece { fill: transparent; stroke: color-mix(in srgb, var(--soft) 40%, transparent); stroke-dasharray: 3 3; transition: fill 0.35s ease, stroke 0.35s ease, filter 0.35s ease; }
+.w-piece.on { fill: var(--accent); stroke: var(--accent); stroke-dasharray: none; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--accent) 70%, transparent)); }
+.w-armor.is-whole .w-figure { filter: drop-shadow(0 0 18px color-mix(in srgb, var(--accent) 55%, transparent)); }
+.w-pieces { display: grid; gap: 6px; }
+.w-piece-row .chip { width: 100%; text-align: left; }
+.w-reading { margin: 4px 4px 8px 12px; color: var(--soft); }
+.w-shield { position: relative; width: 200px; height: 200px; margin: 18px auto 8px; display: grid; place-items: center; }
+.w-ring { position: absolute; inset: 0; border-radius: 50%; border: 3px solid transparent; border-top-color: var(--accent); border-right-color: color-mix(in srgb, var(--accent) 45%, transparent); box-shadow: 0 0 24px color-mix(in srgb, var(--accent) 30%, transparent); }
+.w-ring-2 { inset: 18px; border-top-color: transparent; border-bottom-color: var(--accent); opacity: 0.7; }
+.w-shield.is-running .w-ring { animation: w-spin var(--spin, 6s) linear infinite; }
+.w-shield.is-running .w-ring-2 { animation-direction: reverse; }
+.w-shield.is-home { width: 240px; height: 240px; }
+.w-core { font-size: 54px; filter: drop-shadow(0 0 12px color-mix(in srgb, var(--accent) 50%, transparent)); }
+@keyframes w-spin { to { transform: rotate(360deg); } }
+.w-steps li { margin: 6px 0; color: var(--dim); transition: color 0.3s ease; }
+.w-steps li.now { color: var(--ink); font-weight: 600; }
+.w-steps li.past { color: var(--soft); }
+.w-done { min-height: 1.4em; text-align: center; color: var(--ok); }
+.w-ladder { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 6px; }
+.w-rung { width: 100%; text-align: left; background: var(--raise); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px 14px; min-height: var(--tap); color: var(--soft); transition: background-color 0.25s ease, border-color 0.25s ease; }
+.w-rung.on, .w-rung[aria-pressed='true'] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--ink); }
+.w-rung b { color: var(--ink); }
+.w-said { width: 100%; box-sizing: border-box; min-height: 80px; margin-top: 6px; background: var(--raise); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 12px; font: inherit; }
+.w-faith { list-style: none; padding: 0; }
+.w-faith li { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
+.w-faith input { width: 22px; height: 22px; accent-color: var(--accent); }
+.w-history { color: var(--soft); }
+@media (prefers-reduced-motion: reduce) {
+  .w-flip-inner, .w-piece, .w-rung, .w-steps li { transition: none; }
+  .w-shield.is-running .w-ring { animation: none; }
+}

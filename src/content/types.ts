@@ -111,6 +111,73 @@ export interface FruitCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Spiritual warfare page: the open-doors check. */
+export interface DoorsCopy extends SectionCopy {
+  items: { id: string; label: string; close: string }[];
+  summary: string;
+  none: string;
+  close_heading: string;
+  ask: string;
+  clear: string;
+  saved: string;
+  quote: Quote;
+}
+
+/** Spiritual warfare page: discernment flip cards. */
+export interface DiscernCopy extends SectionCopy {
+  cards: { id: string; prompt: string; options: { id: string; label: string }[]; answer: string; why: string; quote?: Quote }[];
+  score: string;
+  best: string;
+  right: string;
+  wrong: string;
+  next: string;
+  again: string;
+  done: string;
+  card_count: string;
+}
+
+/** Spiritual warfare page: put on the armor. */
+export interface ArmorCopy extends SectionCopy {
+  pieces: { id: string; name: string; place: string; reading: string }[];
+  progress: string;
+  gap: string;
+  whole: string;
+  reset: string;
+  figure_label: string;
+  quote: Quote;
+}
+
+/** Spiritual warfare page: the spinning shield exercise. */
+export interface ShieldCopy extends SectionCopy {
+  steps: string[];
+  minutes: number[];
+  minutes_label: string;
+  min: string;
+  start: string;
+  pause: string;
+  resume: string;
+  faster: string;
+  speed: string;
+  home: string;
+  done: string;
+  orb_label: string;
+  quote: Quote;
+}
+
+/** Spiritual warfare page: where am I on the rank chart? */
+export interface RankCopy extends SectionCopy {
+  tiers: { id: string; label: string; ranks: string; detail: string }[];
+  pick_label: string;
+  current: string;
+  said_label: string;
+  faithful_heading: string;
+  faithful: string[];
+  history_heading: string;
+  history_empty: string;
+  saved: string;
+  quote: Quote;
+}
+
 export interface SectionsCopy {
   practices?: PracticesCopy;
   cards?: SectionCopy;
@@ -119,6 +186,11 @@ export interface SectionsCopy {
   notice?: NoticeCopy;
   sense?: SenseCopy;
   fruit?: FruitCopy;
+  doors?: DoorsCopy;
+  discern?: DiscernCopy;
+  armor?: ArmorCopy;
+  shield?: ShieldCopy;
+  rank?: RankCopy;
 }
 
 export interface StagePageConfig {
