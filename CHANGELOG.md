@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.16.0 — 2026-12-10
+- Members area: new study wing **Spiritual Warfare** (`#/members/warfare`), the deeper treatment from all 7 course classes, the Advanced Warfare seminar, Dominion Codes, 7 Heavens and four more sources; 16 sections plus a disagreements page, with three "Put it to work" starts (self-deliverance, ask my rank, find my tribe's method).
+
 ## 0.15.1 — 2026-12-10
 - Discernment flip cards: the front no longer shows through (mirrored) on the back. Faces are opaque and the turned-away face is hidden mid-flip.
 
