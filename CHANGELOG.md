@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.13.0 — 2026-12-10
+- Members area: two new study wings, **The Royal Family & the Empire** (`#/members/royal-family`) and **The Kingdom Within & Creating Beings** (`#/members/kingdom-within`), each a master note a section per page with three "Put it to work" starts. Personal sections stripped; links to notes outside the members area shown as plain text.
+
 ## 0.12.2 — 2026-12-09
 - **Path menu reworked for every screen size.** Stages and the pages beside the path are now two rows (no stray divider
   when they wrap). On screens up to 640px each row is a swipeable strip that opens scrolled to the current page, with
