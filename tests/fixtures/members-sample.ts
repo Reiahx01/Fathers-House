@@ -129,4 +129,17 @@ export const sampleVault: MembersVault = {
       { id: 'beta', name: 'Beta', region: 'Region B', emoji: '🅱️', intro: ['Intro.'], names: { son: ['Name B'], father: ['Name C'] }, notes: {}, src: [] },
     ],
   },
+  divinity: {
+    lead: ['Lead one.', 'Lead two.'],
+    ladder: 'Ladder lead.',
+    forces: [
+      { id: 'spirit', name: 'Spirit', tier: 'Primordial', emoji: '✨', part: 'Spirit', what: ['What.'], ask: 'What kind of primordial am I?', cands: { mother: ['Nammu'] } },
+      { id: 'titan', name: 'Subconscious', tier: 'Titan', emoji: '🌑', part: 'Soul', what: ['What.'], ask: 'Ask?', cands: {}, open: 'Open.' },
+      { id: 'god', name: 'Conscious', tier: 'God', emoji: '☀️', part: 'Soul', what: ['What.'], ask: 'What kind of god am I?', cands: { son: ['Vishnu'] } },
+    ],
+    steps: ['One.', 'Two.'],
+    examples: [['Teaching', 'Lilies', 'Comment']],
+    teach: [{ title: 'Codes', items: ['Item.'] }],
+    src: [{ l: 'Sample' }],
+  },
 };

@@ -21,6 +21,7 @@ export function MembersHome() {
     { href: 'faces', art: '✺', title: t('faces_card'), text: t('faces_card_text') },
     { href: 'temple', art: '🏛️', title: t('temple_card'), text: t('temple_card_text') },
     { href: 'tongues', art: '🗣️', title: t('tongues_card'), text: t('tongues_card_text') },
+    ...(v.divinity ? [{ href: 'divinity', art: '🌌', title: t('div_card'), text: t('div_card_text') }] : []),
     ...(v.cultures ? [{ href: 'family', art: '👑', title: t('family_card'), text: t('family_card_text') }] : []),
   ];
   const wings = Object.values(v.wings);

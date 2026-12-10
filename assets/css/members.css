@@ -294,3 +294,25 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 .fm-who { border-left: 3px solid #f5c76b; }
 .fm-pn { justify-content: space-between; margin-top: 18px; }
 @media (prefers-reduced-motion: reduce) { .fm-inner, .fm-face { transition: none; } }
+
+/* Divinity Chart */
+.dv-ladder { display: grid; gap: 10px; margin: 10px 0 14px; }
+.dv-part { display: grid; gap: 6px; }
+.dv-part-name { margin: 6px 0 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); }
+.dv-rung { display: block; width: 100%; min-height: 44px; text-align: left; padding: 10px 14px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+.dv-rung[aria-pressed='true'] { border-color: #b9a6ff; box-shadow: 0 0 0 1px #b9a6ff inset; }
+.dv-tier { color: var(--dim); font-size: 13px; }
+.dv-done { color: var(--ok); font-size: 13px; }
+.dv-panel { border-left: 3px solid #b9a6ff; }
+.dv-kicker { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--dim); }
+.dv-ask { font-family: var(--serif); font-size: 18px; color: var(--ink); }
+.dv-open { color: var(--warn); }
+.dv-panel input[type='text'], .dv-panel select { width: 100%; min-height: 40px; }
+.dv-log .row input[type='text'] { flex: 1 1 200px; width: auto; }
+.dv-log .row select { width: auto; }
+.dv-fam .chips { margin: 4px 0 10px; align-items: center; }
+.dv-entries { padding-left: 18px; }
+.linkish { background: none; border: 0; color: var(--dim); cursor: pointer; min-width: 32px; min-height: 32px; }
+.dv-grid td { min-width: 110px; }
+.dv-step { font-family: var(--serif); font-size: 19px; color: var(--ink); min-height: 3em; }
+.dv-steps { text-align: center; }

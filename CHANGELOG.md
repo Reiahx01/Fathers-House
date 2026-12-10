@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.19.0 — 2026-12-10
+- Members area: **Divinity Chart** (`#/members/divinity`, card on the members home). A fill-in worksheet for the seven levels of being (Spirit/Primordial, Subconscious/Titan, Conscious/God, Quantum/Neter, Elemental/Giant, Cosmic/Celestial, Nature/Orisha), grouped spirit/soul/body. Each level: what it is, the question to ask, fields for what I am here, aspects, associated, Mother/Father/Son dimensions (tap candidate names to add), side impressions, and a dated revelation log. My chart table, copy-as-text, clear. Step-through of the October 2025 exercise, class examples, teaching notes. Answers stay on the device (`m:divinity`, `m:divinity:log`); `divinityStore.ts` + `tests/unit/divinity.test.ts`.
+
 ## 0.18.0 — 2026-12-10
 - Members area: **The Royal Family across cultures** (`#/members/family`, card on the members home). A page per culture (26, grouped by region, `#/members/family/<id>`) with a flip card for each of the ten family roles: the culture's names on the front, who the role is and his teaching on the back; flip-all, prev/next culture, fact flags. The hub has "Follow one family member" (every culture's names for one role) and a "Who's who?" quiz. Data from the Royal Family Chart plus SOTE W9, Summer W8, the June 2026 workshop and the Mother teachings. New optional `cultures` field; `FamilyHub.tsx`, `CulturePage.tsx`; tests cover the hub, a culture and a missing culture.
 

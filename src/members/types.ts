@@ -195,6 +195,32 @@ export interface CultureData {
   src: SrcRef[];
 }
 
+/** The Divinity Chart: a fill-in worksheet, one row per force / level of being. */
+export interface DivinityForce {
+  id: string;
+  name: string;
+  tier: string;
+  emoji: string;
+  /** spirit, soul or body */
+  part: string;
+  what: string[];
+  /** "What kind of god am I?" */
+  ask: string;
+  /** member id (mother/father/son) -> candidate names to discern against */
+  cands: Record<string, string[]>;
+  open?: string;
+}
+
+export interface DivinityData {
+  lead: string[];
+  ladder: string;
+  forces: DivinityForce[];
+  steps: string[];
+  examples: [string, string, string][];
+  teach: { title: string; items: string[] }[];
+  src: SrcRef[];
+}
+
 export interface CulturesData {
   lead: string;
   roles: FamilyRole[];
@@ -218,4 +244,5 @@ export interface MembersVault {
   temple: TempleData;
   wings: Record<string, WingData>;
   cultures?: CulturesData;
+  divinity?: DivinityData;
 }
