@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.22.0 — 2026-12-10
+- Times, Seasons & Prayer wing: **Mazzaroth wheel** on the Mazzaroth page. Twelve houses in a ring round Ophiuchus; each opens its dates, tribe, themes, Kemetic neter and cell salt (both SOTE runs' differences noted), with Aquila/Scorpio and Sivan notes. Today's house is ringed from the device date; "my birth house" saved on the device (`m:mz:birth`). New optional `wheel` on wings; `mazzaroth.ts`, `MazzarothWheel.tsx`, `tests/unit/mazzaroth.test.ts`.
+
 ## 0.21.0 — 2026-12-10
 - Members wing **Times, Seasons & Prayer** (`#/members/times-seasons`, 16 sections) from the new master note: time and the three worlds, kairos/chronos, the eight watches, the 24-hour gathering, using the watches, the Mazzaroth's 12 houses, Ophiuchus and the center, governing time, the showbread, the 13-month calendar, ages and timing, the nine stages of prayer, union/triunion/baptisms, tongues through the watches, practices, disagreements. New optional `clock` on wings: a live **watch clock** on the first page (current watch from the device clock, minutes left, next watch). `watchClock.ts` + `WatchClock.tsx` + `tests/unit/watch-clock.test.ts`.
 

@@ -327,3 +327,23 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 .wc-time { font-size: 12px; color: var(--dim); }
 .wc-name { font-size: 14px; color: var(--ink); }
 .wc-big { font-family: var(--serif); font-size: 24px; color: var(--ink); margin: 2px 0 6px; }
+
+/* Mazzaroth wheel */
+.mz { margin: 14px 0; border-left: 3px solid var(--accent, #7fd1c7); }
+.mz h2 { margin-top: 0; }
+.mz-wrap { display: grid; grid-template-columns: minmax(280px, 420px) 1fr; gap: 18px; align-items: center; }
+@media (max-width: 720px) { .mz-wrap { grid-template-columns: 1fr; } }
+.mz-ring { position: relative; width: 100%; aspect-ratio: 1; max-width: 420px; margin: 0 auto; }
+.mz-circle { position: absolute; inset: 10%; border-radius: 50%; border: 1px dashed var(--line); background: radial-gradient(circle, color-mix(in srgb, var(--accent, #7fd1c7) 14%, transparent), transparent 70%); }
+.mz-house, .mz-center { position: absolute; transform: translate(-50%, -50%); display: grid; place-items: center; gap: 0; width: 64px; height: 64px; border-radius: 50%; padding: 2px; border: 1px solid var(--line); background: var(--panel); color: var(--soft); transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease; }
+.mz-center { left: 50%; top: 50%; width: 92px; height: 92px; border-color: color-mix(in srgb, var(--accent, #7fd1c7) 60%, transparent); }
+.mz-house:hover, .mz-center:hover { transform: translate(-50%, -50%) scale(1.06); }
+.mz-house[aria-pressed='true'], .mz-center[aria-pressed='true'] { color: var(--ink); border-color: var(--accent, #7fd1c7); box-shadow: 0 0 18px color-mix(in srgb, var(--accent, #7fd1c7) 40%, transparent); }
+.mz-house.now { border-width: 2px; border-color: #f5c76b; }
+.mz-house.birth::after { content: '★'; position: absolute; top: -4px; right: -2px; font-size: 13px; color: #f5c76b; }
+.mz-glyph { font-size: 22px; line-height: 1; }
+.mz-name { font-size: 10px; line-height: 1.1; }
+.mz-center .mz-name { font-size: 12px; }
+.mz-note { border-left: 3px solid var(--warn); padding-left: 8px; }
+@media (max-width: 420px) { .mz-house { width: 52px; height: 52px; } .mz-center { width: 74px; height: 74px; } .mz-name { font-size: 9px; } }
+@media (prefers-reduced-motion: reduce) { .mz-house, .mz-center { transition: none; } }

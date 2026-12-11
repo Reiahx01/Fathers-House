@@ -10,6 +10,7 @@ import { WorkPanel } from '../work/WorkPanel';
 import type { WingData } from '../types';
 import { SayContext } from '../SpeakButton';
 import { WatchClock } from '../WatchClock';
+import { MazzarothWheel } from '../MazzarothWheel';
 
 export function WingPage({ wing, page }: { wing: WingData; page: number }) {
   const t = useLabel();
@@ -34,6 +35,7 @@ export function WingPage({ wing, page }: { wing: WingData; page: number }) {
         </header>
       )}
       {cur === 1 && wing.clock ? <WatchClock data={wing.clock} /> : null}
+      {wing.wheel && (pages[cur - 1]?.title ?? '').includes(wing.wheel.page) ? <MazzarothWheel data={wing.wheel} /> : null}
       {wing.say ? <p className="small m-say-note">{t('say_note')}</p> : null}
       <SayContext.Provider value={wing.say ?? null}>
         <PagedContent pages={pages} page={cur} hrefFor={hrefFor} label={t('pg_sections', { x: wing.title })} />

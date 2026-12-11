@@ -172,6 +172,31 @@ export interface WingData {
   say?: Record<string, { respell: string; speak: string }>;
   /** Optional live watch clock (times, seasons & prayer). */
   clock?: WatchClockData;
+  /** Optional Mazzaroth wheel, shown on the page whose title contains `page`. */
+  wheel?: WheelData;
+}
+
+/** The twelve houses of the Mazzaroth. `start` is the [month, day] the sign begins (tropical). */
+export interface WheelHouse {
+  id: string;
+  name: string;
+  glyph: string;
+  start: [number, number];
+  dates: string;
+  tribe: string;
+  themes: string;
+  neter: string;
+  salt: string;
+  note?: string;
+}
+
+export interface WheelData {
+  page: string;
+  heading: string;
+  lead: string;
+  houses: WheelHouse[];
+  center: { name: string; glyph: string; text: string; quote: string };
+  labels: Record<string, string>;
 }
 
 /** The eight watches: four kinds, each twice a day. `from` is the starting hour (0-23) of the a.m. one. */
