@@ -174,6 +174,31 @@ export interface WingData {
   clock?: WatchClockData;
   /** Optional Mazzaroth wheel, shown on the page whose title contains `page`. */
   wheel?: WheelData;
+  /** Optional being workshop, shown on the page whose title contains `page`. */
+  builder?: BuilderData;
+}
+
+export interface BuilderTemplate {
+  name: string;
+  job: string;
+  realms: string[];
+  form: string;
+  ball: boolean;
+  personality: string;
+  abilities: string;
+  from: string;
+}
+
+export interface BuilderData {
+  page: string;
+  heading: string;
+  lead: string;
+  realms: { id: string; name: string; energy: string; caution: string }[];
+  jobs: string[];
+  versions: { id: string; label: string; steps: string[] }[];
+  templates: BuilderTemplate[];
+  statuses: { id: string; label: string }[];
+  labels: Record<string, string>;
 }
 
 /** The twelve houses of the Mazzaroth. `start` is the [month, day] the sign begins (tropical). */

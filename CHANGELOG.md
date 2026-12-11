@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.24.0 — 2026-12-10
+- Kingdom Within wing, "Creating beings: step by step" page: **being workshop**. Start from six examples (Zach, Luminara, healing angel, Crimson, ball of light, partner-finder); design job/name/realm(s) with each realm's energy and caution, form or ball of light, personality, abilities; self-checks (ceiling, energy budget, calm for astral); three step lists (Summer W9, W13, Sep 2025) to tick through; then "My beings" roster with status (designed → made → blessed by Mother → sent to learn → released), fruit log and delete ("pull my energy back"). Saved on the device (`m:beings`). New optional `builder` on wings; `beingsStore.ts`, `BeingWorkshop.tsx`, `tests/unit/beings.test.ts`.
+
 ## 0.23.1 — 2026-12-10
 - Mazzaroth wheel: house details now stack (label above, text full width) instead of a narrow side column.
 
