@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.23.1 — 2026-12-10
+- Mazzaroth wheel: house details now stack (label above, text full width) instead of a narrow side column.
+
 ## 0.23.0 — 2026-12-10
 - Mazzaroth wheel: **Hebrew months**. The current Hebrew year's months (computed lunisolar calendar, leap years with Adar I/II) with civil start–end dates, numbered from Nisan, today's month highlighted and today's Hebrew date; tap a month to open its house. Each house shows its Hebrew month (traditional Sefer Yetzirah pairing; his Sivan–Zebulun note on Sivan). `hebrewCalendar.ts` + `tests/unit/hebrew-calendar.test.ts` (checked against Rosh Hashanah, Sukkot, Passover, Tisha B'Av and Hanukkah dates).
 

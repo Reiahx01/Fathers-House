@@ -357,3 +357,11 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 .mz-mnum { font-size: 11px; color: var(--dim); }
 .mz-mname { font-family: var(--serif); font-size: 16px; color: var(--ink); }
 .mz-mdate, .mz-msign { font-size: 12px; }
+
+/* Mazzaroth details: label above, text full width */
+.mz-dl { display: grid; gap: 10px; margin: 10px 0; }
+.mz-dl dt { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--dim); margin: 0; }
+.mz-dl dd { margin: 2px 0 0; color: var(--soft); line-height: 1.5; }
+.mz-detail { min-width: 0; }
+.mz-wrap { grid-template-columns: minmax(260px, 380px) minmax(0, 1fr); }
+@media (max-width: 720px) { .mz-wrap { grid-template-columns: 1fr; } }

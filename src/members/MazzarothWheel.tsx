@@ -82,7 +82,7 @@ export function MazzarothWheel({ data }: { data: WheelData }) {
               <h3>
                 {h.glyph} {h.name} · {h.tribe}
               </h3>
-              <dl className="h7-dl">
+              <dl className="mz-dl">
                 <dt>{L('themes')}</dt>
                 <dd>{h.themes}</dd>
                 <dt>{L('neter')}</dt>
