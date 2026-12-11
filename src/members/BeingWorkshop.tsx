@@ -108,7 +108,7 @@ export function BeingWorkshop({ data }: { data: BuilderData }) {
   const steps = data.versions.find((v) => v.id === ver)?.steps ?? [];
   const allSteps = steps.length > 0 && steps.every((_, i) => done[i]);
   const put = (k: keyof typeof EMPTY, val: string | boolean | string[]) => setD({ ...d, [k]: val });
-  const useTpl = (t: BuilderTemplate) => {
+  const fillFrom = (t: BuilderTemplate) => {
     setD({ name: '', job: t.job, realms: t.realms.filter((r) => realmIds.includes(r)), form: t.form, ball: t.ball, personality: t.personality, abilities: t.abilities });
     setMsg(template(L('tpl_used'), { from: t.from }));
   };
@@ -139,7 +139,7 @@ export function BeingWorkshop({ data }: { data: BuilderData }) {
       <p className="small">{L('tpl_lead')}</p>
       <div className="chips" role="group" aria-label={L('tpl_heading')}>
         {data.templates.map((t) => (
-          <button key={t.name} type="button" className="chip" onClick={() => useTpl(t)}>
+          <button key={t.name} type="button" className="chip" onClick={() => fillFrom(t)}>
             {t.name}
           </button>
         ))}
