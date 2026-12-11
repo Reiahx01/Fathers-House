@@ -347,3 +347,13 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 .mz-note { border-left: 3px solid var(--warn); padding-left: 8px; }
 @media (max-width: 420px) { .mz-house { width: 52px; height: 52px; } .mz-center { width: 74px; height: 74px; } .mz-name { font-size: 9px; } }
 @media (prefers-reduced-motion: reduce) { .mz-house, .mz-center { transition: none; } }
+
+.mz-months { margin-top: 14px; }
+.mz-months h3 { margin: 0 0 4px; }
+.mz-mlist { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.mz-mbtn { width: 100%; display: grid; gap: 1px; text-align: left; min-height: var(--tap, 44px); padding: 8px 10px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--raise); color: var(--soft); cursor: pointer; }
+.mz-mbtn:hover { border-color: rgba(169, 196, 232, 0.5); }
+.mz-mlist li.on .mz-mbtn { border-color: #f5c76b; box-shadow: 0 0 14px rgba(245, 199, 107, 0.3); color: var(--ink); }
+.mz-mnum { font-size: 11px; color: var(--dim); }
+.mz-mname { font-family: var(--serif); font-size: 16px; color: var(--ink); }
+.mz-mdate, .mz-msign { font-size: 12px; }

@@ -5,6 +5,7 @@ import { ToggleButton } from '../components/ToggleButton';
 import { useStoredState } from '../hooks/useStoredState';
 import { template } from '../core/format';
 import { houseOn, parseHouse, ringPos } from './mazzaroth';
+import { civilOf, hebrewOf, isLeap, yearMonths } from './hebrewCalendar';
 import type { WheelData } from './types';
 
 export function MazzarothWheel({ data }: { data: WheelData }) {
@@ -16,6 +17,14 @@ export function MazzarothWheel({ data }: { data: WheelData }) {
   const birth = parseHouse(raw, data.houses.map((h) => h.id));
   const h = data.houses.find((x) => x.id === sel);
   const center = sel === 'center';
+  const mo = data.months;
+  const heb = hebrewOf(today.getFullYear(), today.getMonth() + 1, today.getDate());
+  const mName = (m: number, y: number) => (mo ? (m === 12 && isLeap(y) ? mo.names['12L'] : mo.names[String(m)]) ?? '' : '');
+  const monthsOf = (houseId: string) => (mo ? Object.entries(mo.signs).filter(([, v]) => v === houseId).map(([k]) => k) : []);
+  const fmt = (rd: number) => {
+    const [y, m, d] = civilOf(rd);
+    return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString(undefined, { month: 'short', day: 'numeric', timeZone: 'UTC' });
+  };
   return (
     <section className="card mz" aria-labelledby="mz-h">
       <h2 id="mz-h">{data.heading}</h2>
@@ -80,6 +89,18 @@ export function MazzarothWheel({ data }: { data: WheelData }) {
                 <dd>{h.neter}</dd>
                 <dt>{L('salt')}</dt>
                 <dd>{h.salt}</dd>
+                {mo && monthsOf(h.id).length ? (
+                  <>
+                    <dt>{L('hebrew_month')}</dt>
+                    <dd>
+                      {monthsOf(h.id)
+                        .map((k) => mo.names[k] ?? '')
+                        .filter(Boolean)
+                        .join(' / ')}
+                      {monthsOf(h.id).some((k) => mo.notes?.[k]) ? ` · ${monthsOf(h.id).map((k) => mo.notes?.[k] ?? '').filter(Boolean).join(' ')}` : ''}
+                    </dd>
+                  </>
+                ) : null}
               </dl>
               {h.note ? <p className="small mz-note">{h.note}</p> : null}
               <div className="row">
@@ -98,6 +119,34 @@ export function MazzarothWheel({ data }: { data: WheelData }) {
         </div>
       </div>
       {now ? <p className="small">{template(L('now_line'), { name: now.name, tribe: now.tribe })}</p> : null}
+      {mo ? (
+        <div className="mz-months">
+          <h3>{L('months_heading')}</h3>
+          <p className="small">{template(L('months_today'), { day: heb.day, month: mName(heb.month, heb.year), year: heb.year })}</p>
+          <ol className="mz-mlist">
+            {yearMonths(heb.year).map((sp) => {
+              const sign = mo.signs[sp.month === 12 && isLeap(heb.year) ? '12L' : String(sp.month)] ?? '';
+              const house = data.houses.find((x) => x.id === sign);
+              const on = sp.month === heb.month;
+              return (
+                <li key={sp.month} className={on ? 'on' : undefined} aria-current={on ? 'true' : undefined}>
+                  <button type="button" className="mz-mbtn" onClick={() => house && setSel(house.id)}>
+                    <span className="mz-mnum">{template(L('month_n'), { n: sp.month === 13 ? 12 : sp.month })}</span>
+                    <span className="mz-mname">{mName(sp.month, heb.year)}</span>
+                    <span className="mz-mdate">
+                      {fmt(sp.start)} – {fmt(sp.start + sp.days - 1)}
+                    </span>
+                    <span className="mz-msign">
+                      {house ? `${house.glyph} ${house.name}` : ''}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ol>
+          <p className="small">{L('months_note')}</p>
+        </div>
+      ) : null}
       <p className="small">{L('note')}</p>
     </section>
   );

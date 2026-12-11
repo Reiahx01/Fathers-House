@@ -197,6 +197,8 @@ export interface WheelData {
   houses: WheelHouse[];
   center: { name: string; glyph: string; text: string; quote: string };
   labels: Record<string, string>;
+  /** Hebrew months: names by number ("12L" = Adar I in a leap year) and the sign each pairs with. */
+  months?: { names: Record<string, string>; signs: Record<string, string>; notes?: Record<string, string> };
 }
 
 /** The eight watches: four kinds, each twice a day. `from` is the starting hour (0-23) of the a.m. one. */

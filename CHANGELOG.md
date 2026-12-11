@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.23.0 — 2026-12-10
+- Mazzaroth wheel: **Hebrew months**. The current Hebrew year's months (computed lunisolar calendar, leap years with Adar I/II) with civil start–end dates, numbered from Nisan, today's month highlighted and today's Hebrew date; tap a month to open its house. Each house shows its Hebrew month (traditional Sefer Yetzirah pairing; his Sivan–Zebulun note on Sivan). `hebrewCalendar.ts` + `tests/unit/hebrew-calendar.test.ts` (checked against Rosh Hashanah, Sukkot, Passover, Tisha B'Av and Hanukkah dates).
+
 ## 0.22.0 — 2026-12-10
 - Times, Seasons & Prayer wing: **Mazzaroth wheel** on the Mazzaroth page. Twelve houses in a ring round Ophiuchus; each opens its dates, tribe, themes, Kemetic neter and cell salt (both SOTE runs' differences noted), with Aquila/Scorpio and Sivan notes. Today's house is ringed from the device date; "my birth house" saved on the device (`m:mz:birth`). New optional `wheel` on wings; `mazzaroth.ts`, `MazzarothWheel.tsx`, `tests/unit/mazzaroth.test.ts`.
 
