@@ -316,3 +316,14 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 .dv-grid td { min-width: 110px; }
 .dv-step { font-family: var(--serif); font-size: 19px; color: var(--ink); min-height: 3em; }
 .dv-steps { text-align: center; }
+
+/* Watch clock (times, seasons & prayer wing) */
+.wc { margin: 14px 0; border-left: 3px solid var(--accent, #c3a6ff); }
+.wc h2 { margin-top: 0; }
+.wc-dial { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 10px 0; }
+@media (max-width: 640px) { .wc-dial { grid-template-columns: repeat(2, 1fr); } }
+.wc-seg { display: grid; gap: 2px; padding: 8px 10px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--raise); }
+.wc-seg.on { border-color: var(--accent, #c3a6ff); box-shadow: 0 0 16px color-mix(in srgb, var(--accent, #c3a6ff) 35%, transparent); }
+.wc-time { font-size: 12px; color: var(--dim); }
+.wc-name { font-size: 14px; color: var(--ink); }
+.wc-big { font-family: var(--serif); font-size: 24px; color: var(--ink); margin: 2px 0 6px; }

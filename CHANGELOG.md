@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.21.0 — 2026-12-10
+- Members wing **Times, Seasons & Prayer** (`#/members/times-seasons`, 16 sections) from the new master note: time and the three worlds, kairos/chronos, the eight watches, the 24-hour gathering, using the watches, the Mazzaroth's 12 houses, Ophiuchus and the center, governing time, the showbread, the 13-month calendar, ages and timing, the nine stages of prayer, union/triunion/baptisms, tongues through the watches, practices, disagreements. New optional `clock` on wings: a live **watch clock** on the first page (current watch from the device clock, minutes left, next watch). `watchClock.ts` + `WatchClock.tsx` + `tests/unit/watch-clock.test.ts`.
+
 ## 0.20.0 — 2026-12-10
 - Public **Immortality** page (`#/immortality`, violet `--stage-7`, menu after The heavens). From *Immortality* (`LD9DYGQMtEI`, added to the allowlist) and *Pathways of Immortality* (`rZ0vPwSkliY`). New sections in `src/features/immortality/`: `courts` (the temple's three courts as three paths, with the Father's prophecy and a saved "which path" pick, `imm:path`), `reread` (10 flip cards: what many were taught vs his rereading, with a scripture/language check; `imm:reread`), `fragrance` (fear or dominion: list fears and hand each to love, with a meter; `imm:fears`). 12 cards, 3 practices (Come home · Behind the door · Trade fear for love), 38 caption-checked quotes, care note on medical care, grief and crisis lines. `immortalityStore.ts` + `tests/unit/immortality.test.ts`. Left out: body/fabric megahertz numbers, "your ailment is your fault", the pharma claim, the Jim Jones line, live-to-900.
 

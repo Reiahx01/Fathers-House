@@ -170,6 +170,19 @@ export interface WingData {
   starts: { label: string; intent: string; aim: string }[];
   /** Pronunciations for directory entries, keyed by entry title. */
   say?: Record<string, { respell: string; speak: string }>;
+  /** Optional live watch clock (times, seasons & prayer). */
+  clock?: WatchClockData;
+}
+
+/** The eight watches: four kinds, each twice a day. `from` is the starting hour (0-23) of the a.m. one. */
+export interface WatchClockData {
+  heading: string;
+  lead: string;
+  kinds: { from: number; name: string; emoji: string; use: string }[];
+  now: string;
+  next: string;
+  first: string;
+  note: string;
 }
 
 /** The Royal Family across cultures: roles, and each culture's names for them. */

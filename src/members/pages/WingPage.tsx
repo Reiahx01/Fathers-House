@@ -9,6 +9,7 @@ import { membersHref } from '../route';
 import { WorkPanel } from '../work/WorkPanel';
 import type { WingData } from '../types';
 import { SayContext } from '../SpeakButton';
+import { WatchClock } from '../WatchClock';
 
 export function WingPage({ wing, page }: { wing: WingData; page: number }) {
   const t = useLabel();
@@ -32,6 +33,7 @@ export function WingPage({ wing, page }: { wing: WingData; page: number }) {
           <h1 tabIndex={-1}>{pages[cur - 1]?.title}</h1>
         </header>
       )}
+      {cur === 1 && wing.clock ? <WatchClock data={wing.clock} /> : null}
       {wing.say ? <p className="small m-say-note">{t('say_note')}</p> : null}
       <SayContext.Provider value={wing.say ?? null}>
         <PagedContent pages={pages} page={cur} hrefFor={hrefFor} label={t('pg_sections', { x: wing.title })} />
