@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.26.1 — 2026-12-12
+- Nine parts: the wheel now sits at the top beside the detail panel on wide screens (and stays in view while you read), instead of centring low.
+
 ## 0.26.0 — 2026-12-12
 - Members: new **The nine parts of the self** section (`#/members/nine`), linked from the members home. A wheel of the nine (khat, ka, ba, ib, shuyet, ren, akh, sahu, sekhem; colour by body / soul side / spirit side) with Egyptology, the Book of the Dead, his teaching and a practice for each part; his **move-awareness** practice (pick one part or hold two, guided steps, chiming stay timer, *My sessions* saved on the device); five Book of the Dead spells (25, 30B, 89, 92, 105) to speak line by line; flip cards comparing the Norse parts. Care note and fact flags. New `nineStore` module with unit tests; a11y test covers the page and a full practice.
 - Dev tools: typescript-eslint 8.75.0 and vite 8.4.2 (matching the merged Dependabot PR #7).
