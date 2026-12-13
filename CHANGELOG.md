@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.26.0 — 2026-12-12
+- Members: new **The nine parts of the self** section (`#/members/nine`), linked from the members home. A wheel of the nine (khat, ka, ba, ib, shuyet, ren, akh, sahu, sekhem; colour by body / soul side / spirit side) with Egyptology, the Book of the Dead, his teaching and a practice for each part; his **move-awareness** practice (pick one part or hold two, guided steps, chiming stay timer, *My sessions* saved on the device); five Book of the Dead spells (25, 30B, 89, 92, 105) to speak line by line; flip cards comparing the Norse parts. Care note and fact flags. New `nineStore` module with unit tests; a11y test covers the page and a full practice.
+- Dev tools: typescript-eslint 8.75.0 and vite 8.4.2 (matching the merged Dependabot PR #7).
+
 ## 0.25.0 — 2026-12-12
 - Lint fix: renamed `useTpl` (a plain function, not a hook) to `tplOf` in the being workshop.
 - Members: new interactive **Accessing heaven** section (`#/members/heaven`), linked from the members home. His four exercises as a guided journey: step in by faith, the eagle way, the ram way (climb heaven by heaven with a seven-heaven ladder and a stay timer) and the gates (gate, through, walkway, buildings, the building in the middle, with a place to describe each). Choose a destination, go, then save "what came" to *My journeys* (device only, with a count per way). Night-sky artwork follows you: the bands light up as you climb, the eagle's path glows, the gate opens and the middle building lights. Seven-heavens reference, focus advice, care note, fact flags, and a "Put it to work" start. Motion respects reduced-motion. New `heavenStore` module with unit tests; a11y test covers the page and a ram-way journey.

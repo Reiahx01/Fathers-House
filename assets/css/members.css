@@ -459,3 +459,33 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
   .hv-star, .hv-throne, .hv-flight.on, .hv-eagle.on path { animation: none; }
   .hv-way, .hv-rung, .hv-band path, .hv-gate-l, .hv-gate-r, .hv-house rect, .hv-house path, .hv-walk { transition: none; }
 }
+
+
+/* ── Nine parts of the self (members) ───────────────────────────────────── */
+.np-page { --w-body: #c08a4a; --w-soul: #9ad1ff; --w-spirit: #f5c76b; }
+.np-wheel { border-left: 3px solid var(--w-spirit); }
+.np-circle { background: radial-gradient(circle, rgba(245, 199, 107, 0.16), rgba(154, 209, 255, 0.06) 55%, transparent 72%); }
+.np-part.w-body { border-color: color-mix(in srgb, var(--w-body) 55%, transparent); }
+.np-part.w-soul { border-color: color-mix(in srgb, var(--w-soul) 55%, transparent); }
+.np-part.w-spirit { border-color: color-mix(in srgb, var(--w-spirit) 55%, transparent); }
+.np-part.w-body[aria-pressed='true'] { box-shadow: 0 0 18px color-mix(in srgb, var(--w-body) 50%, transparent); border-color: var(--w-body); }
+.np-part.w-soul[aria-pressed='true'] { box-shadow: 0 0 18px color-mix(in srgb, var(--w-soul) 50%, transparent); border-color: var(--w-soul); }
+.np-part.w-spirit[aria-pressed='true'] { box-shadow: 0 0 18px color-mix(in srgb, var(--w-spirit) 50%, transparent); border-color: var(--w-spirit); }
+.np-center { animation: np-glow 6s ease-in-out infinite; }
+@keyframes np-glow { 0%, 100% { box-shadow: 0 0 10px rgba(245, 199, 107, 0.15); } 50% { box-shadow: 0 0 26px rgba(245, 199, 107, 0.4); } }
+.np-dl dd { margin-bottom: 8px; }
+.np-legend { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.85rem; color: var(--soft); }
+.np-legend li::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.np-legend .w-body::before { background: var(--w-body); } .np-legend .w-soul::before { background: var(--w-soul); } .np-legend .w-spirit::before { background: var(--w-spirit); }
+.np-aware, .np-spell { border-left: 3px solid var(--w-soul); }
+.np-step, .np-line { font-family: var(--serif); font-size: 1.2rem; line-height: 1.6; }
+.np-line { padding: 14px 16px; border-radius: var(--radius-sm); background: var(--raise); }
+.np-spellpick { flex-wrap: wrap; }
+.np-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.np-card { display: grid; gap: 6px; align-content: start; min-height: 170px; text-align: left; cursor: pointer; color: var(--soft); border: 1px solid var(--line); transition: border-color 0.3s ease, transform 0.4s ease; }
+.np-card:hover { transform: translateY(-2px); }
+.np-card.flipped { border-color: var(--w-spirit); background: color-mix(in srgb, var(--w-spirit) 8%, var(--panel)); }
+.np-card-k { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; color: var(--dim); }
+.np-card-name { font-family: var(--serif); font-size: 1.2rem; color: var(--ink); }
+.np-card-tap { font-size: 0.75rem; color: var(--w-spirit); margin-top: auto; }
+@media (prefers-reduced-motion: reduce) { .np-center { animation: none; } .np-card { transition: none; } }

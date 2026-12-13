@@ -322,6 +322,37 @@ export interface HeavenData {
   labels: Record<string, string>;
 }
 
+/** The nine parts of the self: a wheel, a move-awareness practice, spells to speak, Norse cards. */
+export interface NinePart {
+  id: string;
+  name: string;
+  glyph: string;
+  translit: string;
+  short: string;
+  world: 'body' | 'soul' | 'spirit';
+  egypt: string;
+  bod: string;
+  nelson: string;
+  practice: string;
+  flag?: string;
+}
+
+export interface NineData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  parts: NinePart[];
+  center: { name: string; glyph: string; text: string[] };
+  practice: { lead: string; steps: string[]; minutes: number };
+  spells: { id: string; num: string; part: string; title: string; about: string; lines: string[]; note: string }[];
+  norse: { id: string; name: string; meaning: string; egypt: string; note: string }[];
+  care: string;
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -341,4 +372,5 @@ export interface MembersVault {
   cultures?: CulturesData;
   divinity?: DivinityData;
   heaven?: HeavenData;
+  nine?: NineData;
 }

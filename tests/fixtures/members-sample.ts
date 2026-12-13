@@ -145,6 +145,16 @@ export const sampleVault: MembersVault = {
     care: 'Care.', flags: ['Flag.'], src: [{ l: 'Sample' }],
     labels: { ways_h: 'Ways', dest_h: 'Destination', dest_own: 'My destination', go_h: 'Go', heavens_h: 'Heavens', log_h: 'Journeys', begin: 'Begin', next: 'Next', back: 'Back', finish: 'Back home', came_label: 'What came', save: 'Save', ram_ladder: 'Ladder', describe: 'Describe', flags_h: 'Flags', work_btn: 'Work', stay: 'Stay', pause: 'Pause' },
   },
+  nine: {
+    kicker: 'K', title: 'Sample nine', lead: 'Lead.', quote: 'Quote.',
+    parts: ['ka', 'ba', 'khat'].map((id, i) => ({ id, name: id.toUpperCase(), glyph: '◯', translit: id, short: 'short', world: (['spirit', 'soul', 'body'] as const)[i]!, egypt: 'E.', bod: 'B.', nelson: 'N.', practice: 'P.' })),
+    center: { name: 'You', glyph: '◎', text: ['Whole.'] },
+    practice: { lead: 'Lead.', steps: ['Settle.', 'Place awareness on {parts}.'], minutes: 1 },
+    spells: [{ id: 's1', num: 'Spell 1', part: 'Ka', title: 'T', about: 'A.', lines: ['Line one.', 'Line two.'], note: 'N.' }],
+    norse: [{ id: 'hamr', name: 'Hamr', meaning: 'Shape.', egypt: 'Khat', note: 'N.' }],
+    care: 'Care.', flags: ['Flag.'], src: [{ l: 'Sample' }],
+    labels: { pick: 'Pick', begin: 'Begin', next: 'Next', finish: 'Done', noticed: 'What did you notice?', save: 'Save', back: 'Back', next_line: 'Next line', wheel_h: 'Wheel', aware_h: 'Aware', spells_h: 'Spells', norse_h: 'Norse', log_h: 'Log', legend: 'Colours', flags_h: 'Flags', stay: 'Stay', pause: 'Pause', and: ' + ' },
+  },
   divinity: {
     lead: ['Lead one.', 'Lead two.'],
     ladder: 'Ladder lead.',

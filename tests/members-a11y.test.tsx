@@ -54,7 +54,7 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();
@@ -145,6 +145,24 @@ describe('accessing heaven', () => {
     fireEvent.change(screen.getByLabelText('What came'), { target: { value: 'A golden light.' } });
     fireEvent.click(screen.getByRole('button', { name: 'Save' }));
     expect(container.querySelector('.hv-log-text')?.textContent).toBe('A golden light.');
+    await noViolations(container);
+  });
+});
+
+describe('nine parts', () => {
+  it('opens a part, runs the awareness practice, saves it, and flips a Norse card', async () => {
+    const { container } = renderUnlocked('nine');
+    fireEvent.click(screen.getByRole('button', { name: /^KA,/ }));
+    expect(container.querySelector('.np-detail h3')?.textContent).toMatch(/KA/);
+    fireEvent.click(within(screen.getByRole('group', { name: 'Pick' })).getByRole('button', { name: /BA/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Begin' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Next ›' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Done' }));
+    fireEvent.change(screen.getByLabelText('What did you notice?'), { target: { value: 'Lighter.' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Save' }));
+    expect(container.querySelector('.hv-log-text')?.textContent).toBe('Lighter.');
+    fireEvent.click(screen.getByRole('button', { name: /Hamr/ }));
+    expect(container.querySelector('.np-card.flipped')).not.toBeNull();
     await noViolations(container);
   });
 });

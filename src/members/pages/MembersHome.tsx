@@ -22,6 +22,7 @@ export function MembersHome() {
     { href: 'temple', art: '🏛️', title: t('temple_card'), text: t('temple_card_text') },
     { href: 'tongues', art: '🗣️', title: t('tongues_card'), text: t('tongues_card_text') },
     ...(v.divinity ? [{ href: 'divinity', art: '🌌', title: t('div_card'), text: t('div_card_text') }] : []),
+    ...(v.nine ? [{ href: 'nine', art: '𓂓', title: t('nine_card'), text: t('nine_card_text') }] : []),
     ...(v.heaven ? [{ href: 'heaven', art: '🚪', title: t('heaven_card'), text: t('heaven_card_text') }] : []),
     ...(v.cultures ? [{ href: 'family', art: '👑', title: t('family_card'), text: t('family_card_text') }] : []),
   ];
