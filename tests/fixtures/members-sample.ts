@@ -129,6 +129,22 @@ export const sampleVault: MembersVault = {
       { id: 'beta', name: 'Beta', region: 'Region B', emoji: '🅱️', intro: ['Intro.'], names: { son: ['Name B'], father: ['Name C'] }, notes: {}, src: [] },
     ],
   },
+  heaven: {
+    kicker: 'Kicker', title: 'Sample heaven', lead: 'Lead.', quote: 'Quote.',
+    before: { heading: 'Before', lead: 'Lead.', points: ['One.'] },
+    ways: [
+      { id: 'step', name: 'Step', emoji: '👣', tag: 'Tag', text: 'Text.', steps: ['A.', 'B.'], minutes: 1 },
+      { id: 'ram', name: 'Ram', emoji: '🐏', tag: 'Tag', text: 'Text.', steps: ['Rise.'], minutes: 1 },
+      { id: 'gates', name: 'Gates', emoji: '🚪', tag: 'Tag', text: 'Text.', steps: [], minutes: 1 },
+    ],
+    dests: ['Place A'],
+    heavens: [1, 2, 3, 4, 5, 6, 7].map((n) => ({ n, name: `H${n}`, meaning: 'Meaning', line: 'Line.' })),
+    heavensSrc: [{ l: 'Sample' }],
+    gate: [{ name: 'Gate', prompt: 'Look.' }, { name: 'Middle', prompt: 'Go in.' }],
+    focus: { heading: 'Focus', quote: 'Quote.', points: ['Point.'] },
+    care: 'Care.', flags: ['Flag.'], src: [{ l: 'Sample' }],
+    labels: { ways_h: 'Ways', dest_h: 'Destination', dest_own: 'My destination', go_h: 'Go', heavens_h: 'Heavens', log_h: 'Journeys', begin: 'Begin', next: 'Next', back: 'Back', finish: 'Back home', came_label: 'What came', save: 'Save', ram_ladder: 'Ladder', describe: 'Describe', flags_h: 'Flags', work_btn: 'Work', stay: 'Stay', pause: 'Pause' },
+  },
   divinity: {
     lead: ['Lead one.', 'Lead two.'],
     ladder: 'Ladder lead.',

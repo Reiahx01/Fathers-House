@@ -389,3 +389,73 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 .bw-log-add input { flex: 1 1 200px; width: auto; }
 .bw-log { padding-left: 18px; margin: 6px 0; font-size: 14px; }
 .bw-delete { margin-top: 6px; }
+
+
+/* ── Accessing heaven (members) ─────────────────────────────────────────── */
+.hv-page { --hv-gold: #f5c76b; --hv-sky: #9ad1ff; }
+.hv-hero { display: grid; grid-template-columns: 1fr minmax(240px, 360px); gap: 22px; align-items: center; text-align: left; }
+@media (max-width: 760px) { .hv-hero { grid-template-columns: 1fr; text-align: center; } }
+.hv-art { width: 100%; height: auto; max-width: 360px; margin: 0 auto; display: block; border-radius: 22px; box-shadow: 0 0 40px rgba(245, 199, 107, 0.12), inset 0 0 0 1px var(--line); }
+.hv-star { fill: #e8ecf5; opacity: 0.75; animation: hv-twinkle 4.8s ease-in-out infinite; }
+.hv-star.d1 { animation-delay: 0.8s; } .hv-star.d2 { animation-delay: 1.6s; } .hv-star.d3 { animation-delay: 2.4s; } .hv-star.d4 { animation-delay: 3.2s; }
+@keyframes hv-twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+.hv-throne { animation: hv-breathe 6s ease-in-out infinite; transform-origin: 200px 44px; }
+@keyframes hv-breathe { 0%, 100% { opacity: 0.75; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
+.hv-band path { fill: none; stroke: rgba(169, 196, 232, 0.28); stroke-width: 1.4; transition: stroke 0.6s ease, stroke-width 0.6s ease, filter 0.6s ease; }
+.hv-band text { fill: var(--dim); font: 11px var(--sans); }
+.hv-band.reached path { stroke: rgba(245, 199, 107, 0.6); }
+.hv-band.on path { stroke: var(--hv-gold); stroke-width: 3; filter: drop-shadow(0 0 6px var(--hv-gold)); }
+.hv-band.on text { fill: var(--hv-gold); font-weight: 700; }
+.hv-stair { fill: none; stroke: rgba(195, 166, 255, 0.35); stroke-width: 2; stroke-linejoin: round; transition: stroke 0.6s ease; }
+.hv-stair.on { stroke: #c3a6ff; stroke-width: 2.6; filter: drop-shadow(0 0 4px #c3a6ff); }
+.hv-flight { fill: none; stroke: rgba(154, 209, 255, 0.28); stroke-width: 1.6; stroke-dasharray: 4 7; }
+.hv-flight.on { stroke: var(--hv-sky); stroke-width: 2.2; animation: hv-dash 2.8s linear infinite; }
+@keyframes hv-dash { to { stroke-dashoffset: -44; } }
+.hv-eagle path { fill: none; stroke: rgba(154, 209, 255, 0.4); stroke-width: 2; stroke-linecap: round; }
+.hv-eagle.on path { stroke: var(--hv-sky); animation: hv-soar 5s ease-in-out infinite; }
+@keyframes hv-soar { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-10px, -16px); } }
+.hv-stepin ellipse { fill: rgba(245, 199, 107, 0.1); stroke: rgba(245, 199, 107, 0.3); }
+.hv-stepin.on ellipse { fill: rgba(245, 199, 107, 0.35); stroke: var(--hv-gold); filter: drop-shadow(0 0 8px var(--hv-gold)); }
+.hv-gate rect, .hv-gate > path:not(.hv-gate-l):not(.hv-gate-r) { fill: #2a2440; stroke: rgba(245, 199, 107, 0.45); stroke-width: 1.4; }
+.hv-gate > path:not(.hv-gate-l):not(.hv-gate-r) { fill: none; }
+.hv-gate-l, .hv-gate-r { fill: rgba(245, 230, 168, 0.18); stroke: rgba(245, 199, 107, 0.4); transition: transform 0.9s ease; }
+.hv-gate.on rect, .hv-gate.on > path { stroke: var(--hv-gold); }
+.hv-gate.open .hv-gate-l { transform: translateX(-12px) scaleX(0.4); transform-origin: 175px 500px; }
+.hv-gate.open .hv-gate-r { transform: translateX(12px) scaleX(0.4); transform-origin: 225px 500px; }
+.hv-walk { fill: none; stroke: rgba(245, 230, 168, 0.25); stroke-width: 5; stroke-linecap: round; transition: stroke 0.6s ease; }
+.hv-walk.on { stroke: rgba(245, 230, 168, 0.75); }
+.hv-house rect, .hv-house path { fill: rgba(169, 196, 232, 0.08); stroke: rgba(169, 196, 232, 0.25); transition: all 0.6s ease; }
+.hv-house.on rect, .hv-house.on path { fill: rgba(245, 230, 168, 0.18); stroke: rgba(245, 230, 168, 0.7); }
+.hv-house.mid rect, .hv-house.mid path { fill: rgba(245, 199, 107, 0.55); stroke: var(--hv-gold); filter: drop-shadow(0 0 8px var(--hv-gold)); }
+
+.hv-before { display: grid; gap: 0.6em; padding-left: 1.2em; }
+.hv-ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.hv-way { display: grid; gap: 4px; justify-items: center; text-align: center; min-height: 128px; padding: 14px 10px; cursor: pointer; color: var(--soft); border: 1px solid var(--line); transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease; }
+.hv-way:hover { transform: translateY(-2px); }
+.hv-way[aria-pressed='true'] { color: var(--ink); border-color: var(--hv-gold); box-shadow: 0 0 22px rgba(245, 199, 107, 0.25); }
+.hv-way-emoji { font-size: 30px; line-height: 1; }
+.hv-way-name { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); }
+.hv-way-tag { font-size: 0.85rem; }
+.hv-way-count { font-size: 0.75rem; color: var(--hv-gold); }
+.hv-dest { color: var(--hv-gold); }
+.hv-journey { border-left: 3px solid var(--hv-gold); }
+.hv-way-kicker { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: var(--dim); margin: 0 0 6px; }
+.hv-step { font-family: var(--serif); font-size: 1.2rem; line-height: 1.6; }
+.hv-ladder { list-style: none; padding: 0; margin: 8px 0 12px; display: grid; gap: 5px; }
+.hv-rung { width: 100%; min-height: var(--tap); text-align: left; padding: 8px 12px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--raise); color: var(--soft); cursor: pointer; transition: all 0.3s ease; }
+.hv-rung:disabled { opacity: 0.45; cursor: default; }
+.hv-rung.reached { border-color: rgba(245, 199, 107, 0.45); }
+.hv-rung[aria-pressed='true'] { color: var(--ink); border-color: var(--hv-gold); box-shadow: 0 0 14px rgba(245, 199, 107, 0.3); }
+.hv-rung-n { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 1px solid rgba(245, 199, 107, 0.5); color: var(--hv-gold); font-size: 0.85rem; margin-right: 6px; }
+.hv-here { border-top: 1px solid var(--line); padding-top: 10px; }
+.hv-heavens { list-style: none; padding: 0; display: grid; gap: 8px; }
+.hv-heavens li { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; }
+.hv-heavens h3 { margin: 0 0 4px; }
+.hv-focus { border-left: 3px solid var(--hv-gold); font-family: var(--serif); font-size: 1.15rem; margin: 0 0 12px; }
+.hv-log { list-style: none; padding: 0; display: grid; gap: 8px; }
+.hv-log-text { white-space: pre-wrap; }
+.hv-care { border-left: 3px solid var(--warn); margin: 16px 0; }
+@media (prefers-reduced-motion: reduce) {
+  .hv-star, .hv-throne, .hv-flight.on, .hv-eagle.on path { animation: none; }
+  .hv-way, .hv-rung, .hv-band path, .hv-gate-l, .hv-gate-r, .hv-house rect, .hv-house path, .hv-walk { transition: none; }
+}

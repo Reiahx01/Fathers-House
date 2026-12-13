@@ -292,6 +292,36 @@ export interface CulturesData {
   list: CultureData[];
 }
 
+/** Accessing heaven: his four exercises as a guided, saved journey. */
+export interface HeavenWay {
+  id: 'step' | 'eagle' | 'ram' | 'gates';
+  name: string;
+  emoji: string;
+  tag: string;
+  text: string;
+  from?: string;
+  steps: string[];
+  minutes: number;
+}
+
+export interface HeavenData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  before: { heading: string; lead: string; points: string[] };
+  ways: HeavenWay[];
+  dests: string[];
+  heavens: { n: number; name: string; meaning: string; line: string }[];
+  heavensSrc: SrcRef[];
+  gate: { name: string; prompt: string }[];
+  focus: { heading: string; quote: string; points: string[] };
+  care: string;
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -310,4 +340,5 @@ export interface MembersVault {
   wings: Record<string, WingData>;
   cultures?: CulturesData;
   divinity?: DivinityData;
+  heaven?: HeavenData;
 }

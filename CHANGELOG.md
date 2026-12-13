@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.25.0 — 2026-12-12
+- Members: new interactive **Accessing heaven** section (`#/members/heaven`), linked from the members home. His four exercises as a guided journey: step in by faith, the eagle way, the ram way (climb heaven by heaven with a seven-heaven ladder and a stay timer) and the gates (gate, through, walkway, buildings, the building in the middle, with a place to describe each). Choose a destination, go, then save "what came" to *My journeys* (device only, with a count per way). Night-sky artwork follows you: the bands light up as you climb, the eagle's path glows, the gate opens and the middle building lights. Seven-heavens reference, focus advice, care note, fact flags, and a "Put it to work" start. Motion respects reduced-motion. New `heavenStore` module with unit tests; a11y test covers the page and a ram-way journey.
+
 ## 0.24.0 — 2026-12-10
 - Kingdom Within wing, "Creating beings: step by step" page: **being workshop**. Start from six examples (Zach, Luminara, healing angel, Crimson, ball of light, partner-finder); design job/name/realm(s) with each realm's energy and caution, form or ball of light, personality, abilities; self-checks (ceiling, energy budget, calm for astral); three step lists (Summer W9, W13, Sep 2025) to tick through; then "My beings" roster with status (designed → made → blessed by Mother → sent to learn → released), fruit log and delete ("pull my energy back"). Saved on the device (`m:beings`). New optional `builder` on wings; `beingsStore.ts`, `BeingWorkshop.tsx`, `tests/unit/beings.test.ts`.
 

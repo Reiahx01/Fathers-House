@@ -54,7 +54,7 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();
@@ -132,5 +132,19 @@ describe('audio-only pronunciation', () => {
       delete g.speechSynthesis;
       delete g.SpeechSynthesisUtterance;
     }
+  });
+});
+
+describe('accessing heaven', () => {
+  it('climbs the ram way, saves what came, and lists it', async () => {
+    const { container } = renderUnlocked('heaven');
+    fireEvent.click(screen.getByRole('button', { name: /Ram/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Begin' }));
+    fireEvent.click(screen.getByRole('button', { name: 'rise' }));
+    fireEvent.click(screen.getByRole('button', { name: 'done_climbing' }));
+    fireEvent.change(screen.getByLabelText('What came'), { target: { value: 'A golden light.' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Save' }));
+    expect(container.querySelector('.hv-log-text')?.textContent).toBe('A golden light.');
+    await noViolations(container);
   });
 });

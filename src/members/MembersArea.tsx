@@ -21,6 +21,7 @@ import { WingPage } from './pages/WingPage';
 import { FamilyHub } from './pages/FamilyHub';
 import { CulturePage } from './pages/CulturePage';
 import { DivinityPage } from './pages/DivinityPage';
+import { HeavenPage } from './pages/HeavenPage';
 import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
@@ -64,6 +65,7 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
   else if (route.page === 'note') page = vault.notes[route.id] ? <NotePage id={route.id} page={route.n} /> : <Missing />;
   else if (route.page === 'wing') page = vault.wings[route.id] ? <WingPage wing={vault.wings[route.id]!} page={route.n} /> : <Missing />;
   else if (route.page === 'divinity') page = vault.divinity ? <DivinityPage /> : <Missing />;
+  else if (route.page === 'heaven') page = vault.heaven ? <HeavenPage /> : <Missing />;
   else if (route.page === 'family') page = !vault.cultures ? <Missing /> : route.id ? (vault.cultures.list.some((c) => c.id === route.id) ? <CulturePage id={route.id} /> : <Missing />) : <FamilyHub />;
   else page = <Missing />;
 
