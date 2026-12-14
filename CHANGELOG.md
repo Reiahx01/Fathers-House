@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.28.0 — 2026-12-14
+- New public page **🕊️ Demons & Nephilim** (`#/demons`, beside the path after Spiritual warfare, sea-green `--stage-8`): what "demon" covers (an umbrella word; lesser, not always evil; the kinds he names; entities made by collective belief; what they feed on; not people, not physical), the Nephilim with a clearly marked Genesis / Numbers / 1 Enoch background, 7 "Why you don't have to be afraid" flip cards with scripture checks, 2 practices (Set the fear down · Ask her instead of guessing), signs, journal and a care note covering anxiety and OCD. 23 caption-checked quotes, all from the public Warfare course. The Warfare page intro links to it.
+
 ## 0.27.0 — 2026-12-14
 - Healing: new material from the embassy's in-person Healer Training (four 2026 sessions). Foundation: the Old Testament case against death, sin as being out of your identity, the childhood clue to your calling, "you can't die in alignment", imagination as the workshop, **Mother and Father energies** (Wuji, yin and yang, Taiji) and the three balances; three more "changing the station" cards. How to heal: the **four kinds of "demons"**, faith = capacity / power = output, demons leave by authority, three more yoke pictures, "turn yourself into a sponge", who heals easily, and less is more on the receiving end. Exercises: the **nostril test and balancing breath**, filling up in Mother's and the Father's presence, the receiving and releasing hands, the imaginary apple, "How did I train myself into this?", and an eyes-open tip for the ball of light. Body: chronic generational habits, water/salt/electrolytes, the healing temple, new chakra details and crown-first descension. Ten new fact flags, a longer care note, two journal prompts.
 
