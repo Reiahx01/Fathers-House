@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.27.0 — 2026-12-14
+- Healing: new material from the embassy's in-person Healer Training (four 2026 sessions). Foundation: the Old Testament case against death, sin as being out of your identity, the childhood clue to your calling, "you can't die in alignment", imagination as the workshop, **Mother and Father energies** (Wuji, yin and yang, Taiji) and the three balances; three more "changing the station" cards. How to heal: the **four kinds of "demons"**, faith = capacity / power = output, demons leave by authority, three more yoke pictures, "turn yourself into a sponge", who heals easily, and less is more on the receiving end. Exercises: the **nostril test and balancing breath**, filling up in Mother's and the Father's presence, the receiving and releasing hands, the imaginary apple, "How did I train myself into this?", and an eyes-open tip for the ball of light. Body: chronic generational habits, water/salt/electrolytes, the healing temple, new chakra details and crown-first descension. Ten new fact flags, a longer care note, two journal prompts.
+
 ## 0.26.1 — 2026-12-12
 - Nine parts: the wheel now sits at the top beside the detail panel on wide screens (and stays in view while you read), instead of centring low.
 
