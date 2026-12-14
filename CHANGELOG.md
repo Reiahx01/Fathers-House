@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.28.1 — 2026-12-14
+- Stage intros now point to the pages beside the path: Stage 0 → Prayer; Stage 1 → Demons & Nephilim and Spiritual warfare; Stage 2 → Prayer (beside Tongues); Stage 3 → Demons & Nephilim and Spiritual warfare (beside Seeing); Stage 4 → The heavens and Immortality.
+
 ## 0.28.0 — 2026-12-14
 - New public page **🕊️ Demons & Nephilim** (`#/demons`, beside the path after Spiritual warfare, sea-green `--stage-8`): what "demon" covers (an umbrella word; lesser, not always evil; the kinds he names; entities made by collective belief; what they feed on; not people, not physical), the Nephilim with a clearly marked Genesis / Numbers / 1 Enoch background, 7 "Why you don't have to be afraid" flip cards with scripture checks, 2 practices (Set the fear down · Ask her instead of guessing), signs, journal and a care note covering anxiety and OCD. 23 caption-checked quotes, all from the public Warfare course. The Warfare page intro links to it.
 
