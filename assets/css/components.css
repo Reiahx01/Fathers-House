@@ -353,3 +353,8 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 .support-banner a { color: #f2b347; font-weight: 600; }
 .support-banner-x { flex: none; min-width: var(--tap); min-height: var(--tap); background: none; border: 0; color: var(--soft); font-size: 1.2rem; cursor: pointer; }
 .support-banner-x:hover, .support-banner-x:focus-visible { color: var(--ink); }
+
+/* v0.29.2: keep the support banner in view while scrolling */
+.support-banner { position: sticky; top: 0; z-index: 20; margin-top: 0.4rem; padding-top: max(0.45rem, env(safe-area-inset-top)); background: color-mix(in srgb, #f2b347 14%, var(--night)); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+:root:has(.support-banner) { scroll-padding-top: 4rem; }
+@media (max-width: 420px) { .support-banner { font-size: 0.85rem; padding-left: 0.6rem; padding-right: 0.25rem; border-radius: 0; } }

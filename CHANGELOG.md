@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.29.2 — 2026-12-14
+- The support banner now sticks to the top of the screen while you scroll (solid background, a soft shadow, room for phone notches; dialogs and popups still sit above it). Smaller text on narrow phones.
+
 ## 0.29.1 — 2026-12-14
 - Site-wide **support banner** under the top bar on every page except home (which has the full card): "Support Nelson's mission in Kenya, Cameroon & Pakistan." with **Donate on GoFundMe** (new tab), **Read his message** (home), and × to hide it on that device. Content in `content/site.json` → `ui.support_banner` (optional; delete it to remove the banner); component `src/layout/SupportBanner.tsx`.
 
