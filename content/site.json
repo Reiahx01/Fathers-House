@@ -156,6 +156,15 @@
       "error": "The healing page couldn't open. Please refresh and try again.",
       "note": "Unlocking happens in your browser. Your password is never sent anywhere, and it's forgotten when you close this tab.",
       "home_link": "Go to the healing home"
+    },
+    "support_banner": {
+      "id": "gofundme-2026-12",
+      "text": "Support Nelson's mission in Kenya, Cameroon & Pakistan.",
+      "donate": "Donate on GoFundMe",
+      "url": "https://gofund.me/5e0031314",
+      "read": "Read his message",
+      "label": "A message from Nelson",
+      "dismiss_label": "Hide this banner on this device"
     }
   },
   "about": {

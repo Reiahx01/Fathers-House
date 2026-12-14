@@ -11,6 +11,7 @@ import { JournalProvider } from '../features/journal/JournalContext';
 import { Starfield } from '../layout/Starfield';
 import { TopBar } from '../layout/TopBar';
 import { SkipLink } from '../layout/SkipLink';
+import { SupportBanner } from '../layout/SupportBanner';
 import { StagePage } from '../pages/StagePage';
 import { MembersProvider } from '../members/MembersContext';
 import { HealingProvider } from '../healing/HealingContext';
@@ -58,6 +59,7 @@ function Shell() {
       <Starfield />
       <SkipLink target={mainRef} />
       <TopBar />
+      {route.kind === 'stage' && route.slug === HOME_SLUG ? null : <SupportBanner />}
       <main id="main" ref={mainRef} tabIndex={-1}>
         {route.kind === 'stage' ? (
           <StagePage key={route.slug} slug={route.slug} focusOnShow={navigations > 0} />

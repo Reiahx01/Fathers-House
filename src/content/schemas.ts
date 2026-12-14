@@ -165,7 +165,12 @@ export const site: Schema = {
         },
         care: labels(['help_label']),
         practice_note_label: shortText,
+        support_banner: {
+          type: 'object',
+          props: { id: slug, text: shortText, donate: shortText, url: { type: 'string', pattern: /^https:\/\// }, read: shortText, label: shortText, dismiss_label: shortText },
+        },
       },
+      optional: ['support_banner'],
     },
     about: {
       type: 'object',

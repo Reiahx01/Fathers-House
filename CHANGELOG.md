@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.29.1 — 2026-12-14
+- Site-wide **support banner** under the top bar on every page except home (which has the full card): "Support Nelson's mission in Kenya, Cameroon & Pakistan." with **Donate on GoFundMe** (new tab), **Read his message** (home), and × to hide it on that device. Content in `content/site.json` → `ui.support_banner` (optional; delete it to remove the banner); component `src/layout/SupportBanner.tsx`.
+
 ## 0.29.0 — 2026-12-14
 - Home page: a **message from Nelson** card under the welcome (his words as sent; preview with "Read his full message"), where the mission is (Kenya, Cameroon, Pakistan) and what it supports, a **Donate on GoFundMe** button (opens gofund.me in a new tab; the site handles no money), **Share** (the device share sheet, or copy the link), and **Hide** (saved per device; a later campaign shows again). Content in `content/stages/stage-0.json` → `page.sections.support`; component `src/features/support/SupportCard.tsx`.
 

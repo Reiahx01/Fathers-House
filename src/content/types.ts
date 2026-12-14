@@ -433,6 +433,8 @@ export interface SiteUi {
   nav: { label: string; soon: string; stages: NavStage[]; extras?: NavStage[]; extras_label?: string };
   care: { help_label: string };
   practice_note_label: string;
+  /** Thin site-wide banner pointing to Nelson's fundraiser (not shown on the home page, which has the full card). */
+  support_banner?: { id: string; text: string; donate: string; url: string; read: string; label: string; dismiss_label: string };
 }
 
 export interface Site {

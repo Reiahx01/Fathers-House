@@ -346,3 +346,10 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 .support-next { margin: 0.6rem 0 0; font-weight: 600; }
 .support-donate { text-decoration: none; display: inline-block; }
 .support-show { text-align: center; margin: 0.5rem 0 1rem; }
+
+/* Site-wide one-line banner for Nelson's fundraiser */
+.support-banner { display: flex; align-items: center; justify-content: center; gap: 0.5rem; max-width: 60rem; margin: 0.4rem auto 0; padding: 0.45rem 0.9rem; border: 1px solid color-mix(in srgb, #f2b347 50%, transparent); border-radius: var(--radius-sm); background: color-mix(in srgb, #f2b347 10%, var(--panel)); font-size: 0.92rem; }
+.support-banner p { margin: 0; text-align: center; }
+.support-banner a { color: #f2b347; font-weight: 600; }
+.support-banner-x { flex: none; min-width: var(--tap); min-height: var(--tap); background: none; border: 0; color: var(--soft); font-size: 1.2rem; cursor: pointer; }
+.support-banner-x:hover, .support-banner-x:focus-visible { color: var(--ink); }
