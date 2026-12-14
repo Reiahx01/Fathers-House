@@ -14,6 +14,7 @@ import { SiteFooter } from '../layout/SiteFooter';
 import { QuoteBlock } from '../components/QuoteBlock';
 import { RichText } from '../features/glossary/GlossaryContext';
 import { SayButton } from '../components/SayButton';
+import { SupportCard } from '../features/support/SupportCard';
 
 export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
   const { site } = useApp();
@@ -70,6 +71,7 @@ export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: bo
         {stage.subtitle ? <p className="subtitle">{stage.subtitle}</p> : null}
         <QuoteBlock quote={stage.intro.his_words} size="lg" teacher={site.teacher} watch={false} />
       </header>
+      {stage.page.sections.support ? <SupportCard /> : null}
       <section className="guide" aria-label={site.ui.shell.intro_label}>
         {stage.intro.guide.map((p) => (
           <p key={p}>

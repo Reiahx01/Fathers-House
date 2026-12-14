@@ -331,3 +331,18 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 .im-col.love { border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
 .im-fear { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { .im-rc-inner, .im-face, .im-ring, .im-meter-fill { transition: none; } }
+
+/* Home page: Nelson's support notice */
+.support { border: 1px solid color-mix(in srgb, #f2b347 55%, transparent); background: color-mix(in srgb, #f2b347 8%, var(--panel)); margin: 1rem auto 1.5rem; max-width: 44rem; }
+.support h2 { margin: 0.2rem 0 0.6rem; }
+.support-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+.support-top .kicker { margin: 0; }
+.support-msg { margin: 0 0 0.5rem; padding-left: 0.9rem; border-left: 3px solid #f2b347; }
+.support-msg p { margin: 0 0 0.55em; }
+.support-tags { margin: 0.8rem 0; }
+.support-tags .small { margin: 0.5rem 0 0.25rem; }
+.support-tags .chips { list-style: none; padding: 0; margin: 0; }
+.support-chip { cursor: default; }
+.support-next { margin: 0.6rem 0 0; font-weight: 600; }
+.support-donate { text-decoration: none; display: inline-block; }
+.support-show { text-align: center; margin: 0.5rem 0 1rem; }

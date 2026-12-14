@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.29.0 — 2026-12-14
+- Home page: a **message from Nelson** card under the welcome (his words as sent; preview with "Read his full message"), where the mission is (Kenya, Cameroon, Pakistan) and what it supports, a **Donate on GoFundMe** button (opens gofund.me in a new tab; the site handles no money), **Share** (the device share sheet, or copy the link), and **Hide** (saved per device; a later campaign shows again). Content in `content/stages/stage-0.json` → `page.sections.support`; component `src/features/support/SupportCard.tsx`.
+
 ## 0.28.1 — 2026-12-14
 - Stage intros now point to the pages beside the path: Stage 0 → Prayer; Stage 1 → Demons & Nephilim and Spiritual warfare; Stage 2 → Prayer (beside Tongues); Stage 3 → Demons & Nephilim and Spiritual warfare (beside Seeing); Stage 4 → The heavens and Immortality.
 

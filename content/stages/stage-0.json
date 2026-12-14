@@ -460,6 +460,46 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "support": {
+        "id": "gofundme-2026-12",
+        "kicker": "A message from Nelson",
+        "heading": "🌍 Support the mission",
+        "from": "Nelson J. Castille",
+        "message": [
+          "Hi everyone. We've been living in Kenya for almost a year & it has been a blessing to be a blessing to so many people.",
+          "Heaven has entrusted us with several regions that we are helping in different ways. Our current focuses are Kenya, Cameroon & Pakistan.",
+          "We want to continue hosting charity events, paying for school fees & training leaders.",
+          "We will be travelling back to Pakistan in March & we want to do more than pray for them when we get there.",
+          "If you'd like to support our mission the donation link is here:"
+        ],
+        "preview": 2,
+        "more": "Read his full message",
+        "less": "Show less",
+        "regions_label": "Where",
+        "regions": [
+          "🇰🇪 Kenya",
+          "🇨🇲 Cameroon",
+          "🇵🇰 Pakistan"
+        ],
+        "aims_label": "What it supports",
+        "aims": [
+          "Charity events",
+          "School fees",
+          "Training leaders"
+        ],
+        "next": "Next: back to Pakistan in March.",
+        "url": "https://gofund.me/5e0031314",
+        "donate": "Donate on GoFundMe",
+        "donate_note": "Opens GoFundMe in a new tab. Father's House doesn't handle any money.",
+        "share": "Share",
+        "copied": "Link copied",
+        "copy_failed": "Copy this link: {url}",
+        "share_title": "Support Nelson J. Castille's mission",
+        "share_text": "A message from Nelson J. Castille: support the mission in Kenya, Cameroon & Pakistan.",
+        "dismiss": "Hide",
+        "dismiss_label": "Hide Nelson's message on this device",
+        "show": "Show Nelson's message"
       }
     },
     "sense_options": [

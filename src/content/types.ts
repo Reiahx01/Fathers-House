@@ -255,7 +255,36 @@ export interface FragranceCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Home page: a dismissible notice from Nelson with a donation link (an outside page; the site handles no money). */
+export interface SupportCopy {
+  id: string;
+  kicker: string;
+  heading: string;
+  from: string;
+  message: string[];
+  preview: number;
+  more: string;
+  less: string;
+  regions_label: string;
+  regions: string[];
+  aims_label: string;
+  aims: string[];
+  next: string;
+  url: string;
+  donate: string;
+  donate_note: string;
+  share: string;
+  copied: string;
+  copy_failed: string;
+  share_title: string;
+  share_text: string;
+  dismiss: string;
+  dismiss_label: string;
+  show: string;
+}
+
 export interface SectionsCopy {
+  support?: SupportCopy;
   practices?: PracticesCopy;
   cards?: SectionCopy;
   ready?: SectionCopy;
