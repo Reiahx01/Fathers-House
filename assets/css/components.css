@@ -370,6 +370,6 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 
 /* v0.30.1: on the home page the banner appears fixed at the top once the message card is scrolled past */
 .support-banner.is-fixed { position: fixed; top: 0; left: 50%; transform: translateX(-50%); width: min(60rem, calc(100% - 16px)); margin: 0; animation: support-drop 0.35s ease-out; }
-@keyframes support-drop { from { opacity: 0; transform: translate(-50%, -100%); } to { opacity: 1; transform: translate(-50%, 0); } }
+@keyframes support-drop { from { opacity: 0.35; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .support-banner.is-fixed { animation: none; } }
 @media (max-width: 420px) { .support-banner.is-fixed { width: 100%; } }

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.30.2 — 2026-12-15
+- Home banner: appears in place with a soft fade instead of sliding down, so it's never drawn above the screen if a browser skips the animation.
+
 ## 0.30.1 — 2026-12-15
 - Home page: once you scroll past Nelson's message card, the support banner slides in fixed at the top of the screen (and goes away again when the card is back in view). Its "Read his message" link scrolls back up to the card. Respects reduced motion.
 
