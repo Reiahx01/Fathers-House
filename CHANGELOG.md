@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.30.3 — 2026-12-15
+- Home banner: no entrance animation at all, so it's always fully visible the moment it appears (a browser that pauses animations had left it faded).
+
 ## 0.30.2 — 2026-12-15
 - Home banner: appears in place with a soft fade instead of sliding down, so it's never drawn above the screen if a browser skips the animation.
 
