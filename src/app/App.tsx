@@ -62,7 +62,10 @@ function Shell() {
       <Starfield />
       <SkipLink target={mainRef} />
       <TopBar />
-      {route.kind === 'stage' && route.slug === HOME_SLUG ? null : <SupportBanner />}
+      {(() => {
+        const home = route.kind === 'stage' && route.slug === HOME_SLUG;
+        return <SupportBanner key={home ? 'home' : 'page'} home={home} />;
+      })()}
       <main id="main" ref={mainRef} tabIndex={-1}>
         {route.kind === 'stage' ? (
           <StagePage key={route.slug} slug={route.slug} focusOnShow={navigations > 0} />
