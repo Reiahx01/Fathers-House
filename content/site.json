@@ -165,6 +165,14 @@
       "read": "Read his message",
       "label": "A message from Nelson",
       "dismiss_label": "Hide this banner on this device"
+    },
+    "music": {
+      "label": "Background music",
+      "on_label": "Music",
+      "off_label": "Music off",
+      "on": "Turn the background music on",
+      "off": "Turn the background music off",
+      "volume": "Music volume"
     }
   },
   "about": {

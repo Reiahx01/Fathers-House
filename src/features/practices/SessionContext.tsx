@@ -5,6 +5,7 @@ import { useApp } from '../../app/AppContext';
 import { useStage } from '../../pages/StageContext';
 import { useJournal } from '../journal/JournalContext';
 import { useTone } from '../../hooks/useTone';
+import { music } from '../../core/music';
 import type { Practice, PracticeLength } from '../../content/types';
 import { sessionReducer } from './sessionModel';
 import { logPracticeDay } from './practiceDays';
@@ -23,12 +24,14 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const tone = useTone();
   const [state, dispatch] = useReducer(sessionReducer, null);
   const returnFocus = useRef<HTMLElement | null>(null);
+  const releaseMusic = useRef<(() => void) | null>(null);
   const isOpen = state !== null;
 
   const start = useCallback(
     (practice: Practice, length: PracticeLength) => {
       returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       tone.unlock();
+      if (!releaseMusic.current) releaseMusic.current = music.acquire();
       dispatch({ type: 'start', practice, length });
     },
     [tone],
@@ -45,8 +48,19 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   );
 
   useEffect(() => {
-    if (!isOpen) returnFocus.current?.focus();
+    if (isOpen) return;
+    releaseMusic.current?.();
+    releaseMusic.current = null;
+    returnFocus.current?.focus();
   }, [isOpen]);
+
+  useEffect(
+    () => () => {
+      releaseMusic.current?.();
+      releaseMusic.current = null;
+    },
+    [],
+  );
 
   const api = useMemo(() => ({ start }), [start]);
   return (

@@ -12,6 +12,8 @@ import { Starfield } from '../layout/Starfield';
 import { TopBar } from '../layout/TopBar';
 import { SkipLink } from '../layout/SkipLink';
 import { SupportBanner } from '../layout/SupportBanner';
+import { MusicControl } from '../components/MusicControl';
+import { useMusicPrefsSync } from '../hooks/useMusic';
 import { StagePage } from '../pages/StagePage';
 import { MembersProvider } from '../members/MembersContext';
 import { HealingProvider } from '../healing/HealingContext';
@@ -49,6 +51,7 @@ function Shell() {
   const { pageSlugs, site } = useApp();
   const { route, navigations } = useRoute(pageSlugs);
   const mainRef = useRef<HTMLElement>(null);
+  useMusicPrefsSync();
   const loading = (
     <p className="loading" role="status">
       {site.ui.shell.loading}
@@ -81,6 +84,7 @@ function Shell() {
           </div>
         )}
       </main>
+      <MusicControl floating />
     </>
   );
 }

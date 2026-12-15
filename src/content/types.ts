@@ -434,6 +434,8 @@ export interface SiteUi {
   care: { help_label: string };
   practice_note_label: string;
   /** Thin site-wide banner pointing to Nelson's fundraiser (not shown on the home page, which has the full card). */
+  /** Labels for the background-music control on timers. */
+  music?: { label: string; on_label: string; off_label: string; on: string; off: string; volume: string };
   support_banner?: { id: string; text: string; donate: string; url: string; read: string; label: string; dismiss_label: string };
 }
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.30.0 — 2026-12-15
+- **Soft background music on every timer:** "By the Waters" (528 Hz, Ahnrei's track) fades in when a timer starts and out when it pauses or ends; public practice sessions keep it playing from Begin to the end of the session. It loops seamlessly (two copies cross-fade over the track's own 8-second fade-out) and plays quietly by default (40%). A 🎵 control (on/off + volume, saved on the device) sits in the session dialog, beside the members' "Put it to work" timer, and floats bottom-left while any page timer runs. Web-ready copy in `public/audio/` (silence trimmed, 2-second fade-in, 128 kbps, 3.5 MB; only downloaded once a timer starts). CSP `media-src` is now `'self'`. Player in `src/core/music.ts`, unit tests in `tests/unit/music.test.ts`.
+
 ## 0.29.2 — 2026-12-14
 - The support banner now sticks to the top of the screen while you scroll (solid background, a soft shadow, room for phone notches; dialogs and popups still sit above it). Smaller text on narrow phones.
 

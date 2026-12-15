@@ -13,6 +13,7 @@ import type { Tone } from '../../hooks/useTone';
 import type { SessionUi, Step } from '../../content/types';
 import { RichText } from '../glossary/GlossaryContext';
 import { MAX_ENTRY_CHARS } from '../journal/journalStore';
+import { MusicControl } from '../../components/MusicControl';
 import { currentStep, needsEndConfirm, stepsOf, type SessionAction, type SessionState } from './sessionModel';
 
 interface Props {
@@ -157,9 +158,12 @@ function SessionBody({ state, dispatch, onFinish, tone, stageSafety, ui }: BodyP
         <span className="sess-count">
           {state.view === 'whatCame' ? ui.what_came_title : template(ui.step_count, { i: state.index + 1, n: steps.length })}
         </span>
-        <button className="ghost ghost-sm" type="button" onClick={end}>
-          {ui.end}
-        </button>
+        <span className="sess-top-end">
+          <MusicControl />
+          <button className="ghost ghost-sm" type="button" onClick={end}>
+            {ui.end}
+          </button>
+        </span>
       </div>
       {state.view !== 'whatCame' ? <PhaseBar steps={steps} index={state.index} /> : null}
       <div className={`phase${step?.phase === 'listen' ? ' listen' : ''}`} aria-live="polite">

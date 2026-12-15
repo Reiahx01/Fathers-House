@@ -165,12 +165,13 @@ export const site: Schema = {
         },
         care: labels(['help_label']),
         practice_note_label: shortText,
+        music: labels(['label', 'on_label', 'off_label', 'on', 'off', 'volume']),
         support_banner: {
           type: 'object',
           props: { id: slug, text: shortText, donate: shortText, url: { type: 'string', pattern: /^https:\/\// }, read: shortText, label: shortText, dismiss_label: shortText },
         },
       },
-      optional: ['support_banner'],
+      optional: ['support_banner', 'music'],
     },
     about: {
       type: 'object',

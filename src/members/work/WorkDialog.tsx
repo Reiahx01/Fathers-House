@@ -8,6 +8,7 @@ import { formatClock } from '../../core/format';
 import { useChimeTimer } from '../../hooks/useChimeTimer';
 import { useWakeLock } from '../../hooks/useWakeLock';
 import { ToggleButton } from '../../components/ToggleButton';
+import { MusicControl } from '../../components/MusicControl';
 import { Rich } from '../Rich';
 import { useLabel, useVault } from '../MembersContext';
 import { Sources } from '../parts';
@@ -29,6 +30,7 @@ function Timer({ minutes, onDone }: { minutes: number; onDone: () => void }) {
       <button className="ghost" type="button" onClick={toggle}>
         {running ? t('work_timer_pause') : started ? t('work_timer_resume') : t('work_timer_start')}
       </button>
+      {running ? <MusicControl /> : null}
     </div>
   );
 }

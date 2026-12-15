@@ -358,3 +358,12 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 .support-banner { position: sticky; top: 0; z-index: 20; margin-top: 0.4rem; padding-top: max(0.45rem, env(safe-area-inset-top)); background: color-mix(in srgb, #f2b347 14%, var(--night)); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
 :root:has(.support-banner) { scroll-padding-top: 4rem; }
 @media (max-width: 420px) { .support-banner { font-size: 0.85rem; padding-left: 0.6rem; padding-right: 0.25rem; border-radius: 0; } }
+
+/* Soft background music control (timers) */
+.music-ctl { display: inline-flex; align-items: center; gap: 0.4rem; }
+.music-toggle { white-space: nowrap; }
+.music-vol { width: 6.5rem; accent-color: var(--accent); }
+.music-float { position: fixed; left: 12px; bottom: 12px; z-index: 25; padding: 6px 10px; border-radius: 999px; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45); }
+.sess-top-end { display: inline-flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; justify-content: flex-end; }
+.m-work-timer .music-ctl { margin-left: 0.25rem; }
+@media (max-width: 420px) { .music-vol { width: 4.5rem; } }
