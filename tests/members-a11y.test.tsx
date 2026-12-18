@@ -27,8 +27,9 @@ describe('members gate', () => {
     window.location.hash = '#/stage-1';
     render(<App />);
     await screen.findByRole('heading', { level: 1 });
-    const link = screen.getByRole('link', { name: /members/i });
-    expect(link.getAttribute('href')).toBe('#/members');
+    // The header's lock link (stage "Go further" cards may also say Members, and point deeper).
+    const link = screen.getAllByRole('link', { name: /members/i }).find((l) => l.getAttribute('href') === '#/members');
+    expect(link).toBeTruthy();
     cleanup();
     window.location.hash = '#/members';
     const { container } = render(<App />);

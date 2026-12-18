@@ -7,9 +7,11 @@ import type { GoLink } from '../../content/types';
 
 export function GoLinks({ label, links, membersTag }: { label: string; links: readonly GoLink[]; membersTag: string }) {
   return (
-    <nav className="go-links" aria-label={label}>
-      <p className="go-label">{label}</p>
-      <ul className="go-grid">
+    <div className="go-links">
+      <p className="go-label" aria-hidden="true">
+        {label}
+      </p>
+      <ul className="go-grid" aria-label={label}>
         {links.map((l) => (
           <li key={l.to}>
             <a className={l.members ? 'go-card is-members' : 'go-card'} href={`#/${l.to}`}>
@@ -25,6 +27,6 @@ export function GoLinks({ label, links, membersTag }: { label: string; links: re
           </li>
         ))}
       </ul>
-    </nav>
+    </div>
   );
 }
