@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.35.2 — 2026-12-18
+- Gathering the energies: new spirit painting (incense smoke rising from the altar of incense over a still pool of light). The page draws soft water vapor rising off the pool into the smoke, thicker as you tick the ways you gathered (still under reduced motion). Replaces the river scene and its drawn heart glow.
+
 ## 0.35.1 — 2026-12-18
 - Timer music: smoother loop. The two copies now cross-fade over 12 s (was 8) on an equal-power curve, starting before the track's own fade-out. Measured on the file, the seam used to dip 4–7 dB below the song for about 5 s; now it stays within about 3 dB. Loudness unchanged (track ≈ −25 dBFS, default slider 40%).
 

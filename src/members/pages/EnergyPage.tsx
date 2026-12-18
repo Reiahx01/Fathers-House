@@ -1,7 +1,8 @@
 /**
  * Gathering the energies: one painted scene per world (body, soul, spirit). Tick the ways you
  * gathered today and the scene fills with light. The soul scene shows the seven chakras, each
- * tappable; the spirit scene has the heart's glow drawn over the painting.
+ * tappable; the spirit scene draws water vapor rising off the pool to join the incense smoke,
+ * thicker as you gather.
  */
 
 import { useEffect, useId, useState } from 'react';
@@ -63,7 +64,14 @@ export function EnergyPage() {
       <figure className={`en-art en-art-${world.id}`}>
         <img src={`./art/energy/${world.art}`} alt={world.alt} width={1344} height={768} decoding="async" />
         <span className="en-glow" aria-hidden="true" style={{ opacity: 0.12 + 0.7 * fill }} />
-        {world.id === 'spirit' ? <span className="en-heart" aria-hidden="true" style={{ opacity: 0.55 + 0.45 * fill }} /> : null}
+        {world.id === 'spirit' ? (
+          <span className="en-vapor" aria-hidden="true" style={{ opacity: 0.35 + 0.65 * fill }}>
+            <span />
+            <span />
+            <span />
+            <span />
+          </span>
+        ) : null}
         {world.id === 'astral' ? (
           <ul className="en-chakras" aria-label={L('chakras_label')}>
             {data.chakras.map((c) => (
