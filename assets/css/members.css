@@ -669,3 +669,39 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 @media (prefers-reduced-motion: reduce) {
   .en-vapor span { animation: none; transform: translateY(-30%) scale(1, 0.9); opacity: 0.8; }
 }
+
+/* Christhood: Metatron's Cube, the path to white, the quiz */
+.ch-cubewrap { position: relative; max-width: 560px; margin: 8px auto 4px; aspect-ratio: 1; background: radial-gradient(circle at 50% 50%, #1b1730, #07060c 72%); border-radius: 50%; }
+.ch-cube { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ch-line { stroke: rgba(240, 232, 214, 0.32); stroke-width: 1.2; transition: stroke 0.4s, stroke-width 0.4s; }
+.ch-line.on { stroke: #f2c96b; stroke-width: 3; }
+.ch-ring { fill: none; stroke: rgba(240, 232, 214, 0.55); stroke-width: 1.4; }
+.ch-ring.on { stroke: #f2c96b; stroke-width: 3; }
+.ch-core { transition: r 0.8s ease; }
+.ch-cubewrap.is-full .ch-ring { stroke: #f2c96b; }
+.ch-cubewrap.is-full { box-shadow: 0 0 60px 6px rgba(242, 201, 107, 0.35); }
+.ch-nodes { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
+.ch-nodes li { position: absolute; transform: translate(-50%, -50%); }
+.ch-node { background: #f8f3e8; color: #15121f; border: 2px solid #f8f3e8; border-radius: 6px; padding: 4px 10px; font-weight: 700; letter-spacing: 0.06em; font-size: 14px; min-height: 0; text-transform: uppercase; cursor: pointer; }
+.ch-node.is-met { border-color: #f2c96b; box-shadow: 0 0 10px rgba(242, 201, 107, 0.6); }
+.ch-node[aria-pressed='true'] { background: #f2c96b; border-color: #fff; }
+.ch-node:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.ch-count { text-align: center; }
+.ch-panel h3 { margin-top: 0; }
+.ch-names { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.ch-names li { border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; font-size: 13px; color: var(--soft); }
+.ch-access li { margin: 4px 0; }
+.ch-light { position: relative; height: 18px; border-radius: 999px; overflow: hidden; background: linear-gradient(90deg, #e63946, #f4a261, #e9c46a, #52b788, #4895ef, #5a4fcf, #9d4edd); margin: 6px 0; }
+.ch-light-white { position: absolute; inset: 0; background: #fffdf6; transition: opacity 0.8s ease; box-shadow: 0 0 18px #fff; }
+.ch-steps { list-style: none; padding: 0; display: grid; gap: 10px; counter-reset: chs; }
+.ch-steps li { counter-increment: chs; position: relative; padding-left: 52px; }
+.ch-steps li::before { content: counter(chs); position: absolute; left: 14px; top: 16px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; border: 1px solid var(--line); }
+.ch-steps li.is-walked::before { background: #f2c96b; color: #15121f; border-color: #f2c96b; }
+.ch-steps h3 { margin: 0 0 4px; font-size: 17px; }
+.ch-quiz { list-style: none; padding: 0; display: grid; gap: 10px; }
+.ch-q { font-weight: 600; margin-top: 0; }
+.chip.is-right { border-color: #52b788; background: color-mix(in srgb, #52b788 25%, transparent); }
+.chip.is-wrong { border-color: #e63946; background: color-mix(in srgb, #e63946 20%, transparent); }
+@media (max-width: 640px) {
+  .ch-node { font-size: 11px; padding: 3px 6px; letter-spacing: 0.03em; }
+}

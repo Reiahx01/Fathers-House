@@ -55,7 +55,7 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'energy', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'energy', 'christhood', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();
@@ -176,5 +176,20 @@ describe('energies page', () => {
     expect(screen.getByText('Communion.')).toBeTruthy();
     fireEvent.click(screen.getByLabelText('Pull.'));
     expect(screen.getByText('1 of 1 today')).toBeTruthy();
+  });
+});
+
+describe('christhood page', () => {
+  it('meets court members, walks steps and scores the quiz', () => {
+    renderUnlocked('christhood');
+    fireEvent.click(screen.getByRole('button', { name: 'Yeshua' }));
+    expect(screen.getByText('Craft.')).toBeTruthy();
+    expect(screen.getByText('1 of 2')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Anu' }));
+    expect(screen.getByText('All met')).toBeTruthy();
+    fireEvent.click(screen.getAllByRole('button', { name: 'Walk it' })[0]!);
+    expect(screen.getByText('1 of 2 walked')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Right' }));
+    expect(screen.getByText('1 right of 1')).toBeTruthy();
   });
 });

@@ -80,7 +80,7 @@ describe('"go further" cards', () => {
   // Members sections that a public card may point to (see src/members/route.ts and MembersArea.tsx).
   const MEMBERS_TARGETS = [
     'members/nine', 'members/heaven', 'members/manifestation', 'members/warfare',
-    'members/times-seasons', 'members/tongues', 'members/presence', 'members/temple', 'members/energy',
+    'members/times-seasons', 'members/tongues', 'members/presence', 'members/temple', 'members/energy', 'members/christhood',
   ];
   it.each(contentFiles)('%s points only to real pages, with no duplicates', (file) => {
     const stage = readJson(`content/${file}`) as Stage;

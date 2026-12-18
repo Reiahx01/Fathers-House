@@ -25,6 +25,7 @@ import { HeavenPage } from './pages/HeavenPage';
 import { NinePage } from './pages/NinePage';
 import { ManifestPage } from './pages/ManifestPage';
 import { EnergyPage } from './pages/EnergyPage';
+import { ChristhoodPage } from './pages/ChristhoodPage';
 import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
@@ -72,6 +73,7 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
   else if (route.page === 'heaven') page = vault.heaven ? <HeavenPage /> : <Missing />;
   else if (route.page === 'nine') page = vault.nine ? <NinePage /> : <Missing />;
   else if (route.page === 'energy') page = vault.energy ? <EnergyPage /> : <Missing />;
+  else if (route.page === 'christhood') page = vault.christ ? <ChristhoodPage /> : <Missing />;
   else if (route.page === 'family') page = !vault.cultures ? <Missing /> : route.id ? (vault.cultures.list.some((c) => c.id === route.id) ? <CulturePage id={route.id} /> : <Missing />) : <FamilyHub />;
   else page = <Missing />;
 

@@ -16,6 +16,7 @@ export type MembersRoute =
   | { page: 'heaven' }
   | { page: 'nine' }
   | { page: 'energy' }
+  | { page: 'christhood' }
   | { page: 'missing' };
 
 export function parseMembersPath(path: string): MembersRoute {
@@ -33,6 +34,7 @@ export function parseMembersPath(path: string): MembersRoute {
     if (a === 'heaven') return { page: 'heaven' };
     if (a === 'nine') return { page: 'nine' };
     if (a === 'energy') return { page: 'energy' };
+    if (a === 'christhood') return { page: 'christhood' };
   }
   const slug = (x: string | undefined) => Boolean(x && /^[a-z0-9-]+$/.test(x));
   if (a === 'family' && parts.length === 1) return { page: 'family' };

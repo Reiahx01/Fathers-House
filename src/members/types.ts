@@ -371,6 +371,44 @@ export interface EnergyData {
   labels: Record<string, string>;
 }
 
+export interface ChristNode {
+  id: string;
+  /** Position on the cube: 'center' or a clock slot. */
+  slot: 'center' | 'top' | 'ur' | 'lr' | 'bottom' | 'll' | 'ul';
+  label: string;
+  who: string;
+  branch: string;
+  domains: string;
+  names: string[];
+  symbols?: string;
+}
+
+export interface ChristQuiz {
+  q: string;
+  options: string[];
+  answer: number;
+  why: string;
+}
+
+export interface ChristData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  what: { heading: string; points: string[] };
+  court: { lead: string; nodes: ChristNode[]; access: string[]; src: SrcRef[] };
+  steps: { title: string; text: string; src: string }[];
+  signs: string[];
+  quiz: ChristQuiz[];
+  figures: { name: string; text: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  care: string;
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export interface NinePart {
   id: string;
   name: string;
@@ -453,5 +491,6 @@ export interface MembersVault {
   heaven?: HeavenData;
   nine?: NineData;
   energy?: EnergyData;
+  christ?: ChristData;
   manifest?: ManifestData;
 }

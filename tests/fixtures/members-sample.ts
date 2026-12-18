@@ -129,6 +129,22 @@ export const sampleVault: MembersVault = {
       { id: 'beta', name: 'Beta', region: 'Region B', emoji: '🅱️', intro: ['Intro.'], names: { son: ['Name B'], father: ['Name C'] }, notes: {}, src: [] },
     ],
   },
+  christ: {
+    kicker: 'Kicker', title: 'Sample christhood', lead: 'Lead.', quote: 'Quote.',
+    what: { heading: 'What', points: ['One.'] },
+    court: { lead: 'Lead.', nodes: [
+      { id: 'anu', slot: 'center', label: 'Anu', who: 'The Father', branch: 'Source', domains: 'Creation.', names: ['El'] },
+      { id: 'yeshua', slot: 'top', label: 'Yeshua', who: 'Yeshua', branch: 'Son', domains: 'Craft.', names: ['Enki'] },
+    ], access: ['Who you are.'], src: [{ l: 'Sample' }] },
+    steps: [{ title: 'Step one', text: 'Text.', src: 'Src' }, { title: 'Step two', text: 'Text.', src: 'Src' }],
+    signs: ['Healing', 'Joy'],
+    quiz: [{ q: 'Question one?', options: ['Right', 'Wrong'], answer: 0, why: 'Because.' }],
+    figures: [{ name: 'Joseph', text: 'Text.' }],
+    prompts: ['Who was I?'],
+    disagree: [['Point', 'One', 'Other']],
+    care: 'Care.', flags: ['Flag.'], src: [{ l: 'Sample' }],
+    labels: { home_card: 'Card.', court_h: 'The court', tap_hint: 'Tap one.', names_label: 'Names', met_n: '{n} of {total}', met_all: 'All met', path_h: 'Path', path_lead: 'Lead.', path_n: '{n} of {total} walked', path_done: 'Done', walk: 'Walk it', walked: 'Walked', signs_h: 'Signs', signs_lead: 'Lead.', quiz_h: 'Quiz', quiz_lead: 'Lead.', quiz_score: '{n} right of {done}', quiz_reset: 'Reset', figures_h: 'Figures', thrones_h: 'Thrones', thrones_lead: 'Lead.' },
+  },
   energy: {
     kicker: 'Kicker', title: 'Sample energies', lead: 'Lead.', quote: 'Quote.',
     worlds: [
