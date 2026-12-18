@@ -23,6 +23,7 @@ import { CulturePage } from './pages/CulturePage';
 import { DivinityPage } from './pages/DivinityPage';
 import { HeavenPage } from './pages/HeavenPage';
 import { NinePage } from './pages/NinePage';
+import { ManifestPage } from './pages/ManifestPage';
 import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
@@ -64,6 +65,7 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
     page = data ? <TopicPage page={data} kind={route.page} /> : <Missing />;
   }
   else if (route.page === 'note') page = vault.notes[route.id] ? <NotePage id={route.id} page={route.n} /> : <Missing />;
+  else if (route.page === 'wing' && route.id === 'manifestation' && vault.manifest && !/\d$/.test(path)) page = <ManifestPage />;
   else if (route.page === 'wing') page = vault.wings[route.id] ? <WingPage wing={vault.wings[route.id]!} page={route.n} /> : <Missing />;
   else if (route.page === 'divinity') page = vault.divinity ? <DivinityPage /> : <Missing />;
   else if (route.page === 'heaven') page = vault.heaven ? <HeavenPage /> : <Missing />;

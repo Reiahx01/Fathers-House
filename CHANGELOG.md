@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.32.0 — 2026-12-17
+- Members: **✨ Manifestation is now an interactive page** (`#/members/manifestation`, with its own tile among the interactive wings). A spirit → soul → body journey to tap through; a six-step **manifestation studio** (Decide · Behold · Capacity · Speak · Convince the soul · Release) with his teaching and words at each step, a capacity slider, an editable decree, a rest timer with the soft music, and a "Put it to work" hand-off; **My garden** of what you plant (seed → sprout → bloom, speak-again counter, notes on what you notice; device only, `m:manifest:garden`); a **"Why isn't it here yet?"** finder (his 12 reasons with what to try); a 19-card **practice deck** with step-through and timers; and a map of the 23 teaching pages (still at `#/members/manifestation/N`). Paid-course material is now included for this topic (Ahnrei's call). New `manifestStore` module with unit tests.
+
 ## 0.31.0 — 2026-12-17
 - Members: new study wing **✨ Manifestation** (`#/members/manifestation`), from the vault master note (~80 notes): the three worlds, imagination as the workshop, faith as capacity and power as output, intent, decree and heka, beholding the blueprint, frequency and momentum, the soul convinced, supply, healing, why it fails, ethics, labelled Spalding and guest views, the practices, a disagreements table, safety note and fact flags. Paid-course-only lines left out. Three "Put it to work" starts.
 

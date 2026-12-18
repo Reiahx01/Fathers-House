@@ -353,6 +353,37 @@ export interface NineData {
   labels: Record<string, string>;
 }
 
+/** The interactive Manifestation page (#/members/manifestation). Every word comes from the vault. */
+export interface ManifestQuote {
+  text: string;
+  src: string;
+}
+
+export interface ManifestData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: ManifestQuote;
+  journey: { heading: string; lead: string; worlds: { id: string; name: string; glyph: string; office: string; law: string; currency: string; what: string; quote: ManifestQuote }[] };
+  studio: {
+    heading: string;
+    lead: string;
+    kinds: { id: string; label: string }[];
+    steps: { id: string; title: string; emoji: string; teach: string; quote: ManifestQuote; course?: boolean }[];
+    capacity: { low: string; mid: string; high: string };
+    decree_tpl: string;
+    minutes: number[];
+  };
+  garden: { heading: string; lead: string; stages: { id: string; label: string; emoji: string; hint: string }[] };
+  why: { heading: string; lead: string; causes: { id: string; label: string; says: string; tryThis: string; src: string }[] };
+  practices: { heading: string; lead: string; items: { id: string; name: string; who: string; steps: string[]; minutes: number; src: string; note?: string }[] };
+  teaching: { heading: string; lead: string; pages: { n: number; title: string; emoji: string }[] };
+  care: string;
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -373,4 +404,5 @@ export interface MembersVault {
   divinity?: DivinityData;
   heaven?: HeavenData;
   nine?: NineData;
+  manifest?: ManifestData;
 }
