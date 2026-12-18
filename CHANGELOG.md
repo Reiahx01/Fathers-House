@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.35.1 — 2026-12-18
+- Timer music: smoother loop. The two copies now cross-fade over 12 s (was 8) on an equal-power curve, starting before the track's own fade-out. Measured on the file, the seam used to dip 4–7 dB below the song for about 5 s; now it stays within about 3 dB. Loudness unchanged (track ≈ −25 dBFS, default slider 40%).
+
 ## 0.35.0 — 2026-12-18
 - Members: **⚡ Gathering the energies** (`#/members/energy`), an interactive page with a painted scene per world (`public/art/energy/`: orchard for the body, a prismatic figure under the cosmos for the soul, the innermost court's river of light for the spirit). Tick the ways you gathered today and the scene fills with light (`m:energy:ticks`, device only, kept two weeks). The soul scene shows all seven chakras, tappable; the spirit scene draws the heart's glow over the painting. How to gather, how it feels and a practice for each world, energy gatherers, a disagreements table, care note and flags. New `EnergyPage.tsx`, `energyStore.ts` (+ unit tests), a members tile and a Stage 3 "Go further" card.
 

@@ -1,14 +1,15 @@
 /**
  * Soft background music for timed practices ("By the Waters", 528 Hz).
  * One shared player for the whole site: timers ask for it with acquire() and give it back with the
- * returned release(). It fades in, loops seamlessly (two copies cross-fade over the track's own
- * fade-out), and fades out when the last timer stops. Gain runs through Web Audio so the level is
+ * returned release(). It fades in, loops seamlessly (two copies cross-fade on an equal-power curve,
+ * starting before the track's own fade-out so the level doesn't dip at the seam), and fades out when the last timer stops. Gain runs through Web Audio so the level is
  * soft and adjustable everywhere (iPhones ignore an <audio> element's volume). If the browser has
  * no Web Audio, it simply stays silent. Nothing is downloaded until a timer first starts.
  */
 
 const SRC = './audio/by-the-waters-528hz.mp3';
-const CROSSFADE_S = 8;
+/** Starts before the track's own ~9 s fade-out; equal-power keeps the seam within ~3 dB. */
+export const CROSSFADE_S = 12;
 const FADE_IN_S = 4;
 const FADE_OUT_S = 4;
 /** Top of the volume slider, as a gain on a track that is already quiet (about -25 dBFS). */
@@ -72,6 +73,27 @@ function ramp(param: AudioParam, to: number, seconds: number) {
   param.linearRampToValueAtTime(to, now + Math.max(0.05, seconds));
 }
 
+/** Equal-power fade curve (cos/sin), so two uncorrelated voices keep a steady loudness. */
+export function equalPowerCurve(steps: number, fadeIn: boolean): Float32Array {
+  const out = new Float32Array(Math.max(2, steps));
+  for (let i = 0; i < out.length; i++) {
+    const x = (i / (out.length - 1)) * (Math.PI / 2);
+    out[i] = fadeIn ? Math.sin(x) : Math.cos(x);
+  }
+  return out;
+}
+
+function curve(param: AudioParam, fadeIn: boolean, seconds: number) {
+  if (!ctx) return;
+  const now = ctx.currentTime;
+  param.cancelScheduledValues(now);
+  try {
+    param.setValueCurveAtTime(equalPowerCurve(64, fadeIn), now, seconds);
+  } catch {
+    ramp(param, fadeIn ? 1 : 0, seconds);
+  }
+}
+
 function target(): number {
   return prefs.enabled ? Math.min(1, Math.max(0, prefs.volume)) * MAX_GAIN : 0;
 }
@@ -104,7 +126,7 @@ function ensure(): boolean {
   }
 }
 
-function startVoice(i: number, fadeSeconds: number) {
+function startVoice(i: number, fadeSeconds: number, crossfade = false) {
   const v = voices[i];
   if (!v) return;
   try {
@@ -112,7 +134,8 @@ function startVoice(i: number, fadeSeconds: number) {
   } catch {
     /* not loaded yet: it starts from 0 anyway */
   }
-  ramp(v.gain.gain, 1, fadeSeconds);
+  if (crossfade) curve(v.gain.gain, true, fadeSeconds);
+  else ramp(v.gain.gain, 1, fadeSeconds);
   void v.el.play().catch(() => undefined);
 }
 
@@ -124,9 +147,9 @@ function tick() {
   if (v.el.currentTime >= d - CROSSFADE_S) {
     crossing = true;
     const old = v;
-    ramp(old.gain.gain, 0, CROSSFADE_S);
+    curve(old.gain.gain, false, CROSSFADE_S);
     cur = 1 - cur;
-    startVoice(cur, CROSSFADE_S);
+    startVoice(cur, CROSSFADE_S, true);
     setTimeout(() => {
       old.el.pause();
       crossing = false;

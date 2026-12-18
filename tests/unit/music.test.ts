@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DEFAULT_MUSIC_PREFS, music } from '../../src/core/music';
+import { CROSSFADE_S, DEFAULT_MUSIC_PREFS, equalPowerCurve, music } from '../../src/core/music';
 import { parseMusicPrefs } from '../../src/hooks/useMusic';
 
 describe('background music', () => {
@@ -30,5 +30,15 @@ describe('background music', () => {
     music.setPrefs({ enabled: true, volume: 0.5 });
     expect(music.state()).not.toBe(s);
     expect(music.state().volume).toBe(0.5);
+  });
+
+  it('cross-fades on an equal-power curve that starts before the track fades', () => {
+    const up = equalPowerCurve(64, true);
+    const down = equalPowerCurve(64, false);
+    expect(up[0]).toBe(0);
+    expect(up[63]).toBeCloseTo(1);
+    expect(down[63]).toBeCloseTo(0);
+    for (let i = 0; i < 64; i++) expect(up[i]! ** 2 + down[i]! ** 2).toBeCloseTo(1);
+    expect(CROSSFADE_S).toBeGreaterThanOrEqual(10);
   });
 });
