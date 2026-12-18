@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.32.2 — 2026-12-18
+- Stage intros now point mentorship students to members sections: Stage 1 · Imsety → the nine parts of the self; Stage 3 · Duamutef → Manifestation; Stage 4 · Qebehsenuef → accessing heaven. Plain text lines only; no members content is shown publicly.
+
 ## 0.32.1 — 2026-12-17
 - Manifestation: fixed garden cards at the "seed" stage being pinned over the top of the page (their class clashed with the journey's glowing seed). Stage classes are now `mf-st-*`. Tighter, responsive layout on phones: grids never overflow, step dots show icons only, long text wraps, the note box keeps its Add button beside it.
 
