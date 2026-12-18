@@ -552,11 +552,11 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 /* garden */
 .mf-garden { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
 .mf-plant { display: grid; gap: 8px; align-content: start; border-top: 3px solid var(--line); }
-.mf-sprout { border-top-color: var(--mf-body); }
-.mf-bloom { border-top-color: var(--mf); background: color-mix(in srgb, var(--mf) 7%, var(--panel)); }
+.mf-st-sprout { border-top-color: var(--mf-body); }
+.mf-st-bloom { border-top-color: var(--mf); background: color-mix(in srgb, var(--mf) 7%, var(--panel)); }
 .mf-plant-top { display: flex; gap: 12px; align-items: center; }
 .mf-plant-emoji { font-size: 2.4rem; }
-.mf-bloom .mf-plant-emoji { animation: mf-glow 3s ease-in-out infinite; }
+.mf-st-bloom .mf-plant-emoji { animation: mf-glow 3s ease-in-out infinite; }
 @keyframes mf-glow { 0%, 100% { filter: drop-shadow(0 0 0 transparent); } 50% { filter: drop-shadow(0 0 10px var(--mf)); } }
 .mf-plant-top .kicker { margin: 0; }
 .mf-plant-title { margin: 2px 0 0; font-size: 1.05rem; }
@@ -590,6 +590,31 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
   .mf-path { gap: 8px; } .mf-stone { padding: 10px 4px; } .mf-stone-glyph { font-size: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .mf-orb, .mf-bloom .mf-plant-emoji, .mf-step, .mf-big { animation: none; }
+  .mf-orb, .mf-st-bloom .mf-plant-emoji, .mf-step, .mf-big { animation: none; }
   .mf-seed, .mf-stone, .mf-pcard, .mf-mapcard { transition: none; }
+}
+
+/* v0.32.1: responsive fit */
+.mf-page { overflow-x: clip; }
+.mf-page * { min-width: 0; }
+.mf-garden { grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); }
+.mf-deck { grid-template-columns: repeat(auto-fill, minmax(min(170px, 100%), 1fr)); }
+.mf-map { grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr)); }
+.mf-plant { position: relative; overflow-wrap: anywhere; }
+.mf-plant-actions button { flex: 1 1 auto; }
+.mf-note { flex-wrap: nowrap; gap: 8px; }
+.mf-note button { flex: none; }
+.mf-plant-title, .mf-plant-decree, .mf-target, .mf-pstep { overflow-wrap: anywhere; }
+.mf-jumps { gap: 6px; }
+@media (max-width: 560px) {
+  .mf-orb { width: 72px; height: 72px; font-size: 2rem; }
+  .mf-studio { padding: 12px; }
+  .mf-dots { grid-template-columns: repeat(6, 1fr); gap: 4px; }
+  .mf-dot-t { display: none; }
+  .mf-dots button { padding: 8px 0; }
+  .mf-stone-office { font-size: 0.66rem; }
+  .mf-stone-name { font-size: 0.95rem; }
+  .mf-plant-emoji { font-size: 1.9rem; }
+  .mf-decree, .mf-target, .mf-pstep { font-size: 1rem; }
+  .mf-jumps .chip { padding: 6px 10px; font-size: 0.85rem; }
 }

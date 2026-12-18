@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.32.1 — 2026-12-17
+- Manifestation: fixed garden cards at the "seed" stage being pinned over the top of the page (their class clashed with the journey's glowing seed). Stage classes are now `mf-st-*`. Tighter, responsive layout on phones: grids never overflow, step dots show icons only, long text wraps, the note box keeps its Add button beside it.
+
 ## 0.32.0 — 2026-12-17
 - Members: **✨ Manifestation is now an interactive page** (`#/members/manifestation`, with its own tile among the interactive wings). A spirit → soul → body journey to tap through; a six-step **manifestation studio** (Decide · Behold · Capacity · Speak · Convince the soul · Release) with his teaching and words at each step, a capacity slider, an editable decree, a rest timer with the soft music, and a "Put it to work" hand-off; **My garden** of what you plant (seed → sprout → bloom, speak-again counter, notes on what you notice; device only, `m:manifest:garden`); a **"Why isn't it here yet?"** finder (his 12 reasons with what to try); a 19-card **practice deck** with step-through and timers; and a map of the 23 teaching pages (still at `#/members/manifestation/N`). Paid-course material is now included for this topic (Ahnrei's call). New `manifestStore` module with unit tests.
 

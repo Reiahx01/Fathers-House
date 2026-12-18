@@ -260,7 +260,7 @@ function SeedCard({ d, s, now, onGrow, onSpeak, onNote, onUproot }: { d: Manifes
   const st = d.garden.stages.find((x) => x.id === s.stage);
   const kind = d.studio.kinds.find((k) => k.id === s.kind)?.label ?? '';
   return (
-    <li className={`card mf-plant mf-${s.stage}`}>
+    <li className={`card mf-plant mf-st-${s.stage}`}>
       <div className="mf-plant-top">
         <span className="mf-plant-emoji" aria-hidden="true">
           {st?.emoji}
