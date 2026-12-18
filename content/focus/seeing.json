@@ -16,8 +16,7 @@
     "guide": [
       "He says he was supernatural as a child, lost it while growing up, and trained himself back, step by step. So seeing in the spirit isn't a gift only a few are born with. In his teaching it grows with practice and awareness.",
       "It rarely looks like a movie at first. It can show up as light, as something at the corner of your eye, as a feeling, a knowing, a dream, or even a memory that plays back with more in it than you noticed.",
-      "This page walks through those ways of seeing, with practices for each. Start with whatever already works for you and honor it; he teaches that the rest grows from there.",
-      "Stage 3 (Duamutef) has the flashlight practice: following the presence back to the Person."
+      "This page walks through those ways of seeing, with practices for each. Start with whatever already works for you and honor it; he teaches that the rest grows from there."
     ],
     "heart_line": {
       "text": "Don't give up on yourself if you're not seeing in full 3D.",
@@ -26,7 +25,29 @@
       "start": "8:30",
       "start_s": 510,
       "confirmed": true
-    }
+    },
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "stage-3",
+        "icon": "🔦",
+        "title": "3 · Duamutef",
+        "text": "The flashlight practice: following the presence back to the Person."
+      },
+      {
+        "to": "demons",
+        "icon": "🕊️",
+        "title": "Demons & Nephilim",
+        "text": "If you notice beings that aren't holy: seeing isn't engaging, and you don't have to be afraid."
+      },
+      {
+        "to": "members/presence",
+        "icon": "✨",
+        "title": "Presence",
+        "text": "For mentorship students: his teaching on the presence: how to notice it, host it and follow it.",
+        "members": true
+      }
+    ]
   },
   "care": {
     "title": "A gentle note",

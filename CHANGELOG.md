@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.34.0 — 2026-12-18
+- "Go further" cards on every page beside the path. Prayer → Tongues, Stage 0, 🔒 Times, Seasons & Prayer · Tongues → Prayer, Stage 2, 🔒 Tongues · Seeing → Stage 3, Demons & Nephilim, 🔒 Presence · The heavens → Immortality, Stage 4, 🔒 Accessing heaven · Immortality → The heavens, Stage 4, 🔒 The Temple · Demons & Nephilim → Spiritual warfare, 🔒 Spiritual Warfare in depth. The "see the … page" sentences they replace are gone; the content test checks for them.
+
 ## 0.33.1 — 2026-12-18
 - Spiritual warfare page: "Go further" cards at the end of the introduction: Demons & Nephilim (replaces the sentence pointing to it) and a 🔒 Members invite to the in-depth Spiritual Warfare study wing (`#/members/warfare`). The content test now covers focus pages too.
 

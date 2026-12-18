@@ -16,7 +16,7 @@
     "guide": [
       "This page comes from his free seven-class course, Spiritual Warfare & Deliverance. He's open that \"demon\" is an old, loose word, and he takes the fear out of it: what the word covers, where these beings come from, what they feed on, and why living from who you are leaves them no room.",
       "The Nephilim come up once in his public teaching, when someone asks about them. His answer is here, beside a short, clearly marked background on what Genesis and the Book of Enoch actually say, so you can tell his teaching from the ancient texts.",
-      "For how to discern, close open doors and tell something to leave, see the Spiritual warfare page. Read the gentle note first."
+      "Read the gentle note first."
     ],
     "heart_line": {
       "text": "That's because fear attracts demons.",
@@ -25,7 +25,23 @@
       "start": "6:25",
       "start_s": 385,
       "confirmed": true
-    }
+    },
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "warfare",
+        "icon": "🛡️",
+        "title": "Spiritual warfare",
+        "text": "How to discern, close open doors and tell something to leave."
+      },
+      {
+        "to": "members/warfare",
+        "icon": "⚔️",
+        "title": "Spiritual Warfare, in depth",
+        "text": "For mentorship students: all seven classes and the Advanced Warfare seminar as a study wing.",
+        "members": true
+      }
+    ]
   },
   "care": {
     "title": "A gentle note (please read)",

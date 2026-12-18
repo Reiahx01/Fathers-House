@@ -26,7 +26,29 @@
       "start": "19:01",
       "start_s": 1141,
       "confirmed": true
-    }
+    },
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "prayer",
+        "icon": "🙏🏾",
+        "title": "Prayer",
+        "text": "Talking with the Royal Family, and letting them reach you."
+      },
+      {
+        "to": "stage-2",
+        "icon": "🌊",
+        "title": "2 · Hapi",
+        "text": "Tongues on the path: the gifts are for the people around you."
+      },
+      {
+        "to": "members/tongues",
+        "icon": "🗣️",
+        "title": "Tongues, in depth",
+        "text": "For mentorship students: the longer study and practices on tongues and interpretation.",
+        "members": true
+      }
+    ]
   },
   "care": {
     "title": "A gentle note",

@@ -25,7 +25,29 @@
       "start": "21:58",
       "start_s": 1318,
       "confirmed": true
-    }
+    },
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "heavens",
+        "icon": "🌌",
+        "title": "The heavens",
+        "text": "The seven heavens and the storehouses."
+      },
+      {
+        "to": "stage-4",
+        "icon": "🕊️",
+        "title": "4 · Qebehsenuef",
+        "text": "Dwelling above: purity, oneness and rest."
+      },
+      {
+        "to": "members/temple",
+        "icon": "🏛️",
+        "title": "The Temple",
+        "text": "For mentorship students: the outer, inner and innermost courts in depth, with practices for each.",
+        "members": true
+      }
+    ]
   },
   "care": {
     "title": "A gentle note (please read)",
