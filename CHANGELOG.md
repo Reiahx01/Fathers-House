@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.36.2 — 2026-12-18
+- Gathering the energies: the spirit scene's incense smoke now curls up from the bowl (with the vapor rising off the pool), and the natural scene has slow drifting fog over the orchard and moving light on the stream. All still under reduced motion.
+
 ## 0.36.1 — 2026-12-18
 - Gathering the energies, soul scene: the astral planets he pairs with the chakras (crown → Jupiter, first eye → Saturn, throat → Venus, heart → Earth, solar plexus → Mars) now orbit their chakras on the painting, and each chakra's panel names its planet (sacral and root: "not named"). A note explains they're astral planets in natural terms. Orbits stop under reduced motion.
 

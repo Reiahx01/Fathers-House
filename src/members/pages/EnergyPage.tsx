@@ -64,6 +64,23 @@ export function EnergyPage() {
       <figure className={`en-art en-art-${world.id}`}>
         <img src={`./art/energy/${world.art}`} alt={world.alt} width={1344} height={768} decoding="async" />
         <span className="en-glow" aria-hidden="true" style={{ opacity: 0.12 + 0.7 * fill }} />
+        {world.id === 'natural' ? (
+          <>
+            <span className="en-fog" aria-hidden="true">
+              <span />
+              <span />
+            </span>
+            <span className="en-water en-water-a" aria-hidden="true" />
+            <span className="en-water en-water-b" aria-hidden="true" />
+          </>
+        ) : null}
+        {world.id === 'spirit' ? (
+          <span className="en-smoke" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </span>
+        ) : null}
         {world.id === 'spirit' ? (
           <span className="en-vapor" aria-hidden="true" style={{ opacity: 0.35 + 0.65 * fill }}>
             <span />
