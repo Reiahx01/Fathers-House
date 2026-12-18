@@ -618,3 +618,38 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
   .mf-decree, .mf-target, .mf-pstep { font-size: 1rem; }
   .mf-jumps .chip { padding: 6px 10px; font-size: 0.85rem; }
 }
+
+/* Gathering the energies */
+.en-worlds { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); margin: 14px 0; }
+.en-world { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; margin: 0; }
+.en-world[aria-pressed='true'] { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 40%, transparent); }
+.en-world-emoji { font-size: 24px; }
+.en-world-name { font-weight: 600; }
+.en-world-part, .en-world-count { font-size: 13px; color: var(--soft); }
+.en-art { position: relative; margin: 8px 0 6px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
+.en-art img { display: block; width: 100%; height: auto; }
+.en-art figcaption { position: absolute; left: 10px; bottom: 8px; margin: 0; padding: 2px 10px; border-radius: 999px; background: rgba(0, 0, 0, 0.55); color: #f5ead8; }
+.en-glow { position: absolute; inset: 0; pointer-events: none; transition: opacity 0.6s ease; mix-blend-mode: screen; }
+.en-art-natural .en-glow { background: radial-gradient(ellipse at 50% 85%, rgba(255, 196, 92, 0.75), transparent 60%); }
+.en-art-astral .en-glow { background: radial-gradient(ellipse at 50% 40%, rgba(186, 150, 255, 0.55), transparent 55%); }
+.en-art-spirit .en-glow { background: radial-gradient(ellipse at 50% 60%, rgba(255, 244, 214, 0.6), transparent 60%); }
+.en-heart { position: absolute; left: 50%; top: 88%; width: 26%; aspect-ratio: 2 / 1; transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none; mix-blend-mode: screen; background: radial-gradient(ellipse, rgba(255, 250, 230, 0.95), rgba(255, 214, 120, 0.55) 35%, transparent 70%); transition: opacity 0.6s ease; }
+.en-chakras { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; pointer-events: none; }
+.en-chakras li { position: absolute; left: 50.2%; transform: translateY(-50%); }
+.en-ck { pointer-events: auto; display: flex; align-items: center; gap: 10px; background: transparent; border: 0; padding: 0; min-height: 0; color: #f8efe0; transform: translateX(-11px); }
+.en-ck-dot { width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, 0.85); flex: none; transition: box-shadow 0.6s ease; }
+.en-ck-name { font-size: 15px; font-weight: 600; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9); padding-left: 18%; white-space: nowrap; }
+.en-ck[aria-pressed='true'] .en-ck-dot { outline: 3px solid #fff; outline-offset: 2px; }
+.en-ck:focus-visible .en-ck-dot { outline: 3px solid #fff; outline-offset: 2px; }
+.en-ck-panel { margin-top: 0; }
+.en-quote p { font-family: var(--serif); font-size: 19px; }
+.en-gather { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; }
+.en-gather li { display: flex; gap: 12px; align-items: flex-start; margin: 0; padding: 12px 14px; }
+.en-gather input { width: 22px; height: 22px; flex: none; margin-top: 2px; }
+.en-src { color: var(--dim); }
+.en-steps li { margin: 6px 0; }
+@media (max-width: 640px) {
+  .en-ck-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .en-ck-dot { width: 18px; height: 18px; }
+  .en-ck { transform: translateX(-9px); }
+}

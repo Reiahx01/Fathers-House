@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.35.0 — 2026-12-18
+- Members: **⚡ Gathering the energies** (`#/members/energy`), an interactive page with a painted scene per world (`public/art/energy/`: orchard for the body, a prismatic figure under the cosmos for the soul, the innermost court's river of light for the spirit). Tick the ways you gathered today and the scene fills with light (`m:energy:ticks`, device only, kept two weeks). The soul scene shows all seven chakras, tappable; the spirit scene draws the heart's glow over the painting. How to gather, how it feels and a practice for each world, energy gatherers, a disagreements table, care note and flags. New `EnergyPage.tsx`, `energyStore.ts` (+ unit tests), a members tile and a Stage 3 "Go further" card.
+
 ## 0.34.0 — 2026-12-18
 - "Go further" cards on every page beside the path. Prayer → Tongues, Stage 0, 🔒 Times, Seasons & Prayer · Tongues → Prayer, Stage 2, 🔒 Tongues · Seeing → Stage 3, Demons & Nephilim, 🔒 Presence · The heavens → Immortality, Stage 4, 🔒 Accessing heaven · Immortality → The heavens, Stage 4, 🔒 The Temple · Demons & Nephilim → Spiritual warfare, 🔒 Spiritual Warfare in depth. The "see the … page" sentences they replace are gone; the content test checks for them.
 

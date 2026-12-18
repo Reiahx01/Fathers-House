@@ -55,7 +55,7 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'energy', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();
@@ -165,5 +165,16 @@ describe('nine parts', () => {
     fireEvent.click(screen.getByRole('button', { name: /Hamr/ }));
     expect(container.querySelector('.np-card.flipped')).not.toBeNull();
     await noViolations(container);
+  });
+});
+
+describe('energies page', () => {
+  it('switches to the soul scene, shows each chakra and fills as you tick', async () => {
+    renderUnlocked('energy');
+    fireEvent.click(screen.getByRole('button', { name: /Astral/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Crown' }));
+    expect(screen.getByText('Communion.')).toBeTruthy();
+    fireEvent.click(screen.getByLabelText('Pull.'));
+    expect(screen.getByText('1 of 1 today')).toBeTruthy();
   });
 });

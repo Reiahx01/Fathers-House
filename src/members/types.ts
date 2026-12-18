@@ -323,6 +323,54 @@ export interface HeavenData {
 }
 
 /** The nine parts of the self: a wheel, a move-awareness practice, spells to speak, Norse cards. */
+export interface EnergyWay {
+  text: string;
+  /** Where he teaches it (plain label). */
+  src?: string;
+}
+
+export interface EnergyWorld {
+  id: 'natural' | 'astral' | 'spirit';
+  name: string;
+  part: string;
+  court: string;
+  emoji: string;
+  /** File in public/art/energy/. */
+  art: string;
+  alt: string;
+  energy: string;
+  quote: string;
+  feel: string;
+  gather: EnergyWay[];
+  practice: { name: string; steps: string[]; src: string };
+  work: { intent: string; aim: string };
+  src: SrcRef[];
+}
+
+export interface EnergyChakra {
+  id: string;
+  name: string;
+  color: string;
+  /** Height on the soul painting, percent from the top. */
+  y: number;
+  text: string;
+}
+
+export interface EnergyData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  worlds: EnergyWorld[];
+  chakras: EnergyChakra[];
+  more: { heading: string; text: string; src: SrcRef[] }[];
+  disagree: [string, string, string][];
+  care: string;
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export interface NinePart {
   id: string;
   name: string;
@@ -404,5 +452,6 @@ export interface MembersVault {
   divinity?: DivinityData;
   heaven?: HeavenData;
   nine?: NineData;
+  energy?: EnergyData;
   manifest?: ManifestData;
 }

@@ -129,6 +129,19 @@ export const sampleVault: MembersVault = {
       { id: 'beta', name: 'Beta', region: 'Region B', emoji: '🅱️', intro: ['Intro.'], names: { son: ['Name B'], father: ['Name C'] }, notes: {}, src: [] },
     ],
   },
+  energy: {
+    kicker: 'Kicker', title: 'Sample energies', lead: 'Lead.', quote: 'Quote.',
+    worlds: [
+      { id: 'natural', name: 'Natural', part: 'Body', court: 'Outer', emoji: '☀️', art: 'natural.jpg', alt: 'An orchard.', energy: 'Energy.', quote: 'Q.', feel: 'Feel.', gather: [{ text: 'Eat fruit.', src: 'Src' }, { text: 'Sun.' }], practice: { name: 'Ball', steps: ['One.', 'Two.'], src: 'Src' }, work: { intent: 'I.', aim: 'A.' }, src: [{ l: 'Sample' }] },
+      { id: 'astral', name: 'Astral', part: 'Soul', court: 'Inner', emoji: '🌌', art: 'astral.jpg', alt: 'A figure.', energy: 'Energy.', quote: 'Q.', feel: 'Feel.', gather: [{ text: 'Pull.' }], practice: { name: 'Column', steps: ['One.'], src: 'Src' }, work: { intent: 'I.', aim: 'A.' }, src: [] },
+      { id: 'spirit', name: 'Spirit', part: 'Spirit', court: 'Innermost', emoji: '🔥', art: 'spirit.jpg', alt: 'A temple.', energy: 'Energy.', quote: 'Q.', feel: 'Feel.', gather: [{ text: 'Immerse.' }], practice: { name: 'Heart', steps: ['One.'], src: 'Src' }, work: { intent: 'I.', aim: 'A.' }, src: [] },
+    ],
+    chakras: [{ id: 'root', name: 'Root', color: '#e33', y: 60, text: 'Safety.' }, { id: 'crown', name: 'Crown', color: '#a5e', y: 14, text: 'Communion.' }],
+    more: [{ heading: 'More', text: 'Text.', src: [] }],
+    disagree: [['Point', 'One', 'Other']],
+    care: 'Care.', flags: ['Flag.'], src: [{ l: 'Sample' }],
+    labels: { worlds_label: 'Worlds', chakras_label: 'Chakras', chakra_hint: 'Tap one.', gather_h: 'How to gather', feel_h: 'How it feels', practice_h: 'Practice: {name}', work_btn: 'Put it to work', more_h: 'More', log_h: 'My sessions', ticks_note: 'Saved here.', fill_note: '{n} of {total} today', today_n: '{n} today' },
+  },
   heaven: {
     kicker: 'Kicker', title: 'Sample heaven', lead: 'Lead.', quote: 'Quote.',
     before: { heading: 'Before', lead: 'Lead.', points: ['One.'] },
