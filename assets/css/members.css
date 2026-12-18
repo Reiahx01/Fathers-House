@@ -705,3 +705,16 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 @media (max-width: 640px) {
   .ch-node { font-size: 11px; padding: 3px 6px; letter-spacing: 0.03em; }
 }
+
+/* Soul scene: the astral planet each chakra syncs with, orbiting its chakra */
+.en-orbit { position: absolute; left: 0; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border: 1px dashed rgba(255, 255, 255, 0.28); border-radius: 50%; pointer-events: none; animation: en-orbit 9s linear infinite; }
+.en-planet { position: absolute; left: 50%; top: -5px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; box-shadow: 0 0 6px 1px rgba(255, 255, 255, 0.55); }
+.en-chakras li:nth-child(2) .en-orbit { animation-duration: 11s; animation-direction: reverse; }
+.en-chakras li:nth-child(3) .en-orbit { animation-duration: 7s; }
+.en-chakras li:nth-child(4) .en-orbit { animation-duration: 13s; animation-direction: reverse; }
+.en-chakras li:nth-child(5) .en-orbit { animation-duration: 10s; }
+@keyframes en-orbit { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .en-orbit { animation: none; transform: rotate(45deg); } }
+.en-ck-planet { display: block; margin-top: 4px; }
+.en-planet-note { display: block; margin-top: 6px; color: var(--dim); }
+@media (max-width: 640px) { .en-orbit { width: 34px; height: 34px; margin: -17px 0 0 -17px; } }

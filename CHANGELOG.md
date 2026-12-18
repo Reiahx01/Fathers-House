@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.36.1 — 2026-12-18
+- Gathering the energies, soul scene: the astral planets he pairs with the chakras (crown → Jupiter, first eye → Saturn, throat → Venus, heart → Earth, solar plexus → Mars) now orbit their chakras on the painting, and each chakra's panel names its planet (sacral and root: "not named"). A note explains they're astral planets in natural terms. Orbits stop under reduced motion.
+
 ## 0.36.0 — 2026-12-18
 - Members: **👑 Christhood** (`#/members/christhood`), interactive. Metatron's Cube drawn in code after his slide (Anu at the centre, Yeshua, YHWH, Thoth, Shango, Ninurta, Anansi): tap a member to meet them, the line to the centre lights, and meeting all seven lights the cube. **The path in**: 11 steps to mark as walked while a rainbow bar turns white (the transfiguration). Signs of Christhood to mark, a 12-question "Spot the Christhood" quiz, Christ figures, the thrones homework (journal), disagreements, care note and flags. All saved on the device only. New `ChristhoodPage.tsx`, `christStore.ts` (+ unit tests), a members tile and a Stage 4 "Go further" card.
 

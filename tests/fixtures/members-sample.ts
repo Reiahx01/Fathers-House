@@ -152,11 +152,11 @@ export const sampleVault: MembersVault = {
       { id: 'astral', name: 'Astral', part: 'Soul', court: 'Inner', emoji: '🌌', art: 'astral.jpg', alt: 'A figure.', energy: 'Energy.', quote: 'Q.', feel: 'Feel.', gather: [{ text: 'Pull.' }], practice: { name: 'Column', steps: ['One.'], src: 'Src' }, work: { intent: 'I.', aim: 'A.' }, src: [] },
       { id: 'spirit', name: 'Spirit', part: 'Spirit', court: 'Innermost', emoji: '🔥', art: 'spirit.jpg', alt: 'A temple.', energy: 'Energy.', quote: 'Q.', feel: 'Feel.', gather: [{ text: 'Immerse.' }], practice: { name: 'Heart', steps: ['One.'], src: 'Src' }, work: { intent: 'I.', aim: 'A.' }, src: [] },
     ],
-    chakras: [{ id: 'root', name: 'Root', color: '#e33', y: 60, text: 'Safety.' }, { id: 'crown', name: 'Crown', color: '#a5e', y: 14, text: 'Communion.' }],
+    chakras: [{ id: 'root', name: 'Root', color: '#e33', y: 60, text: 'Safety.' }, { id: 'crown', name: 'Crown', color: '#a5e', y: 14, text: 'Communion.', planet: 'Jupiter', planetColor: '#e0b07a' }],
     more: [{ heading: 'More', text: 'Text.', src: [] }],
     disagree: [['Point', 'One', 'Other']],
     care: 'Care.', flags: ['Flag.'], src: [{ l: 'Sample' }],
-    labels: { worlds_label: 'Worlds', chakras_label: 'Chakras', chakra_hint: 'Tap one.', gather_h: 'How to gather', feel_h: 'How it feels', practice_h: 'Practice: {name}', work_btn: 'Put it to work', more_h: 'More', log_h: 'My sessions', ticks_note: 'Saved here.', fill_note: '{n} of {total} today', today_n: '{n} today' },
+    labels: { worlds_label: 'Worlds', chakras_label: 'Chakras', chakra_hint: 'Tap one.', gather_h: 'How to gather', feel_h: 'How it feels', practice_h: 'Practice: {name}', work_btn: 'Put it to work', more_h: 'More', log_h: 'My sessions', ticks_note: 'Saved here.', fill_note: '{n} of {total} today', today_n: '{n} today', planet_line: 'Planet: {planet}.', planet_none: 'No planet.', planet_note: 'Planets note.' },
   },
   heaven: {
     kicker: 'Kicker', title: 'Sample heaven', lead: 'Lead.', quote: 'Quote.',

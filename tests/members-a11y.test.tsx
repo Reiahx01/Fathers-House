@@ -174,6 +174,7 @@ describe('energies page', () => {
     fireEvent.click(screen.getByRole('button', { name: /Astral/ }));
     fireEvent.click(screen.getByRole('button', { name: 'Crown' }));
     expect(screen.getByText('Communion.')).toBeTruthy();
+    expect(screen.getByText('Planet: Jupiter.')).toBeTruthy();
     fireEvent.click(screen.getByLabelText('Pull.'));
     expect(screen.getByText('1 of 1 today')).toBeTruthy();
   });

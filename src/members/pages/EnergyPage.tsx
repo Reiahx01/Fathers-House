@@ -80,6 +80,11 @@ export function EnergyPage() {
                   <span className="en-ck-dot" aria-hidden="true" style={{ background: c.color, boxShadow: `0 0 ${10 + 14 * fill}px 4px ${c.color}` }} />
                   <span className="en-ck-name">{c.name}</span>
                 </ToggleButton>
+                {c.planet ? (
+                  <span className="en-orbit" aria-hidden="true">
+                    <span className="en-planet" style={{ background: c.planetColor ?? '#cbd5e1' }} />
+                  </span>
+                ) : null}
               </li>
             ))}
           </ul>
@@ -90,11 +95,13 @@ export function EnergyPage() {
         <p className="card en-ck-panel" aria-live="polite">
           {picked ? (
             <>
-              <b>{picked.name}:</b> <span>{picked.text}</span>
+              <b>{picked.name}:</b> <span>{picked.text}</span>{' '}
+              <span className="en-ck-planet">{picked.planet ? template(L('planet_line'), { planet: picked.planet }) : L('planet_none')}</span>
             </>
           ) : (
             L('chakra_hint')
           )}
+          <span className="small en-planet-note">{L('planet_note')}</span>
         </p>
       ) : null}
 

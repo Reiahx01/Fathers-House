@@ -354,6 +354,10 @@ export interface EnergyChakra {
   /** Height on the soul painting, percent from the top. */
   y: number;
   text: string;
+  /** Astral planet he pairs it with (natural name), if any. */
+  planet?: string;
+  /** CSS colour of the drawn planet. */
+  planetColor?: string;
 }
 
 export interface EnergyData {
