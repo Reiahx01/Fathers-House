@@ -654,12 +654,12 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 }
 
 /* Spirit scene: water vapor rising off the pool, drifting up into the incense smoke */
-.en-vapor { position: absolute; left: 22%; right: 18%; top: 22%; bottom: 10%; pointer-events: none; transition: opacity 0.8s ease; }
-.en-vapor span { position: absolute; bottom: 0; width: 34%; height: 46%; border-radius: 50%; background: radial-gradient(ellipse at 50% 70%, rgba(220, 245, 240, 0.55), rgba(190, 230, 225, 0.22) 45%, transparent 70%); filter: blur(10px); animation: en-rise 14s ease-in infinite; }
+.en-vapor { position: absolute; left: 18%; right: 14%; top: 20%; bottom: 6%; pointer-events: none; transition: opacity 0.8s ease; }
+.en-vapor span { position: absolute; bottom: 0; width: 42%; height: 70%; border-radius: 50%; mix-blend-mode: screen; background: radial-gradient(ellipse at 50% 60%, rgba(245, 252, 250, 0.95), rgba(225, 245, 240, 0.6) 35%, rgba(210, 238, 232, 0.2) 58%, transparent 72%); filter: blur(18px); animation: en-rise 14s ease-in infinite; }
 .en-vapor span:nth-child(1) { left: 2%; animation-delay: 0s; }
-.en-vapor span:nth-child(2) { left: 24%; animation-delay: -3.5s; }
-.en-vapor span:nth-child(3) { left: 46%; animation-delay: -7s; }
-.en-vapor span:nth-child(4) { left: 66%; animation-delay: -10.5s; }
+.en-vapor span:nth-child(2) { left: 20%; animation-delay: -3.5s; }
+.en-vapor span:nth-child(3) { left: 38%; animation-delay: -7s; }
+.en-vapor span:nth-child(4) { left: 56%; animation-delay: -10.5s; }
 @keyframes en-rise {
   0% { transform: translateY(10%) scale(0.7, 0.5); opacity: 0; }
   20% { opacity: 1; }

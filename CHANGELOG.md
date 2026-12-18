@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.35.3 — 2026-12-18
+- Gathering the energies: the spirit scene's water vapor is now visible (it was too faint over the bright pool): larger, brighter mist blended with the painting, rising off the pool into the incense smoke.
+
 ## 0.35.2 — 2026-12-18
 - Gathering the energies: new spirit painting (incense smoke rising from the altar of incense over a still pool of light). The page draws soft water vapor rising off the pool into the smoke, thicker as you tick the ways you gathered (still under reduced motion). Replaces the river scene and its drawn heart glow.
 
