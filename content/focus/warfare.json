@@ -16,7 +16,6 @@
     "guide": [
       "This page comes from his free seven-class course, Spiritual Warfare & Deliverance. He's clear it isn't a bag of tricks, and it isn't about seeing demons everywhere. It's a lifestyle: living wisely, discerning what's really going on, and knowing who you are.",
       "Here you can check your open doors, sharpen your discernment with flip cards, put on the whole armor, spin up your shield, and ask where you are on his rank chart. Everything you tick or write stays on this device.",
-      "New to all this, or afraid of it? The Demons & Nephilim page beside the path explains what they are and why you don't have to fear them.",
       "Read the gentle note first. Not everything that looks spiritual is spiritual, and caring for your mind and body is part of the same freedom."
     ],
     "heart_line": {
@@ -26,7 +25,23 @@
       "start": "41:30",
       "start_s": 2490,
       "confirmed": true
-    }
+    },
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "demons",
+        "icon": "🕊️",
+        "title": "Demons & Nephilim",
+        "text": "New to all this, or afraid of it? What they are, and why you don't have to fear them."
+      },
+      {
+        "to": "members/warfare",
+        "icon": "⚔️",
+        "title": "Spiritual Warfare, in depth",
+        "text": "For mentorship students: all seven classes and the Advanced Warfare seminar as a study wing: rank, deliverance, armor and shields, the 12 tribes.",
+        "members": true
+      }
+    ]
   },
   "care": {
     "title": "A gentle note (please read)",

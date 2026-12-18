@@ -78,7 +78,7 @@ describe.each(contentFiles)('%s', (file) => {
 
 describe('"go further" cards', () => {
   // Members sections that a public card may point to (see src/members/route.ts and MembersArea.tsx).
-  const MEMBERS_TARGETS = ['members/nine', 'members/heaven', 'members/manifestation'];
+  const MEMBERS_TARGETS = ['members/nine', 'members/heaven', 'members/manifestation', 'members/warfare'];
   it.each(contentFiles)('%s points only to real pages, with no duplicates', (file) => {
     const stage = readJson(`content/${file}`) as Stage;
     const links = stage.intro.links ?? [];
@@ -89,10 +89,10 @@ describe('"go further" cards', () => {
       expect(l.to.startsWith('members/'), l.to).toBe(l.members === true);
     }
   });
-  it('no stage intro still says "in the path menu"', () => {
-    for (const file of stageFiles) {
-      const stage = readJson(`content/stages/${file}`) as Stage;
-      for (const p of stage.intro.guide) expect(p, file).not.toMatch(/path menu|Mentorship students/);
+  it('no intro still points to pages "in the path menu" or "beside the path" in prose', () => {
+    for (const file of contentFiles) {
+      const stage = readJson(`content/${file}`) as Stage;
+      for (const p of stage.intro.guide) expect(p, file).not.toMatch(/path menu|page beside the path|Mentorship students/);
     }
   });
 });
