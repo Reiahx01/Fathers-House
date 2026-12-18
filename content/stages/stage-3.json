@@ -17,9 +17,35 @@
       "Duamutef is the third of the four Sons of Heru. In his teaching it stands for fire and the stomach, energy and creativity. Its color is red.",
       "This stage is about seeing. He teaches that what was invisible to Hapi becomes visible to Duamutef, and the line between the natural and the spiritual starts to blur. Here you practice noticing who is already with you.",
       "Go at your own pace. Some people see quickly and some don’t. He says whatever sense already works for you is the doorway to the others.",
-      "There's a whole page on seeing in the spirit, in the path menu: Seeing in the spirit. It covers light and colour, peripheral sight, seeing in memory, feeling, knowing, and dreams.",
-      "Once you start seeing, you may notice beings that aren't holy. Seeing isn't engaging. Two pages in the path menu cover this: Demons & Nephilim, and Spiritual warfare.",
-      "Mentorship students: the members area has a Manifestation page that walks you through his steps from spirit to soul to body, with a garden to track what you're growing."
+      "Once you start seeing, you may notice beings that aren't holy. Seeing isn't engaging."
+    ],
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "seeing",
+        "icon": "👁️",
+        "title": "Seeing in the spirit",
+        "text": "Light and colour, peripheral sight, seeing in memory, feeling, knowing, and dreams."
+      },
+      {
+        "to": "demons",
+        "icon": "🕊️",
+        "title": "Demons & Nephilim",
+        "text": "What they are, and why you don't have to be afraid."
+      },
+      {
+        "to": "warfare",
+        "icon": "🛡️",
+        "title": "Spiritual warfare",
+        "text": "Wisdom, discernment, armor and freedom."
+      },
+      {
+        "to": "members/manifestation",
+        "icon": "✨",
+        "title": "Manifestation",
+        "text": "For mentorship students: his steps from spirit to soul to body, with a garden to track what you're growing.",
+        "members": true
+      }
     ]
   },
   "care": {

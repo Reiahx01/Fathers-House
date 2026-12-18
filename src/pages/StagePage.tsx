@@ -15,6 +15,7 @@ import { QuoteBlock } from '../components/QuoteBlock';
 import { RichText } from '../features/glossary/GlossaryContext';
 import { SayButton } from '../components/SayButton';
 import { SupportCard } from '../features/support/SupportCard';
+import { GoLinks } from '../features/golinks/GoLinks';
 
 export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
   const { site } = useApp();
@@ -79,6 +80,9 @@ export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: bo
           </p>
         ))}
         {stage.intro.heart_line ? <QuoteBlock quote={stage.intro.heart_line} videoOpen={stage.intro.heart_line_video_open === true} /> : null}
+        {stage.intro.links ? (
+          <GoLinks label={stage.intro.links_label ?? site.ui.shell.intro_label} links={stage.intro.links} membersTag={site.ui.shell.members_link} />
+        ) : null}
       </section>
       {stage.page.layout.map((id) => {
         const SectionComponent = SECTION_COMPONENTS[id];

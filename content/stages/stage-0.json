@@ -16,7 +16,7 @@
       "This is the doorway. There’s nothing to earn here and nowhere to travel.",
       "He teaches that you’re never outside God’s presence. What changes is how aware you are of it.",
       "So we start small: sit, talk, and listen, like you would with family.",
-      "Talking and listening is the heart of prayer. For more, see Prayer in the path menu."
+      "Talking and listening is the heart of prayer."
     ],
     "heart_line": {
       "text": "It’s not a matter of distance. It’s a matter of awareness.",
@@ -26,7 +26,16 @@
       "start_s": 658,
       "confirmed": true
     },
-    "heart_line_video_open": true
+    "heart_line_video_open": true,
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "prayer",
+        "icon": "🙏🏾",
+        "title": "Prayer",
+        "text": "More on talking with the Royal Family, and letting them reach you."
+      }
+    ]
   },
   "cards": [
     {

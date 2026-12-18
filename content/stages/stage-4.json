@@ -16,9 +16,29 @@
     "guide": [
       "Qebehsenuef is the fourth and last of the Sons of Heru. In his teaching it stands for water and purity, in how you see and how you live.",
       "This stage is about dwelling. Where Duamutef could see and sometimes reach the heavens, he teaches that Qebehsenuef lives in them and functions from them. He calls it the full return: the son comes back in the form of the Father.",
-      "There’s nothing to earn here. He teaches that you’re already seated in heavenly places. This stage is about getting comfortable living there, one ordinary day at a time.",
-      "Two pages in the path menu go further into this: The heavens (the seven heavens and the storehouses) and Immortality (life as the original offer).",
-      "Mentorship students: the members area has a section on accessing heaven, with four ways in and a guided journey up the seven heavens."
+      "There’s nothing to earn here. He teaches that you’re already seated in heavenly places. This stage is about getting comfortable living there, one ordinary day at a time."
+    ],
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "heavens",
+        "icon": "🌌",
+        "title": "The heavens",
+        "text": "The seven heavens and the storehouses."
+      },
+      {
+        "to": "immortality",
+        "icon": "♾️",
+        "title": "Immortality",
+        "text": "Life as the original offer."
+      },
+      {
+        "to": "members/heaven",
+        "icon": "🚪",
+        "title": "Accessing heaven",
+        "text": "For mentorship students: four ways in and a guided journey up the seven heavens.",
+        "members": true
+      }
     ]
   },
   "cards": [

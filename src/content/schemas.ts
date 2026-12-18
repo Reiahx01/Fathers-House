@@ -61,6 +61,19 @@ const care: Schema = { type: 'object', props: { title: shortText, text, help: { 
 const labelled: Schema = { type: 'object', props: { label: shortText, detail: text } };
 const choice: Schema = { type: 'object', props: { id: { type: 'string', pattern: /^[a-z_]+$/ }, label: shortText } };
 
+export const goLink: Schema = {
+  type: 'object',
+  props: {
+    to: { type: 'string', pattern: /^(members\/)?[a-z0-9-]+$/ },
+    icon: { type: 'string', min: 1, max: 8 },
+    title: shortText,
+    text,
+    members: 'boolean',
+  },
+  optional: ['members'],
+  extra: false,
+};
+
 export const stage: Schema = {
   type: 'object',
   props: {
@@ -71,8 +84,15 @@ export const stage: Schema = {
     color: shortText,
     intro: {
       type: 'object',
-      props: { his_words: quote, guide: { type: 'array', items: text, min: 1 }, heart_line: quote, heart_line_video_open: 'boolean' },
-      optional: ['heart_line', 'heart_line_video_open'],
+      props: {
+        his_words: quote,
+        guide: { type: 'array', items: text, min: 1 },
+        heart_line: quote,
+        heart_line_video_open: 'boolean',
+        links_label: shortText,
+        links: { type: 'array', items: goLink, min: 1, max: 6 },
+      },
+      optional: ['heart_line', 'heart_line_video_open', 'links_label', 'links'],
     },
     care,
     cards: { type: 'array', items: card, min: 1 },

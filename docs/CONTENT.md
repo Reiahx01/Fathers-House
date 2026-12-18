@@ -46,3 +46,6 @@ All visible words live in `content/`. Code never contains copy.
 
 ## Focus pages
 `content/focus/<slug>.json` is a page beside the path, routed at `#/<slug>`. It uses the same schema and checks as a stage (the file name must match `slug`, and it can't be named like a stage). List it in `site.json` under `ui.nav.extras` so it shows in the path menu.
+
+## "Go further" cards
+A stage (or focus page) can end its introduction with cards to other pages: `intro.links_label` (e.g. "Go further") and `intro.links`, a list of `{ to, icon, title, text, members? }`. `to` is a route without `#/`: a page beside the path (`prayer`) or a members section (`members/nine`, `members/heaven`, `members/manifestation`; set `members: true`, which shows the 🔒 Members tag). Card text is plain (no glossary links). `tests/content.test.ts` checks every target exists, and stage intros no longer point to pages "in the path menu" in prose.

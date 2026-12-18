@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.33.0 — 2026-12-18
+- Stage intros: the "see … in the path menu" and "Mentorship students" sentences are now **"Go further" cards** at the end of each introduction (icon, title, one line, a 🔒 Members tag on members sections). Stage 0 → Prayer; 1 → Demons & Nephilim, Spiritual warfare, the nine parts of the self; 2 → Tongues & interpretation, Prayer; 3 → Seeing in the spirit, Demons & Nephilim, Spiritual warfare, Manifestation; 4 → The heavens, Immortality, Accessing heaven. New `src/features/golinks/GoLinks.tsx`, optional `intro.links_label` / `intro.links` in the content schema, and a content test that every card points to a real page.
+
 ## 0.32.2 — 2026-12-18
 - Stage intros now point mentorship students to members sections: Stage 1 · Imsety → the nine parts of the self; Stage 3 · Duamutef → Manifestation; Stage 4 · Qebehsenuef → accessing heaven. Plain text lines only; no members content is shown publicly.
 

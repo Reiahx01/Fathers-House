@@ -313,13 +313,32 @@ export interface StagePageConfig {
   fruit?: FruitConfig;
 }
 
+export interface GoLink {
+  /** Route without "#/", e.g. "prayer" or "members/nine". */
+  to: string;
+  icon: string;
+  title: string;
+  text: string;
+  /** True for a members section (shows the lock tag). */
+  members?: boolean;
+}
+
 export interface Stage {
   n: number;
   slug: string;
   name: string;
   subtitle?: string;
   color: string;
-  intro: { his_words: Quote; guide: string[]; heart_line?: Quote; heart_line_video_open?: boolean };
+  intro: {
+    his_words: Quote;
+    guide: string[];
+    heart_line?: Quote;
+    heart_line_video_open?: boolean;
+    /** Label shown above the "go further" cards. */
+    links_label?: string;
+    /** Cards to other pages: a page beside the path ("prayer") or a members section ("members/nine"). */
+    links?: GoLink[];
+  };
   care?: Care;
   cards: Card[];
   practices: Practice[];
