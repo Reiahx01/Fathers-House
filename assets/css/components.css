@@ -648,3 +648,17 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
   .w-ball-sm { display: none; }
   .id-scene.passing:not(.covered) .id-shadow { left: 40%; opacity: 0.9; }
 }
+
+/* ---- v0.45.1: shield styles scoped so the Layers section's .w-ring/.w-core can't override them ---- */
+.w-shield { width: 260px; height: 260px; }
+.w-shield.is-home { width: 300px; height: 300px; }
+.w-shield .w-core { position: relative; inset: auto; display: block; font-size: 92px; line-height: 1; color: inherit;
+  filter: drop-shadow(0 0 16px color-mix(in srgb, var(--accent) 70%, transparent)); }
+.w-shield.is-home .w-core { font-size: 104px; }
+.w-shield .w-ring { position: absolute; inset: 0; background: radial-gradient(circle, color-mix(in srgb, var(--accent) 10%, transparent) 55%, transparent 72%);
+  border: 4px solid transparent; border-top-color: var(--accent); border-right-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  box-shadow: 0 0 30px color-mix(in srgb, var(--accent) 55%, transparent), inset 0 0 26px color-mix(in srgb, var(--accent) 30%, transparent); opacity: 1; transform: none; }
+.w-shield .w-ring-2 { inset: 24px; background: none; border-top-color: transparent; border-bottom-color: var(--accent); border-left-color: color-mix(in srgb, var(--accent) 60%, transparent); opacity: 0.9; }
+.w-shield .w-ball { width: 22px; height: 22px; margin-left: -11px; top: -11px; }
+.w-shield .w-ball-sm { width: 12px; height: 12px; margin-left: -6px; top: -6px; }
+@media (max-width: 400px) { .w-shield { width: 220px; height: 220px; } .w-shield .w-core { font-size: 76px; } .w-shield.is-home { width: 250px; height: 250px; } }

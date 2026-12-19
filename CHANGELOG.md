@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.45.1 — 2026-12-19
+- Warfare, the spinning shield: the person (or home) is now large (92 px, was showing at 26 px) and the rings are brighter with a soft glow. Cause: the "peel the layers" section reuses the `.w-ring` / `.w-core` class names and its later rules were overriding the shield; the shield's rules are now scoped under `.w-shield`. Shield is a bit bigger overall (260 px; 300 px around the home), with a smaller size on narrow phones.
+
 ## 0.45.0 — 2026-12-19
 - Warfare, the spinning shield: a **ball of light now circles you (or your home)**, with a smaller one counter-orbiting. It drifts slowly before you start, and each ⚡ "Spin faster" tap speeds it up along with the rings.
 - One more visual on each of the other side pages, built from that page's own cards and reusing their checked quotes:
