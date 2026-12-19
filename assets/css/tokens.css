@@ -22,6 +22,7 @@
   --stage-6: #9ad1ff;
   --stage-7: #c3a6ff;
   --stage-8: #7fd6c2;
+  --stage-9: #f2d38a;
   --accent: var(--stage-0); /* set per page from the stage number */
 
   /* type */

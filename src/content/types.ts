@@ -255,6 +255,104 @@ export interface FragranceCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Times & seasons page: a live dial of the watches of the night and the hours of the day. */
+export interface WatchesCopy extends SectionCopy {
+  parts: { id: string; from: number; kind: 'night' | 'day'; name: string; note: string; ref: string }[];
+  now: string;
+  next: string;
+  night_label: string;
+  day_label: string;
+  keep: string;
+  kept: string;
+  kept_count: string;
+  saved: string;
+  sunset: string;
+}
+
+/** Times & seasons page: the twelve signs on a wheel, with the Hebrew month and tribe tradition pairs with each. */
+export interface SkyCopy extends SectionCopy {
+  signs: { id: string; name: string; glyph: string; start: [number, number]; dates: string; month: string; tribe: string; note?: string }[];
+  ring_label: string;
+  now_tag: string;
+  birth_tag: string;
+  month_label: string;
+  tribe_label: string;
+  set_birth: string;
+  unset_birth: string;
+  now_line: string;
+  note: string;
+}
+
+/** Times & seasons page: the Hebrew calendar, computed: today, the feasts to come, and this year's months. */
+export interface MonthsCopy extends SectionCopy {
+  /** Month names by number ("1" = Nisan … "13" = Adar II; "12L" = Adar I in a leap year). */
+  names: Record<string, string>;
+  feasts: { id: string; name: string; month: number; day: number; days: number; note: string; ref: string }[];
+  today: string;
+  leap: string;
+  common: string;
+  evening: string;
+  feasts_heading: string;
+  in_days: string;
+  tomorrow: string;
+  today_tag: string;
+  ongoing: string;
+  months_heading: string;
+  month_col: string;
+  starts_col: string;
+  days_col: string;
+  this_month: string;
+  note: string;
+}
+
+/** Spiritual warfare page: walk your home on a floor plan, plus home habits. */
+export interface HomeCopy extends SectionCopy {
+  plan_label: string;
+  spots: { id: string; label: string; kind: 'door' | 'window' | 'room'; x: number; y: number }[];
+  progress: string;
+  done: string;
+  habits_heading: string;
+  habits: { id: string; label: string; detail: string }[];
+  after_guests: string;
+  reset: string;
+  saved: string;
+  quote: Quote;
+}
+
+/** Spiritual warfare page: peel the layers (what shows → the strong man → the open door), then the tells. */
+export interface LayersCopy extends SectionCopy {
+  layers: { id: string; label: string; text: string }[];
+  step: string;
+  peel: string;
+  back: string;
+  start_over: string;
+  tells_heading: string;
+  tells: { label: string; text: string }[];
+  quote: Quote;
+}
+
+/** Demons page: the kinds of being under the umbrella word. */
+export interface UmbrellaCopy extends SectionCopy {
+  word: string;
+  kinds: { id: string; label: string; text: string; quote?: Quote }[];
+  pick: string;
+  seen: string;
+}
+
+/** Demons page: what feeds them and what starves them. */
+export interface FeedCopy extends SectionCopy {
+  states: { id: string; label: string; feeds: boolean }[];
+  feeds_label: string;
+  starves_label: string;
+  idle: string;
+  fed: string;
+  starving: string;
+  even: string;
+  reset: string;
+  note: string;
+  quote: Quote;
+}
+
 /** Home page: a dismissible notice from Nelson with a donation link (an outside page; the site handles no money). */
 export interface SupportCopy {
   id: string;
@@ -302,6 +400,13 @@ export interface SectionsCopy {
   courts?: CourtsCopy;
   reread?: RereadCopy;
   fragrance?: FragranceCopy;
+  watches?: WatchesCopy;
+  sky?: SkyCopy;
+  months?: MonthsCopy;
+  home?: HomeCopy;
+  layers?: LayersCopy;
+  umbrella?: UmbrellaCopy;
+  feed?: FeedCopy;
 }
 
 export interface StagePageConfig {

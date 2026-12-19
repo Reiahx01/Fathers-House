@@ -1,0 +1,586 @@
+{
+  "n": 9,
+  "slug": "times",
+  "name": "Times & seasons",
+  "subtitle": "The watches, the sky and the Hebrew months, live on your device",
+  "color": "dawn",
+  "intro": {
+    "his_words": {
+      "text": "Anything higher than the second heaven has dominion over time completely.",
+      "video_title": "Ascension Codes",
+      "youtube_id": "fUQApU7REX4",
+      "start": "1:30:16",
+      "start_s": 5416,
+      "confirmed": true
+    },
+    "guide": [
+      "This page is mostly tools. A live clock of the watches of the night and the hours of the day, the twelve signs of the sky on a wheel, and the Hebrew calendar with its new moons and feasts, all worked out on your own device.",
+      "The background text is plain history and scripture, not his teaching. Where he's quoted, it's from his public livestream Ascension Codes, where he teaches that time answers to those who live from higher heavens.",
+      "His full teaching on the eight watches, the twelve houses and prayer through the day is a members study wing; there's a card for it below."
+    ],
+    "heart_line": {
+      "text": "So time and space becomes subservient to that which lives above it.",
+      "video_title": "Ascension Codes",
+      "youtube_id": "fUQApU7REX4",
+      "start": "1:29:13",
+      "start_s": 5353,
+      "confirmed": true
+    },
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "prayer",
+        "icon": "🙏🏾",
+        "title": "Prayer",
+        "text": "Talk, then listen: prayer as a relationship."
+      },
+      {
+        "to": "heavens",
+        "icon": "🌌",
+        "title": "The heavens",
+        "text": "Seven heavens, and the seat that's already yours."
+      },
+      {
+        "to": "members/times-seasons",
+        "icon": "⏳",
+        "title": "Times, Seasons & Prayer",
+        "text": "For mentorship students: his eight watches, the twelve houses and the stages of prayer, as a study wing.",
+        "members": true
+      }
+    ]
+  },
+  "cards": [
+    {
+      "title": "Two kinds of time",
+      "summary": "Greek has two words for time: chronos, time as it ticks by, and kairos, the right or appointed moment. He calls kairos heaven's time, already finished in eternity, and chronos earth time; a miracle, in his telling, is kairos reaching into chronos.",
+      "quote": {
+        "text": "That's heaven's time. That's eternity's time.",
+        "video_title": "Ascension Codes",
+        "youtube_id": "fUQApU7REX4",
+        "start": "1:22:44",
+        "start_s": 4964,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "The sky as a clock",
+      "summary": "Genesis 1:14 gives the lights in the sky \"for signs, and for seasons, and for days, and years,\" and God asks Job, \"Canst thou bring forth Mazzaroth in his season?\" (Job 38:32). Mazzaroth is usually read as the constellations. Where he was taught in church that the zodiac was off limits, he calls it heavenly technology.",
+      "quote": {
+        "text": "That's heavenly technology.",
+        "video_title": "Ascension Codes",
+        "youtube_id": "fUQApU7REX4",
+        "start": "21:30",
+        "start_s": 1290,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Times that answer to you",
+      "summary": "He teaches that time and space drop off around the second heaven: live from higher than that, and times and seasons answer to you instead of ruling you. That's how he reads Job and the Mazzaroth.",
+      "quote": {
+        "text": "You get to tell Aries what to do.",
+        "video_title": "Ascension Codes",
+        "youtube_id": "fUQApU7REX4",
+        "start": "1:31:21",
+        "start_s": 5481,
+        "confirmed": true
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "t-watch",
+      "title": "Stop at the watch",
+      "why": "A small way to notice time: each time a new watch begins, stop for a few minutes, step out of the rush of the clock and turn your attention to heaven.",
+      "sources": [
+        {
+          "youtube_id": "fUQApU7REX4"
+        }
+      ],
+      "short": {
+        "minutes": 3,
+        "steps": [
+          {
+            "text": "When the clock shows a new watch, stop what you're doing. Notice which watch it is.",
+            "timer": "0:30"
+          },
+          {
+            "text": "Breathe slowly. Let the hurry of the day go quiet.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Say what's on your heart for this watch, out loud or inside.",
+            "timer": "0:45",
+            "phase": "talk"
+          },
+          {
+            "text": "Then listen for a moment before you go back to your day.",
+            "timer": "0:45",
+            "phase": "listen"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 10,
+        "steps": [
+          {
+            "text": "At the start of a watch, find somewhere quiet. Notice the hour and what kind of time it is: evening, night, morning or day.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Breathe slowly and let your body settle.",
+            "timer": "1:30"
+          },
+          {
+            "text": "Thank the Father for the watch that's ending. Name one thing it held.",
+            "timer": "1:30",
+            "phase": "talk"
+          },
+          {
+            "text": "Ask what this watch is for, and offer it to him.",
+            "timer": "2:00",
+            "phase": "talk"
+          },
+          {
+            "text": "Listen. Let anything that comes come, without forcing it.",
+            "timer": "3:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Come back gently and note the time.",
+            "timer": "1:00"
+          }
+        ]
+      },
+      "what_came": "What came at this watch?",
+      "quote": {
+        "text": "I knew that time was subject to me in that space.",
+        "video_title": "Ascension Codes",
+        "youtube_id": "fUQApU7REX4",
+        "start": "1:46:21",
+        "start_s": 6381,
+        "confirmed": true
+      }
+    }
+  ],
+  "ready_when": [
+    {
+      "text": "You notice which watch it is as you go through your day.",
+      "from": {
+        "text": "That's heaven's time. That's eternity's time.",
+        "video_title": "Ascension Codes",
+        "youtube_id": "fUQApU7REX4",
+        "start": "1:22:44",
+        "start_s": 4964,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "The clock feels less like it's chasing you.",
+      "from": {
+        "text": "So time and space becomes subservient to that which lives above it.",
+        "video_title": "Ascension Codes",
+        "youtube_id": "fUQApU7REX4",
+        "start": "1:29:13",
+        "start_s": 5353,
+        "confirmed": true
+      }
+    }
+  ],
+  "journal_prompts": [
+    "Which watch of the day or night do I feel drawn to?",
+    "What happened when I stopped at the watch?",
+    "Which feast or new moon is coming, and what would I like it to mean for me?"
+  ],
+  "safety": "Go gently. Stopping for a few minutes is enough; you never have to give up sleep to keep a watch.",
+  "page": {
+    "kicker": "Beside the path",
+    "layout": [
+      "watches",
+      "sky",
+      "months",
+      "cards",
+      "practices",
+      "ready",
+      "journal"
+    ],
+    "sections": {
+      "watches": {
+        "heading": "The watches, right now",
+        "lead": "The Gospels count four watches of the night, and the hours of the day from about sunrise. The dial shows the time on this device; tap a watch to read about it and mark the ones you keep.",
+        "parts": [
+          {
+            "id": "evening",
+            "from": 18,
+            "kind": "night",
+            "name": "Evening",
+            "note": "The first watch of the night. In Hebrew reckoning a new day begins here, at evening: \"the evening and the morning were the first day.\"",
+            "ref": "Mark 13:35 · Genesis 1:5"
+          },
+          {
+            "id": "midnight",
+            "from": 21,
+            "kind": "night",
+            "name": "Midnight",
+            "note": "The second watch, running to midnight. Paul and Silas were praying and singing hymns at midnight when the prison doors opened.",
+            "ref": "Mark 13:35 · Acts 16:25"
+          },
+          {
+            "id": "cockcrow",
+            "from": 0,
+            "kind": "night",
+            "name": "Cockcrow",
+            "note": "The third watch, after midnight. It takes its name from the rooster; Peter's denial ends with the cock crowing.",
+            "ref": "Mark 13:35 · Mark 14:72"
+          },
+          {
+            "id": "morning",
+            "from": 3,
+            "kind": "night",
+            "name": "Morning",
+            "note": "The fourth watch, before dawn. Jesus came to the disciples walking on the sea \"in the fourth watch of the night.\"",
+            "ref": "Mark 13:35 · Matthew 14:25"
+          },
+          {
+            "id": "first",
+            "from": 6,
+            "kind": "day",
+            "name": "First hours",
+            "note": "Sunrise and the first hours of the day. The Gospels count the day's twelve hours from about sunrise.",
+            "ref": "John 11:9"
+          },
+          {
+            "id": "third",
+            "from": 9,
+            "kind": "day",
+            "name": "Third hour",
+            "note": "About 9 a.m. At Pentecost Peter points out it's only \"the third hour of the day.\"",
+            "ref": "Acts 2:15"
+          },
+          {
+            "id": "sixth",
+            "from": 12,
+            "kind": "day",
+            "name": "Sixth hour",
+            "note": "About noon. Peter went up on the housetop to pray \"about the sixth hour.\"",
+            "ref": "Acts 10:9"
+          },
+          {
+            "id": "ninth",
+            "from": 15,
+            "kind": "day",
+            "name": "Ninth hour",
+            "note": "About 3 p.m., \"the hour of prayer,\" when Peter and John went up to the Temple.",
+            "ref": "Acts 3:1"
+          }
+        ],
+        "now": "Now: {name} · {h} h {m} min left",
+        "next": "Next: {name} at {at}",
+        "night_label": "Watches of the night",
+        "day_label": "Hours of the day",
+        "keep": "I keep this watch",
+        "kept": "I keep this watch",
+        "kept_count": "You're keeping {n} on this device.",
+        "saved": "The watches you keep are saved on this device only.",
+        "sunset": "The real watches follow sunset and sunrise, not the clock; the dial uses 6 p.m. and 6 a.m., the usual round numbers."
+      },
+      "sky": {
+        "heading": "The twelve signs",
+        "lead": "The twelve signs of the sky round the year. Tap one for the Hebrew month and the tribe of Israel that later Jewish tradition pairs with it. Today's sign glows; you can mark your birth sign.",
+        "ring_label": "The twelve signs",
+        "signs": [
+          {
+            "id": "aries",
+            "name": "Aries",
+            "glyph": "♈",
+            "start": [
+              3,
+              21
+            ],
+            "dates": "Mar 21 – Apr 19",
+            "month": "Nisan",
+            "tribe": "Judah"
+          },
+          {
+            "id": "taurus",
+            "name": "Taurus",
+            "glyph": "♉",
+            "start": [
+              4,
+              20
+            ],
+            "dates": "Apr 20 – May 20",
+            "month": "Iyar",
+            "tribe": "Issachar"
+          },
+          {
+            "id": "gemini",
+            "name": "Gemini",
+            "glyph": "♊",
+            "start": [
+              5,
+              21
+            ],
+            "dates": "May 21 – Jun 20",
+            "month": "Sivan",
+            "tribe": "Zebulun"
+          },
+          {
+            "id": "cancer",
+            "name": "Cancer",
+            "glyph": "♋",
+            "start": [
+              6,
+              21
+            ],
+            "dates": "Jun 21 – Jul 22",
+            "month": "Tammuz",
+            "tribe": "Reuben"
+          },
+          {
+            "id": "leo",
+            "name": "Leo",
+            "glyph": "♌",
+            "start": [
+              7,
+              23
+            ],
+            "dates": "Jul 23 – Aug 22",
+            "month": "Av",
+            "tribe": "Simeon",
+            "note": "Jacob calls Judah \"a lion's whelp\" (Genesis 49:9), so some pair Judah with Leo instead. He does: \"There is no Judah without the blessing of Leo\" (Ascension Codes)."
+          },
+          {
+            "id": "virgo",
+            "name": "Virgo",
+            "glyph": "♍",
+            "start": [
+              8,
+              23
+            ],
+            "dates": "Aug 23 – Sep 22",
+            "month": "Elul",
+            "tribe": "Gad"
+          },
+          {
+            "id": "libra",
+            "name": "Libra",
+            "glyph": "♎",
+            "start": [
+              9,
+              23
+            ],
+            "dates": "Sep 23 – Oct 22",
+            "month": "Tishrei",
+            "tribe": "Ephraim"
+          },
+          {
+            "id": "scorpio",
+            "name": "Scorpio",
+            "glyph": "♏",
+            "start": [
+              10,
+              23
+            ],
+            "dates": "Oct 23 – Nov 21",
+            "month": "Cheshvan",
+            "tribe": "Manasseh"
+          },
+          {
+            "id": "sagittarius",
+            "name": "Sagittarius",
+            "glyph": "♐",
+            "start": [
+              11,
+              22
+            ],
+            "dates": "Nov 22 – Dec 21",
+            "month": "Kislev",
+            "tribe": "Benjamin"
+          },
+          {
+            "id": "capricorn",
+            "name": "Capricorn",
+            "glyph": "♑",
+            "start": [
+              12,
+              22
+            ],
+            "dates": "Dec 22 – Jan 19",
+            "month": "Tevet",
+            "tribe": "Dan"
+          },
+          {
+            "id": "aquarius",
+            "name": "Aquarius",
+            "glyph": "♒",
+            "start": [
+              1,
+              20
+            ],
+            "dates": "Jan 20 – Feb 18",
+            "month": "Shevat",
+            "tribe": "Asher"
+          },
+          {
+            "id": "pisces",
+            "name": "Pisces",
+            "glyph": "♓",
+            "start": [
+              2,
+              19
+            ],
+            "dates": "Feb 19 – Mar 20",
+            "month": "Adar",
+            "tribe": "Naphtali"
+          }
+        ],
+        "now_tag": "now",
+        "birth_tag": "my birth sign",
+        "month_label": "Hebrew month",
+        "tribe_label": "Tribe",
+        "set_birth": "This is my birth sign",
+        "unset_birth": "Clear my birth sign",
+        "now_line": "The sun is in {name} now (by the usual dates).",
+        "note": "The dates are the usual Western ones; the stars themselves have drifted about a sign since they were set. The pairings aren't in the Bible: the months come from the Sefer Yetzirah, and the tribes follow the order of Israel's camps in Numbers 2. Other lists differ."
+      },
+      "months": {
+        "heading": "The Hebrew months",
+        "lead": "The Hebrew calendar follows the moon and is kept in step with the sun by adding a month seven years in nineteen. Here's today's date on it, the feasts still to come, and the day each new moon begins this year.",
+        "names": {
+          "1": "Nisan",
+          "2": "Iyar",
+          "3": "Sivan",
+          "4": "Tammuz",
+          "5": "Av",
+          "6": "Elul",
+          "7": "Tishrei",
+          "8": "Cheshvan",
+          "9": "Kislev",
+          "10": "Tevet",
+          "11": "Shevat",
+          "12": "Adar",
+          "12L": "Adar I",
+          "13": "Adar II"
+        },
+        "feasts": [
+          {
+            "id": "passover",
+            "name": "Passover",
+            "month": 1,
+            "day": 14,
+            "days": 1,
+            "note": "The lamb at twilight on the 14th of the first month, remembering the night Israel left Egypt.",
+            "ref": "Leviticus 23:5 · Exodus 12"
+          },
+          {
+            "id": "unleavened",
+            "name": "Unleavened Bread",
+            "month": 1,
+            "day": 15,
+            "days": 7,
+            "note": "Seven days of bread without yeast, straight after Passover.",
+            "ref": "Leviticus 23:6–8"
+          },
+          {
+            "id": "weeks",
+            "name": "Weeks (Shavuot, Pentecost)",
+            "month": 3,
+            "day": 6,
+            "days": 1,
+            "note": "Fifty days counted from Passover week; the Spirit came on this day in Acts 2. The date is the usual Jewish one.",
+            "ref": "Leviticus 23:15–21 · Acts 2:1"
+          },
+          {
+            "id": "trumpets",
+            "name": "Trumpets (Rosh Hashanah)",
+            "month": 7,
+            "day": 1,
+            "days": 2,
+            "note": "A day of blowing trumpets on the first of the seventh month, kept today as the Jewish New Year, over two days.",
+            "ref": "Leviticus 23:24"
+          },
+          {
+            "id": "atonement",
+            "name": "Day of Atonement (Yom Kippur)",
+            "month": 7,
+            "day": 10,
+            "days": 1,
+            "note": "The holiest day of the year: a day of rest and fasting, when the high priest entered the Holy of Holies.",
+            "ref": "Leviticus 16 · Leviticus 23:27"
+          },
+          {
+            "id": "tabernacles",
+            "name": "Tabernacles (Sukkot)",
+            "month": 7,
+            "day": 15,
+            "days": 7,
+            "note": "Seven days living in booths, remembering the wilderness; Jesus went up to Jerusalem for it.",
+            "ref": "Leviticus 23:34–43 · John 7"
+          },
+          {
+            "id": "eighth",
+            "name": "The Eighth Day (Shemini Atzeret)",
+            "month": 7,
+            "day": 22,
+            "days": 1,
+            "note": "The closing day after Tabernacles, \"that great day of the feast.\"",
+            "ref": "Leviticus 23:36 · John 7:37"
+          },
+          {
+            "id": "hanukkah",
+            "name": "Hanukkah (Dedication)",
+            "month": 9,
+            "day": 25,
+            "days": 8,
+            "note": "Not one of the Leviticus feasts: eight days remembering the Temple rededicated in 164 BC. Jesus was in the Temple at this feast.",
+            "ref": "1 Maccabees 4:52–59 · John 10:22"
+          },
+          {
+            "id": "purim",
+            "name": "Purim",
+            "month": 12,
+            "day": 14,
+            "days": 1,
+            "note": "Remembers Esther and the rescue of the Jews in Persia. In a leap year it's in Adar II.",
+            "ref": "Esther 9:20–28"
+          }
+        ],
+        "today": "{day} {month} {year}",
+        "leap": "{year} is a leap year, with two months of Adar.",
+        "common": "{year} is a common year of twelve months.",
+        "evening": "Hebrew days begin at sunset, so after dark it's already the next day.",
+        "feasts_heading": "Feasts coming up",
+        "in_days": "in {n} days",
+        "tomorrow": "tomorrow",
+        "today_tag": "today",
+        "ongoing": "on now · day {day} of {days}",
+        "months_heading": "The months of {year}",
+        "month_col": "Month",
+        "starts_col": "New moon (1st day)",
+        "days_col": "Days",
+        "this_month": "this month",
+        "note": "Each date is the day itself; it begins at sunset the evening before. This is the fixed Jewish calendar, traditionally dated to 359 AD. In the Bible a month began when the new moon was seen, so a sighting can fall a day either side."
+      },
+      "cards": {
+        "heading": "In his words",
+        "lead": "Three short cards from his public livestream Ascension Codes."
+      },
+      "practices": {
+        "heading": "Practice",
+        "lead": "One small practice for any watch. Choose short or deeper, and begin.",
+        "short": "Short · about {m} min",
+        "deeper": "Deeper · about {m} min",
+        "begin": "Begin",
+        "length_label": "Length"
+      },
+      "ready": {
+        "heading": "Signs it's growing",
+        "lead": "Not a test. Tick what feels true."
+      },
+      "journal": {
+        "heading": "Your journal"
+      }
+    }
+  }
+}

@@ -440,9 +440,11 @@
       "care",
       "cards",
       "doors",
+      "layers",
       "discern",
       "armor",
       "shield",
+      "home",
       "practices",
       "rank",
       "ready",
@@ -934,6 +936,170 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "home": {
+        "heading": "Walk your home",
+        "lead": "He teaches that your home matters in warfare: cleanse it physically and spiritually, anoint its edges, doors and windows, and do it again after guests. Tap each place on the plan as you walk it.",
+        "plan_label": "Your home, room by room",
+        "spots": [
+          {
+            "id": "front",
+            "label": "Front door",
+            "kind": "door",
+            "x": 30,
+            "y": 94
+          },
+          {
+            "id": "back",
+            "label": "Back door",
+            "kind": "door",
+            "x": 96,
+            "y": 56
+          },
+          {
+            "id": "win1",
+            "label": "Front windows",
+            "kind": "window",
+            "x": 4,
+            "y": 22
+          },
+          {
+            "id": "win2",
+            "label": "Back windows",
+            "kind": "window",
+            "x": 74,
+            "y": 6
+          },
+          {
+            "id": "living",
+            "label": "Living room",
+            "kind": "room",
+            "x": 28,
+            "y": 72
+          },
+          {
+            "id": "kitchen",
+            "label": "Kitchen",
+            "kind": "room",
+            "x": 84,
+            "y": 76
+          },
+          {
+            "id": "bedroom",
+            "label": "Bedroom",
+            "kind": "room",
+            "x": 27,
+            "y": 30
+          },
+          {
+            "id": "other",
+            "label": "Other rooms",
+            "kind": "room",
+            "x": 75,
+            "y": 30
+          },
+          {
+            "id": "edges",
+            "label": "The edges",
+            "kind": "room",
+            "x": 52,
+            "y": 52
+          }
+        ],
+        "progress": "{n} of {total} places walked.",
+        "done": "✦ The whole house is walked and anointed.",
+        "habits_heading": "Habits for the home",
+        "habits": [
+          {
+            "id": "clean",
+            "label": "Clean it, physically too",
+            "detail": "A cleansing is physical as well as spiritual; clutter and stale rooms count. Rearranging a room that feels stuck is part of it."
+          },
+          {
+            "id": "guests",
+            "label": "Again after guests",
+            "detail": "People bring things in with them. Cleanse again after visitors, and when you first move in."
+          },
+          {
+            "id": "gifts",
+            "label": "Check the gifts",
+            "detail": "He teaches that gifts can carry spirits. Ask Holy Spirit about anything that doesn't sit right."
+          },
+          {
+            "id": "peace",
+            "label": "Make up before sleep",
+            "detail": "Couples: settle an argument before bed rather than sleeping on it."
+          }
+        ],
+        "after_guests": "After guests: walk it again",
+        "reset": "Clear everything",
+        "saved": "Saved on this device only.",
+        "quote": {
+          "text": "Your habits set the tone for what's allowed to interact with you on a baseline.",
+          "video_title": "Spiritual Warfare & Deliverance Course- Class 5",
+          "youtube_id": "oNtZ3L8yXdQ",
+          "start": "8:43",
+          "start_s": 523,
+          "confirmed": true
+        }
+      },
+      "layers": {
+        "heading": "Peel the layers",
+        "lead": "What you see first is rarely the whole story. He teaches you to look underneath: what shows, what drives it, and what keeps it legal. Peel one layer at a time.",
+        "layers": [
+          {
+            "id": "shows",
+            "label": "What shows",
+            "text": "The loud part: anger, fear, thrashing or a voice. He warns you can't go by manifestations; they tell you something is there, not what it is."
+          },
+          {
+            "id": "why",
+            "label": "What it might be",
+            "text": "It could be a demon, a wounded soul, the body (a brain or chemistry that needs a doctor), or simply habits and no boundaries. Discernment comes first, every time."
+          },
+          {
+            "id": "strong",
+            "label": "The strong man",
+            "text": "If it is a spirit, there's rarely only one, and the lead one is often not the obvious one. The visible anger and fear can sit on top of something like rejection."
+          },
+          {
+            "id": "door",
+            "label": "The open door",
+            "text": "Underneath it all is how it got in: an open door or an agreement. Until that's closed and renounced, it can come back. Ask Holy Spirit which door it was."
+          },
+          {
+            "id": "you",
+            "label": "Who you are",
+            "text": "At the centre is you: not the demon, not the wound. Living from your identity and rank is what keeps the doors shut."
+          }
+        ],
+        "step": "Layer {n} of {total}",
+        "peel": "Peel the next layer",
+        "back": "Back",
+        "start_over": "Start again",
+        "tells_heading": "A wounded soul or a demon?",
+        "tells": [
+          {
+            "label": "A wounded soul",
+            "text": "Cries out for help, apologises, asks for forgiveness. It needs healing and gentleness, not commanding."
+          },
+          {
+            "label": "A demon",
+            "text": "Argues, mocks or plays dead to look gone. It responds to authority, not volume."
+          },
+          {
+            "label": "Sometimes both",
+            "text": "A demon can come in through the damage. Then deal with it in layers, and get medical help too when the body or mind is involved."
+          }
+        ],
+        "quote": {
+          "text": "That's not a demon. That's their soul crying out for help.",
+          "video_title": "Spiritual Warfare & Deliverance Course- Class 3",
+          "youtube_id": "LuUZSE2mPck",
+          "start": "49:03",
+          "start_s": 2943,
+          "confirmed": true
+        }
       }
     }
   }

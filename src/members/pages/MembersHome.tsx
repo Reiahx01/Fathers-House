@@ -23,13 +23,14 @@ export function MembersHome() {
     { href: 'tongues', art: '🗣️', title: t('tongues_card'), text: t('tongues_card_text') },
     ...(v.divinity ? [{ href: 'divinity', art: '🌌', title: t('div_card'), text: t('div_card_text') }] : []),
     ...(v.manifest ? [{ href: 'manifestation', art: '✨', title: v.manifest.title, text: v.manifest.labels.home_card ?? '' }] : []),
+    ...(v.war ? [{ href: 'warfare', art: '⚔️', title: v.war.title, text: v.war.labels.home_card ?? '' }] : []),
     ...(v.christ ? [{ href: 'christhood', art: '👑', title: v.christ.title, text: v.christ.labels.home_card ?? '' }] : []),
     ...(v.energy ? [{ href: 'energy', art: '⚡', title: v.energy.title, text: v.energy.labels.home_card ?? '' }] : []),
     ...(v.nine ? [{ href: 'nine', art: '𓂓', title: t('nine_card'), text: t('nine_card_text') }] : []),
     ...(v.heaven ? [{ href: 'heaven', art: '🚪', title: t('heaven_card'), text: t('heaven_card_text') }] : []),
     ...(v.cultures ? [{ href: 'family', art: '👑', title: t('family_card'), text: t('family_card_text') }] : []),
   ];
-  const wings = Object.values(v.wings).filter((w) => !(v.manifest && w.id === 'manifestation'));
+  const wings = Object.values(v.wings).filter((w) => !(v.manifest && w.id === 'manifestation') && !(v.war && w.id === 'warfare'));
   const groups = [...new Set(wings.map((w) => w.group))];
   const noteIds = Object.keys(v.notes).sort((a, b) => (v.notes[a]?.title ?? '').localeCompare(v.notes[b]?.title ?? '', undefined, { sensitivity: 'base' }));
   const notesCount = pageCount(noteIds.length, NOTES_PER_PAGE);

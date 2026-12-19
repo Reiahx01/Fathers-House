@@ -474,6 +474,32 @@ export interface ManifestData {
   labels: Record<string, string>;
 }
 
+/** The interactive Spiritual Warfare page (#/members/warfare). Every word comes from the vault. */
+export interface WarData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  worldsLead: string;
+  worlds: { id: string; name: string; body: string; what: string; ruled: string; note: string }[];
+  tiers: { id: string; tier: string; color: 'red' | 'yellow' | 'blue' | 'top'; ranks: string; does: string }[];
+  powers: { id: string; greek: string; is: string; grows: string; blocked: string }[];
+  deliver: { id: string; title: string; text: string; ask: string }[];
+  protocol: { id: string; title: string; text: string; quote: string }[];
+  tribes: { id: string; name: string; emoji: string; animal: string; method: string; ref: string }[];
+  empire: { rank: string; name: string; note: string }[];
+  empireRules: string[];
+  exercises: { id: string; name: string; emoji: string; steps: string[]; minutes: number; src: string; note?: string; record?: string }[];
+  quiz: { q: string; options: string[]; answer: number; why: string }[];
+  teaching: { n: number; title: string; emoji: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -497,4 +523,5 @@ export interface MembersVault {
   energy?: EnergyData;
   christ?: ChristData;
   manifest?: ManifestData;
+  war?: WarData;
 }

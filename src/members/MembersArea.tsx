@@ -26,6 +26,7 @@ import { NinePage } from './pages/NinePage';
 import { ManifestPage } from './pages/ManifestPage';
 import { EnergyPage } from './pages/EnergyPage';
 import { ChristhoodPage } from './pages/ChristhoodPage';
+import { WarfarePage } from './pages/WarfarePage';
 import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
@@ -68,6 +69,7 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
   }
   else if (route.page === 'note') page = vault.notes[route.id] ? <NotePage id={route.id} page={route.n} /> : <Missing />;
   else if (route.page === 'wing' && route.id === 'manifestation' && vault.manifest && !/\d$/.test(path)) page = <ManifestPage />;
+  else if (route.page === 'wing' && route.id === 'warfare' && vault.war && !/\d$/.test(path)) page = <WarfarePage />;
   else if (route.page === 'wing') page = vault.wings[route.id] ? <WingPage wing={vault.wings[route.id]!} page={route.n} /> : <Missing />;
   else if (route.page === 'divinity') page = vault.divinity ? <DivinityPage /> : <Missing />;
   else if (route.page === 'heaven') page = vault.heaven ? <HeavenPage /> : <Missing />;

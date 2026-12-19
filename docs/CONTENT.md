@@ -49,3 +49,15 @@ All visible words live in `content/`. Code never contains copy.
 
 ## "Go further" cards
 A stage (or focus page) can end its introduction with cards to other pages: `intro.links_label` (e.g. "Go further") and `intro.links`, a list of `{ to, icon, title, text, members? }`. `to` is a route without `#/`: a page beside the path (`prayer`) or a members section (`members/nine`, `members/heaven`, `members/manifestation`; set `members: true`, which shows the 🔒 Members tag). Card text is plain (no glossary links). `tests/content.test.ts` checks every target exists, and stage intros no longer point to pages "in the path menu" in prose.
+
+### Times & seasons, warfare and demons sections (v0.37.0)
+| Section id | Page | Content in `page.sections.<id>` |
+|---|---|---|
+| `watches` | times | `parts` (id, `from` hour, `kind` night/day, name, note, ref) + labels. Saved: `t:watches`. |
+| `sky` | times | `signs` (id, name, glyph, `start` [month, day], dates, month, tribe, note?) + labels. Saved: `t:sky:birth`. |
+| `months` | times | `names` (month number → name; `12L` = Adar I), `feasts` (id, name, month, day, days, note, ref) + labels. Computed on the device. |
+| `layers` | warfare | `layers` (outermost first), `tells`, `quote` + labels. |
+| `home` | warfare | `spots` (x/y in percent on the plan), `habits`, `quote` + labels. Saved: `w:home`, `w:home:habits`. |
+| `umbrella` | demons | `word`, `kinds` (quote optional) + labels. |
+| `feed` | demons | `states` (`feeds` true/false), `quote` + labels. Nothing saved. |
+

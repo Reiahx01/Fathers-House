@@ -348,7 +348,9 @@
     "layout": [
       "care",
       "cards",
+      "umbrella",
       "reread",
+      "feed",
       "practices",
       "ready",
       "journal"
@@ -480,6 +482,141 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "umbrella": {
+        "heading": "Under the umbrella",
+        "lead": "He calls \"demon\" an umbrella term. Each panel is one kind of being he files under it. Tap a kind to read about it.",
+        "word": "demon",
+        "kinds": [
+          {
+            "id": "lesser",
+            "label": "Lesser spirits",
+            "text": "Low-ranking spirits and entities, good or bad. In his telling the old meaning was simply \"lesser than the gods.\"",
+            "quote": {
+              "text": "Just low ranking, lesser spirits, lesser entities all get classified as demons.",
+              "video_title": "Spiritual Warfare & Deliverance Course- Class 2",
+              "youtube_id": "Nh7js1lC1qs",
+              "start": "17:31",
+              "start_s": 1051,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "astral",
+            "label": "Astral entities",
+            "text": "Beings of the astral world, the world of information. Many feed on emotion; panic and paranoia are a meal."
+          },
+          {
+            "id": "made",
+            "label": "Made by us",
+            "text": "Enough people believing or fearing the same thing gives it form in the astral. Some of what torments people was built this way, and can be starved the same way.",
+            "quote": {
+              "text": "we create entities that torture us on a regular basis.",
+              "video_title": "Spiritual Warfare & Deliverance Course- Class 2",
+              "youtube_id": "Nh7js1lC1qs",
+              "start": "21:43",
+              "start_s": 1303,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "evil",
+            "label": "Evil spirits",
+            "text": "Spirits that are simply wicked and predatory. They don't start out physical, though they can take on a form."
+          },
+          {
+            "id": "disembodied",
+            "label": "Disembodied spirits",
+            "text": "His answer about the Nephilim's children in the Book of Enoch: disembodied spirits, in the same place as evil spirits and handled the same way.",
+            "quote": {
+              "text": "another classification of demon, disembodied spirits.",
+              "video_title": "Spiritual Warfare & Deliverance Course- Class 2",
+              "youtube_id": "Nh7js1lC1qs",
+              "start": "26:54",
+              "start_s": 1614,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "negative",
+            "label": "The negative field",
+            "text": "Anything working in force and ferocity. It's about force, not goodness: a bodyguard and a criminal carry the same violence. That's why \"all demons leave\" can send good spirits away too."
+          }
+        ],
+        "pick": "Tap a kind to see what he says about it.",
+        "seen": "You've looked at {n} of {total}."
+      },
+      "feed": {
+        "heading": "Feed it or starve it",
+        "lead": "He teaches that these beings feed on emotional energy, and that you starve them by changing your state and refusing to react. Tick what's true for you today and watch the shadow.",
+        "states": [
+          {
+            "id": "panic",
+            "label": "Panic",
+            "feeds": true
+          },
+          {
+            "id": "paranoia",
+            "label": "Paranoia",
+            "feeds": true
+          },
+          {
+            "id": "fear",
+            "label": "Fear",
+            "feeds": true
+          },
+          {
+            "id": "grief",
+            "label": "Grief held a long time",
+            "feeds": true
+          },
+          {
+            "id": "react",
+            "label": "Reacting to everything",
+            "feeds": true
+          },
+          {
+            "id": "calm",
+            "label": "Calm",
+            "feeds": false
+          },
+          {
+            "id": "no",
+            "label": "Saying no",
+            "feeds": false
+          },
+          {
+            "id": "identity",
+            "label": "Remembering who I am",
+            "feeds": false
+          },
+          {
+            "id": "spirit",
+            "label": "Holy Spirit at peace",
+            "feeds": false
+          },
+          {
+            "id": "joy",
+            "label": "Joy",
+            "feeds": false
+          }
+        ],
+        "feeds_label": "Feeds it",
+        "starves_label": "Starves it",
+        "idle": "Tick what's going on in you today.",
+        "fed": "It's being fed. Name the fear and set it down: that's the first step.",
+        "starving": "It's starving. Keep going.",
+        "even": "Even. A little more calm tips it.",
+        "reset": "Clear",
+        "note": "Nothing here is saved.",
+        "quote": {
+          "text": "your emotional state, all of that is food.",
+          "video_title": "Spiritual Warfare & Deliverance Course- Class 2",
+          "youtube_id": "Nh7js1lC1qs",
+          "start": "26:30",
+          "start_s": 1590,
+          "confirmed": true
+        }
       }
     }
   }

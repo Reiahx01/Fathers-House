@@ -25,6 +25,13 @@ import { StorehousesSection } from '../features/heavens/StorehousesSection';
 import { CourtsSection } from '../features/immortality/CourtsSection';
 import { RereadSection } from '../features/immortality/RereadSection';
 import { FragranceSection } from '../features/immortality/FragranceSection';
+import { WatchesSection } from '../features/times/WatchesSection';
+import { SkySection } from '../features/times/SkySection';
+import { MonthsSection } from '../features/times/MonthsSection';
+import { HomeSection } from '../features/warfare/HomeSection';
+import { LayersSection } from '../features/warfare/LayersSection';
+import { UmbrellaSection } from '../features/demons/UmbrellaSection';
+import { FeedSection } from '../features/demons/FeedSection';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -45,4 +52,11 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   courts: CourtsSection,
   reread: RereadSection,
   fragrance: FragranceSection,
+  watches: WatchesSection,
+  sky: SkySection,
+  months: MonthsSection,
+  home: HomeSection,
+  layers: LayersSection,
+  umbrella: UmbrellaSection,
+  feed: FeedSection,
 };

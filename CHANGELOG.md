@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.37.0 — 2026-12-18
+- New public page **⏳ Times & seasons** (`#/times`, beside the path): a live 24-hour dial of the four watches of the night and the hours of the day (tap a watch, mark the ones you keep), the twelve signs on a wheel with the Hebrew month and tribe that later tradition pairs with each (today's sign, your birth sign), and the Hebrew calendar computed on the device: today's Hebrew date, the feasts still to come (Leviticus 23 feasts, Hanukkah, Purim) with civil dates, and this year's new moons. Background text is scripture and history; six quotes from *Ascension Codes* checked against its captions. A Go further card points to the members Times, Seasons & Prayer wing.
+- Spiritual warfare page: **Peel the layers** (what shows → what it might be → the strong man → the open door → who you are, plus wounded soul vs demon) and **Walk your home** (a floor plan to tap as you cleanse and anoint, home habits, "after guests").
+- Demons & Nephilim page: **Under the umbrella** (tap each kind of being he files under "demon") and **Feed it or starve it** (a shadow that grows or shrinks with what you tick).
+- Members: **⚔️ Spiritual Warfare** is now an interactive page (`#/members/warfare`; teaching pages stay at `#/members/warfare/N`): three worlds, the rank ladder with "where I operate from", five powers and the fears that block them, a step-by-step deliverance with a private log, cast out → invite in → shield, the tribes' ways of warfare, the Empire of Darkness, five exercises with timers, a quiz and a map of the teaching.
+- The Hebrew calendar and Mazzaroth helpers moved to `src/core/` (members imports re-export them).
+
 ## 0.36.4 — 2026-12-18
 - Spirit scene: tighter masks so only the smoke column and the pool surface lift (no ghost of the bowl rising).
 

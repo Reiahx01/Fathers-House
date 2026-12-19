@@ -766,3 +766,39 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 @keyframes en-lift { 0% { transform: translateY(2%) scaleX(0.97); opacity: 0; } 20% { opacity: 0.9; } 100% { transform: translateY(-20%) scaleX(1.12); opacity: 0; } }
 @keyframes en-lift-vap { 0% { transform: translateY(0) scale(1); opacity: 0; } 25% { opacity: 0.75; } 100% { transform: translateY(-11%) scale(1.06, 1.25); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .en-rise { animation: none; opacity: 0; } }
+
+
+/* ---- Spiritual Warfare (members, interactive) ---- */
+.wr-worlds, .wr-rank { display: grid; grid-template-columns: minmax(min(240px, 100%), 320px) 1fr; gap: 16px; align-items: start; }
+@media (max-width: 680px) { .wr-worlds, .wr-rank { grid-template-columns: 1fr; } }
+.wr-stack { display: grid; gap: 6px; }
+.wr-world { display: grid; text-align: left; gap: 2px; padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--line); color: var(--ink); min-height: 64px; }
+.wr-w0 { background: linear-gradient(135deg, rgba(255, 246, 214, 0.22), rgba(242, 179, 71, 0.12)); }
+.wr-w1 { background: linear-gradient(135deg, rgba(154, 209, 255, 0.2), rgba(106, 168, 255, 0.08)); }
+.wr-w2 { background: linear-gradient(135deg, rgba(111, 207, 151, 0.18), rgba(60, 80, 60, 0.12)); }
+.wr-world[aria-pressed='true'] { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 50%, transparent); }
+.wr-wname { font-weight: 600; font-size: 17px; }
+.wr-dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; }
+.wr-dl dt { color: var(--dim); }
+.wr-dl dd { margin: 0; color: var(--soft); }
+.wr-ladder { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.wr-tier { width: 100%; text-align: left; padding: 10px 14px; border-radius: var(--radius-sm); border: 1px solid var(--line); color: var(--ink); min-height: var(--tap); }
+.wr-red { background: rgba(230, 90, 80, 0.16); }
+.wr-yellow { background: rgba(242, 179, 71, 0.18); }
+.wr-blue { background: rgba(106, 168, 255, 0.2); }
+.wr-top { background: linear-gradient(90deg, rgba(195, 166, 255, 0.28), rgba(255, 246, 214, 0.2)); }
+.wr-tier[aria-pressed='true'] { border-color: var(--ink); }
+.wr-tier.is-mine { box-shadow: 0 0 0 2px var(--accent); }
+.wr-power.is-blocked { opacity: 0.7; border-style: dashed; }
+.wr-dots { list-style: none; padding: 0; margin: 0 0 12px; display: flex; gap: 8px; justify-content: center; }
+.wr-dots li { width: 12px; height: 12px; border-radius: 50%; background: var(--line); }
+.wr-dots li.is-done { background: var(--accent); }
+.wr-dots li.is-here { background: var(--ink); }
+.wr-log { list-style: none; padding: 0; margin: 0; }
+.wr-protocol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 0 14px; }
+.wr-protocol .is-done { border-color: var(--accent); }
+.wr-pyramid { display: grid; justify-items: center; gap: 6px; margin: 8px 0 14px; }
+.wr-tierbox { width: var(--w); min-width: min(260px, 100%); text-align: center; padding: 10px 14px; border-radius: var(--radius-sm); background: linear-gradient(180deg, rgba(20, 12, 30, 0.9), rgba(50, 30, 60, 0.6)); border: 1px solid rgba(195, 166, 255, 0.25); }
+.wr-tierbox h3 { margin: 2px 0; }
+.wr-ex.is-open { border-color: var(--accent); }
+.wr-ex ol { padding-left: 1.2em; }
