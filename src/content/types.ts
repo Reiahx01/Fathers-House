@@ -485,6 +485,95 @@ export interface VolumeCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Economy of El: the empire's tiers. */
+export interface EmpireCopy extends SectionCopy {
+  pick: string;
+  tiers: { id: string; icon: string; label: string; style: string; text: string }[];
+  flag: string;
+  quote: Quote;
+}
+
+/** Economy of El: the guided "walk in, look around, thank him" illustration and the thank-you log. */
+export interface ThankWalkCopy extends SectionCopy {
+  steps: { id: 'quiet' | 'palace' | 'look' | 'thank' | 'release' | 'rest'; icon: string; title: string; text: string; principle: string; timer?: number }[];
+  ideas: string[];
+  add_label: string;
+  add_placeholder: string;
+  add: string;
+  none_yet: string;
+  thank_prefix: string;
+  thanked: string;
+  say: string;
+  let_go: string;
+  let_go_done: string;
+  how_cards: string[];
+  start: string;
+  pause: string;
+  resume: string;
+  timer_label: string;
+  done: string;
+  step: string;
+  back: string;
+  next: string;
+  again: string;
+  finish: string;
+  log_heading: string;
+  log_lead: string;
+  log_empty: string;
+  showed: string;
+  showed_on: string;
+  thanked_on: string;
+  remove: string;
+  stats: string;
+  clear_note: string;
+  care: string;
+  quote: Quote;
+}
+
+/** Economy of El: chasing or resting. */
+export interface ChaseCopy extends SectionCopy {
+  slider_label: string;
+  left: string;
+  right: string;
+  stops: { at: number; label: string; text: string }[];
+  quote: Quote;
+}
+
+/** Economy of El: Malachi or Luke 6:38. */
+export interface TwoWaysCopy extends SectionCopy {
+  pick: string;
+  old: { label: string; tag: string; text: string; quote: Quote };
+  new: { label: string; tag: string; text: string; quote: Quote };
+  both: { label: string; text: string; quote: Quote };
+  flags_heading: string;
+  flags: string[];
+}
+
+/** Economy of El: that, not how. */
+export interface ThatHowCopy extends SectionCopy {
+  pick: string;
+  outcomes: string[];
+  hows_label: string;
+  hows: string[];
+  let_go: string;
+  again: string;
+  idle: string;
+  held: string;
+  released: string;
+  flag: string;
+  quote: Quote;
+}
+
+/** Economy of El: this or that. */
+export interface ChooseCopy extends SectionCopy {
+  pick: string;
+  wicked: { label: string; text: string };
+  righteous: { label: string; text: string };
+  idle: string;
+  flag: string;
+  quote: Quote;
+}
+
 /** Home page: a dismissible notice from Nelson with a donation link (an outside page; the site handles no money). */
 export interface SupportCopy {
   id: string;
@@ -550,6 +639,12 @@ export interface SectionsCopy {
   formed?: FormedCopy;
   kairos?: KairosCopy;
   volume?: VolumeCopy;
+  empire?: EmpireCopy;
+  thankwalk?: ThankWalkCopy;
+  chase?: ChaseCopy;
+  twoways?: TwoWaysCopy;
+  thathow?: ThatHowCopy;
+  choose?: ChooseCopy;
 }
 
 export interface StagePageConfig {

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.46.0 — 2026-12-19
+- New public page beside the path: **👑 The Economy of El** (`#/economy`), from his public seminar *The Economy of El - Imperial Keys for Financial Breakthrough* (`L1jvC-7Bruc`, added to the public-source list). 26 quotes, each checked word for word against the captions with its start time.
+  - **Walk in, look around, thank him** (the practical illustration): his steps as a walk through an animated scene: somewhere quiet (timer), into the palace (doors open on a gold floor and the Father on the throne), look around (add what you see, or tap an idea), thank him as already given (each line rises), release the how (the "how" balloons float off), rest with him (timer). Each step carries the manifestation principle behind it. Everything thanked for goes into **My thank-you log** on this device, where you can mark "It showed up".
+  - **The empire, at a glance** (emperor in rest, kings in joy, you and your assignment), **Chasing or resting** (coins run while you chase and gather when you rest), **Two ways money works** (Malachi 3, Luke 6:38, or both at once, with a fact check on tithes), **That, not how** (let go and the "how" cards fly off with the ravens), **This or that** (righteous or wicked wealth), his twelve teaching cards as a path, three practices, signs it's growing and a journal.
+  - Care note first: his money stories are testimonies, not promises; not financial advice; don't quit work, skip bills, take on debt or spend money you don't have "in faith"; debt-help and crisis lines. Fact flags on Deuteronomy 32:8, the tithe passages, 1 Kings 17 and Proverbs 13:22.
+
 ## 0.45.2 — 2026-12-19
 - Members, Accessing heaven: **a goat now hops up the ram's stair** in the artwork, one tread at a time, pauses at the top, turns round and hops back down, on a 16-second loop. It glows when the ram way is chosen. With reduced motion on, it just stands at the foot of the stair.
 

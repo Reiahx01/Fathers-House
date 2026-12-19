@@ -43,6 +43,12 @@ import { DoorpostSection } from '../features/immortality/DoorpostSection';
 import { FormedSection } from '../features/demons/FormedSection';
 import { KairosSection } from '../features/times/KairosSection';
 import { VolumeSection } from '../features/warfare/VolumeSection';
+import { EmpireSection } from '../features/economy/EmpireSection';
+import { ThankWalkSection } from '../features/economy/ThankWalkSection';
+import { ChaseSection } from '../features/economy/ChaseSection';
+import { TwoWaysSection } from '../features/economy/TwoWaysSection';
+import { ThatHowSection } from '../features/economy/ThatHowSection';
+import { ChooseSection } from '../features/economy/ChooseSection';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -81,4 +87,10 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   formed: FormedSection,
   kairos: KairosSection,
   volume: VolumeSection,
+  empire: EmpireSection,
+  thankwalk: ThankWalkSection,
+  chase: ChaseSection,
+  twoways: TwoWaysSection,
+  thathow: ThatHowSection,
+  choose: ChooseSection,
 };
