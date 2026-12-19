@@ -549,4 +549,360 @@ export interface MembersVault {
   manifest?: ManifestData;
   war?: WarData;
   times?: TimesData;
+  energies?: EnergiesData;
+  heru?: HeruData;
+  spirits?: SpiritsData;
+  royal?: RoyalData;
+  kingdom?: KingdomData;
+}
+
+export type EnergiesWorldId = 'natural' | 'astral' | 'spirit';
+
+export interface EnergiesData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  flows: {
+    id: EnergiesWorldId;
+    name: string;
+    emoji: string;
+    symbol: string;
+    quote: string;
+    rows: { k: string; v: string }[];
+    points: { text: string; src: string }[];
+  }[];
+  relations: { title: string; text: string; src: string }[];
+  freq: {
+    laws: { id: string; title: string; text: string; src: string }[];
+    /** Low → high along the dial. */
+    zones: { id: string; label: string; text: string }[];
+    /** "My day" ticks: what he says raises (up) or lowers (down) your frequency. */
+    items: { id: string; dir: 'up' | 'down'; text: string; src: string }[];
+  };
+  tones: { list: { hz: number; meaning: string; word?: boolean }[]; notes: string[]; src: SrcRef[] };
+  exercises: {
+    id: string;
+    name: string;
+    emoji: string;
+    world: EnergiesWorldId | 'any' | 'all';
+    /** Length of the helper timer after the last step (not from his teaching). */
+    minutes: number;
+    steps: string[];
+    note?: string;
+    src: string;
+  }[];
+  feel: { title: string; text: string; src: string }[];
+  mastery: {
+    quote: string;
+    paths: { id: EnergiesWorldId; part: string; way: string }[];
+    points: { text: string; src: string }[];
+  };
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+export interface HeruElement {
+  element: string;
+  elEmoji: string;
+  elId: 'earth' | 'air' | 'fire' | 'water' | 'ether';
+}
+
+export interface HeruSon extends HeruElement {
+  id: string;
+  /** Stage of sonship, 1-4. */
+  n: number;
+  name: string;
+  also: string;
+  head: string;
+  headId: 'man' | 'baboon' | 'jackal' | 'falcon';
+  organ: string;
+  organNote?: string;
+  color: string;
+  /** CSS colour of the drawn jar. */
+  css: string;
+  represents: string;
+  stage: string;
+  tag: string;
+  short: string;
+  dirHis: string;
+  dirEg: string;
+  goddess: string;
+  /** Public stage page, e.g. '#/stage-1'. */
+  href: string;
+  asks: string[];
+  quotes: string[];
+  intent: string;
+  aim: string;
+  signs: { id: string; text: string }[];
+  /** Khepra Ptah's mapping (guest, Metatron Codes 2). */
+  khepra: HeruElement & { meaning: string; practice: string };
+}
+
+export interface HeruData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  sons: HeruSon[];
+  heru: { name: string; head: string; element: string; elEmoji: string; text: string; quote: string; proverb: string; proverbNote: string };
+  khepra: { lead: string; points: string[]; src: SrcRef[] };
+  check: { quote: string; note: string };
+  walk: { minutes: number[] };
+  who: { title: string; text: string; quote?: string }[];
+  botd: {
+    body: { text: string; quote: string; limbs: { id: string; name: string; sons: string[] }[] };
+    cards: { id: string; title: string; text: string; quote?: string }[];
+    src: SrcRef[];
+  };
+  practices: { id: string; son: string; emoji: string; name: string; text: string; src: string; timed: boolean }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+export interface SpiritInfo {
+  id: string;
+  n: number;
+  short: string;
+  name: string;
+  call: string;
+  /** CSS colour of its lamp / band. */
+  color: string;
+  colorName: string;
+  gender: string;
+  domain: string;
+  example: string;
+  pair: string;
+  quote: string;
+  points: string[];
+  gifts: string[];
+  /** What people report when praying in tongues out of it, if anything. */
+  tongues?: string;
+  src: SrcRef[];
+}
+
+/** A guided run through the seven: steps before, one step per Spirit ({name} = its call), steps after. */
+export interface SpiritsRun {
+  id: string;
+  name: string;
+  emoji: string;
+  intro: string;
+  before: string[];
+  each: string;
+  after: string[];
+  /** Show each Spirit's `tongues` note on its step. */
+  showNotes: boolean;
+  src: string;
+}
+
+/** The interactive Seven Spirits page (#/members/seven-spirits). Every word comes from the vault. */
+export interface SpiritsData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  what: {
+    gift: string[];
+    spirit: string[];
+    facts: { id: string; title: string; text: string }[];
+    origins: { id: string; title: string; text: string; src: string }[];
+  };
+  spirits: SpiritInfo[];
+  /** The teams by Spirit id: the Lord alone, then the three pairs. */
+  teams: string[][];
+  prism: { white: string; points: string[]; src: SrcRef[] };
+  school: {
+    adoption: string[];
+    credit: string;
+    path: { id: string; title: string; text: string }[];
+    faq: { q: string; a: string }[];
+    src: SrcRef[];
+  };
+  /** The walk to the menorah: steps ({name} filled), the index of the listening step that has the timer, timer options. */
+  meet: { steps: string[]; stay: number; minutes: number[]; points: string[]; src: SrcRef[] };
+  runs: SpiritsRun[];
+  runMinutes: number[];
+  baptism: { points: string[]; src: SrcRef[] };
+  practices: { id: string; name: string; emoji: string; text: string; src: string }[];
+  others: { name: string; text: string; src: string }[];
+  texts: { name: string; text: string; src: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+export interface RoyalMember {
+  id: string;
+  name: string;
+  emoji: string;
+  /** Other names he gives this member (may be ''). */
+  aka: string;
+  /** One-line office / place in the family. */
+  role: string;
+  text: string;
+  /** His words, verbatim. */
+  quotes: string[];
+  /** Names in other cultures, one line (the full map lives on the cultures page). */
+  elsewhere?: string;
+  /** Drawn under this member's id in the tree. */
+  parent?: string;
+  /** Id of the wife drawn beside this member. */
+  wife?: string;
+  /** For beginners: Mom, Dad, Yeshua (and the Seven) come first. */
+  first?: boolean;
+}
+
+export interface RoyalSide {
+  name: string;
+  emoji: string;
+  tag: string;
+}
+
+export interface RoyalPair {
+  id: string;
+  label: string;
+  a: RoyalSide;
+  b: RoyalSide;
+  rows: { k: string; a: string; b: string }[];
+  list?: { h: string; rows: [string, string][] };
+  notes: string[];
+}
+
+export interface RoyalData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  creation: {
+    steps: { id: string; title: string; text: string; quote?: string; alt?: string }[];
+    worlds: { id: string; name: string; a: string; b: string }[];
+  };
+  family: { members: RoyalMember[] };
+  compare: RoyalPair[];
+  empire: {
+    why: string;
+    tiers: { id: string; rank: string; name: string; text: string; points: string[] }[];
+    /** [point, kingdom, empire] */
+    vs: [string, string, string][];
+  };
+  refine: {
+    steps: { id: string; title: string; text: string; quote?: string }[];
+    restore: string[];
+    remove: string[];
+    quotes: string[];
+  };
+  seat: { steps: { id: string; title: string; text: string }[]; ask: string[] };
+  impart: { steps: string[]; close: string; stay: number; minutes: number[] };
+  practices: { id: string; name: string; emoji: string; text: string; src: string }[];
+  quiz: { q: string; options: string[]; answer: number; why: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+//   royal?: RoyalData;
+
+export interface KingdomGuide {
+  id: string;
+  name: string;
+  emoji: string;
+  lead: string;
+  steps: string[];
+  stay: number;
+  minutes: number;
+  src: string;
+  note?: string;
+}
+
+/** A tappable place on the kingdom map. `x`/`y` are percent positions on the drawing. */
+export interface KingdomPlace {
+  id: string;
+  layer: 'yours' | 'his';
+  name: string;
+  glyph: string;
+  x: number;
+  y: number;
+  text: string;
+  quote?: string;
+  src?: string;
+  locked?: boolean;
+}
+
+export interface KingdomTerraItem {
+  id: string;
+  title: string;
+  text: string;
+}
+
+/** The interactive Kingdom Within & Creating Beings page (#/members/kingdom-within). Every word comes from the vault. */
+export interface KingdomData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  offices: {
+    id: 'king' | 'priest' | 'prophet';
+    name: string;
+    court: string;
+    part: string;
+    rule: string;
+    coach: string;
+    gap: string;
+    def: string[];
+    symbol?: string;
+    payoff?: string;
+    points: string[];
+    quote?: string;
+    src: string;
+  }[];
+  democracy: {
+    chain: string[];
+    fails: string[];
+    protocols: { id: string; level: string; text: string; quote?: string }[];
+    src: string;
+  };
+  map: { layers: { id: 'yours' | 'his'; name: string; lead: string }[]; places: KingdomPlace[] };
+  /** The guided visit to his territory; `places` names the map place lit at each step. */
+  visit: KingdomGuide & { places: string[] };
+  terra: { lead: string; steps: KingdomTerraItem[]; choices: KingdomTerraItem[]; notes: string[]; quote: string; src: string };
+  empire: { id: string; name: string; points: string[]; quote: string; src: string }[];
+  outside: { points: string[]; quote: string; src: string };
+  beings: {
+    quote: string;
+    limits: { id: string; q: string; v: 'yes' | 'no' | 'unlikely'; why: string }[];
+    limitsSrc: string;
+    principles: { title: string; text: string; quote?: string; src: string }[];
+    mine: { id: string; name: string; kind: string; text: string; quote?: string; src: string }[];
+  };
+  belief: {
+    points: string[];
+    quote: string;
+    signs: { id: string; sign: string; who: 'jesus' | 'yeshua' }[];
+    /** How many poured thoughts make the tub "dense" (an illustration only). */
+    dense: number;
+    fix: string;
+    src: string;
+  };
+  guides: KingdomGuide[];
+  practices: { id: string; name: string; emoji: string; text: string; src: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
 }

@@ -28,6 +28,11 @@ import { EnergyPage } from './pages/EnergyPage';
 import { ChristhoodPage } from './pages/ChristhoodPage';
 import { WarfarePage } from './pages/WarfarePage';
 import { TimesPage } from './pages/TimesPage';
+import { EnergiesPage } from './pages/EnergiesPage';
+import { HeruPage } from './pages/HeruPage';
+import { SpiritsPage } from './pages/SpiritsPage';
+import { RoyalPage } from './pages/RoyalPage';
+import { KingdomPage } from './pages/KingdomPage';
 import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
@@ -71,6 +76,11 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
   else if (route.page === 'note') page = vault.notes[route.id] ? <NotePage id={route.id} page={route.n} /> : <Missing />;
   else if (route.page === 'wing' && route.id === 'manifestation' && vault.manifest && !/\d$/.test(path)) page = <ManifestPage />;
   else if (route.page === 'wing' && route.id === 'times-seasons' && vault.times && !/\d$/.test(path)) page = <TimesPage />;
+  else if (route.page === 'wing' && route.id === 'energies' && vault.energies && !/\d$/.test(path)) page = <EnergiesPage />;
+  else if (route.page === 'wing' && route.id === 'sons-of-heru' && vault.heru && !/\d$/.test(path)) page = <HeruPage />;
+  else if (route.page === 'wing' && route.id === 'seven-spirits' && vault.spirits && !/\d$/.test(path)) page = <SpiritsPage />;
+  else if (route.page === 'wing' && route.id === 'royal-family' && vault.royal && !/\d$/.test(path)) page = <RoyalPage />;
+  else if (route.page === 'wing' && route.id === 'kingdom-within' && vault.kingdom && !/\d$/.test(path)) page = <KingdomPage />;
   else if (route.page === 'wing' && route.id === 'warfare' && vault.war && !/\d$/.test(path)) page = <WarfarePage />;
   else if (route.page === 'wing') page = vault.wings[route.id] ? <WingPage wing={vault.wings[route.id]!} page={route.n} /> : <Missing />;
   else if (route.page === 'divinity') page = vault.divinity ? <DivinityPage /> : <Missing />;

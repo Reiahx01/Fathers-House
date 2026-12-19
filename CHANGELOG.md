@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.39.0 — 2026-12-18
+- Members: the five study wings are now interactive pages (teaching pages stay at `/N`, linked from a chapter-card map on each page). Everything you save stays on this device.
+  - **⚡ The Energies** (`#/members/energies`): three energies as animated rising flows, a frequency dial with today's raise/lower ticks, one tone at a time, 14 exercises filterable by world with a guided player and timer, "master all three" tubes; links to *Gathering the energies* instead of repeating it.
+  - **🦅 The Four Sons of Heru** (`#/members/sons-of-heru`): the four canopic jars as a path through the stages and elements (links to the public stage pages), "where am I on the path?", walk one stage with timer, the Book of the Dead compass, organ practices (Khepra Ptah, labelled as guest).
+  - **🌈 The Seven Spirits** (`#/members/seven-spirits`): tap-a-lamp menorah, colour prism, the school, an encounters tracker, a guided walk to the menorah, "run the seven".
+  - **👑 The Royal Family & the Empire** (`#/members/royal-family`): creation stepper, tappable family tree, two-faces compare cards, the Empire of El, the restoration, your seat in the council, his impartation with timer, a quiz; links to *Royal Family across cultures*.
+  - **🏰 The Kingdom Within & Creating Beings** (`#/members/kingdom-within`): three offices switch, inner democracy, an illustrated kingdom map, terraform checklist, kingdom vs empire, the ceiling quiz, beings gallery, the existing being workshop, guided practice.
+- New pure helpers with unit tests: `energiesStore`, `heruStore`, `spiritsStore`, `royalStore`, `kingdomStore`.
+
 ## 0.38.1 — 2026-12-18
 - Members Times and Warfare pages: "The full teaching" list was rendering as bulleted inline links with broken boxes. It's now a grid of numbered chapter cards (new `src/members/TeachingMap.tsx`, `.tmap` styles).
 

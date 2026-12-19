@@ -25,13 +25,18 @@ export function MembersHome() {
     ...(v.manifest ? [{ href: 'manifestation', art: '✨', title: v.manifest.title, text: v.manifest.labels.home_card ?? '' }] : []),
     ...(v.times ? [{ href: 'times-seasons', art: '⏳', title: v.times.title, text: v.times.labels.home_card ?? '' }] : []),
     ...(v.war ? [{ href: 'warfare', art: '⚔️', title: v.war.title, text: v.war.labels.home_card ?? '' }] : []),
+    ...(v.energies ? [{ href: 'energies', art: '⚡', title: v.energies.title, text: v.energies.labels.home_card ?? '' }] : []),
+    ...(v.heru ? [{ href: 'sons-of-heru', art: '🦅', title: v.heru.title, text: v.heru.labels.home_card ?? '' }] : []),
+    ...(v.spirits ? [{ href: 'seven-spirits', art: '🌈', title: v.spirits.title, text: v.spirits.labels.home_card ?? '' }] : []),
+    ...(v.royal ? [{ href: 'royal-family', art: '👑', title: v.royal.title, text: v.royal.labels.home_card ?? '' }] : []),
+    ...(v.kingdom ? [{ href: 'kingdom-within', art: '🏰', title: v.kingdom.title, text: v.kingdom.labels.home_card ?? '' }] : []),
     ...(v.christ ? [{ href: 'christhood', art: '👑', title: v.christ.title, text: v.christ.labels.home_card ?? '' }] : []),
     ...(v.energy ? [{ href: 'energy', art: '⚡', title: v.energy.title, text: v.energy.labels.home_card ?? '' }] : []),
     ...(v.nine ? [{ href: 'nine', art: '𓂓', title: t('nine_card'), text: t('nine_card_text') }] : []),
     ...(v.heaven ? [{ href: 'heaven', art: '🚪', title: t('heaven_card'), text: t('heaven_card_text') }] : []),
     ...(v.cultures ? [{ href: 'family', art: '👑', title: t('family_card'), text: t('family_card_text') }] : []),
   ];
-  const wings = Object.values(v.wings).filter((w) => !(v.manifest && w.id === 'manifestation') && !(v.war && w.id === 'warfare') && !(v.times && w.id === 'times-seasons'));
+  const wings = Object.values(v.wings).filter((w) => !(v.manifest && w.id === 'manifestation') && !(v.war && w.id === 'warfare') && !(v.times && w.id === 'times-seasons') && !(v.energies && w.id === 'energies') && !(v.heru && w.id === 'sons-of-heru') && !(v.spirits && w.id === 'seven-spirits') && !(v.royal && w.id === 'royal-family') && !(v.kingdom && w.id === 'kingdom-within'));
   const groups = [...new Set(wings.map((w) => w.group))];
   const noteIds = Object.keys(v.notes).sort((a, b) => (v.notes[a]?.title ?? '').localeCompare(v.notes[b]?.title ?? '', undefined, { sensitivity: 'base' }));
   const notesCount = pageCount(noteIds.length, NOTES_PER_PAGE);
