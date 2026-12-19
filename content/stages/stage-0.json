@@ -418,6 +418,15 @@
   "safety": "If anything in a practice frightens you, open your eyes and stop. That’s always allowed, however it will stop the encounter prematurely.",
   "page": {
     "kicker": "Stage 0",
+    "start_here": {
+      "to": "starter",
+      "icon": "🎒",
+      "kicker": "New here? Start here",
+      "title": "Starter Pack",
+      "text": "What your soul and spirit are, how filters get in the way, and a first eight-minute exercise to notice all three of you.",
+      "cta": "Open the Starter Pack",
+      "visited": "Starter Pack opened · revisit"
+    },
     "layout": [
       "sense",
       "practices",

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.47.0 — 2026-12-19
+- New public page: **🎒 Starter Pack** (`#/starter`), for people who are new. A "New here? Start here" tile now sits at the top of the home page (it shows "opened · revisit" once the page has been visited on this device), and the page is first in the "Beside the path" menu. Built from three public videos already on the source list (*Cave of Mystery: Body Soul Spirit*, *A Lifestyle of Immersion*, *You're Trying Too Hard*); 29 quotes, each checked word for word against the captions with its start time.
+  - **You're three, not one:** a figure with three glowing layers; tap body, soul or spirit for its world, its court in the temple and the door it opens, or see all three. Fact check on 1 Thess 5:23 and Heb 4:12.
+  - **The temple you are:** the outer, inner and innermost courts drawn as nested rooms (body, soul, spirit). Fact check on John 7:38.
+  - **Filters: the web of nets:** a slider adds threads between the spirit's light and the world until it becomes a cinder-block wall; name your own filters (saved on this device as `starter:filters`).
+  - **Three touches:** sort seven everyday moments into body, soul or spirit, after his seminar demonstration (labelled as written for this site).
+  - **🧭 The triune exercise:** five timed steps (land in your body, notice your soul, turn toward your spirit, all three at once, come back), then a check-in saved to **My triune log** (`starter:triune`), shown as a 14-day grid of body / soul / spirit dots. Labelled as written for the site from his public teachings, not his course steps, with a pointer to his own triunion training.
+  - Ten teaching cards as a path, three practices (triune check-in, three touches in a day, name one filter), signs it's growing, journal. Care note with grounding steps, 988 and findahelpline.com.
+
 ## 0.46.1 — 2026-12-19
 - Economy of El walk: moving to the next step left the previous step's text on screen. The step panel now updates in place and the timer has its own wrapper.
 

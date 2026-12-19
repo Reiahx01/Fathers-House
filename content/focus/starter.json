@@ -1,0 +1,875 @@
+{
+  "n": 7,
+  "slug": "starter",
+  "name": "Starter Pack",
+  "subtitle": "New here? What your soul and spirit are, and a first exercise to get to know them",
+  "color": "violet",
+  "intro": {
+    "his_words": {
+      "text": "You're not one and then sometimes you get to be another and then maybe another. You're all three always.",
+      "video_title": "Cave of Mystery: Body Soul Spirit",
+      "youtube_id": "CZ6EgZ9CkJU",
+      "start": "8:07",
+      "start_s": 487,
+      "confirmed": true
+    },
+    "guide": [
+      "Most of us were taught that we are a spirit that has a soul and lives in a body. He teaches it the other way round: you are body, soul and spirit, all three at once, each made for its own world.",
+      "This page is a starting point. Tap through what each part is, see how filters in the soul can bend what comes through from the spirit, sort a few everyday moments, then try a short exercise to notice all three of you. Everything you save stays on this device.",
+      "Go slowly. He says most spiritual experiences are subtle, and that people miss them by trying too hard."
+    ],
+    "heart_line": {
+      "text": "You are body, soul and spirit because you are the temple.",
+      "video_title": "Cave of Mystery: Body Soul Spirit",
+      "youtube_id": "CZ6EgZ9CkJU",
+      "start": "0:01",
+      "start_s": 1,
+      "confirmed": true
+    },
+    "links_label": "Where to go next",
+    "links": [
+      {
+        "to": "stage-0",
+        "icon": "🌙",
+        "title": "Come home",
+        "text": "The path starts here: talking with the Royal Family, and letting them answer."
+      },
+      {
+        "to": "seeing",
+        "icon": "👁️",
+        "title": "Seeing in the spirit",
+        "text": "How seeing grows, and the many ways it can happen."
+      },
+      {
+        "to": "prayer",
+        "icon": "🙏🏾",
+        "title": "Prayer",
+        "text": "The inner room: going in before you start talking."
+      },
+      {
+        "to": "members/nine",
+        "icon": "🧩",
+        "title": "The nine parts of the self",
+        "text": "For mentorship students: the parts of you in more detail, with a practice for moving your awareness.",
+        "members": true
+      }
+    ]
+  },
+  "care": {
+    "title": "A gentle note",
+    "text": "This page shares Nelson J. Castille's spiritual teaching. It isn't medical or mental-health advice. The exercise is about noticing, not leaving your body or forcing anything. If it ever leaves you feeling unreal, detached from your body or frightened in a way that lingers, stop, ground yourself (feet on the floor, cold water, name five things you can see) and talk with someone you trust. If you live with dissociation, psychosis or trauma, check with your care team before practising.",
+    "help": [
+      "If you're struggling: in the US call or text 988 (Suicide & Crisis Lifeline).",
+      "Anywhere else: findahelpline.com lists free, confidential lines by country."
+    ]
+  },
+  "cards": [
+    {
+      "title": "Three in one",
+      "summary": "He teaches that you're made like Elohim: three in one. You aren't one part that owns the other two.",
+      "quote": {
+        "text": "You were made as a reflection of Elohim, who is a triune God.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "0:01",
+        "start_s": 1,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Three courts",
+      "summary": "He reads the temple as a picture of you. The outer court is your body, the inner court your soul, the innermost your spirit.",
+      "quote": {
+        "text": "The temple has three areas. It has the outer court, it has the inner court and then it has the innermost court.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "0:01",
+        "start_s": 1,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Your spirit lives in the innermost",
+      "summary": "The deepest part of you, where the rivers of living water flow from.",
+      "quote": {
+        "text": "Your innermost is where your spirit is.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "3:03",
+        "start_s": 183,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Your soul is where you learn",
+      "summary": "The space between body and spirit: your thinking, feelings and filters.",
+      "quote": {
+        "text": "This is the place where we actually do our learning.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "24:05",
+        "start_s": 1445,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Your soul isn't bad",
+      "summary": "Religion taught some of us to distrust the soul and the body. He says both are good.",
+      "quote": {
+        "text": "Your soul is a good thing and so is your body.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "12:05",
+        "start_s": 725,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Filters",
+      "summary": "Beliefs you took on sit in the soul like threads in a net, between your spirit and the world.",
+      "quote": {
+        "text": "Think of it like this giant spider web of nets.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "35:04",
+        "start_s": 2104,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Each part is a door",
+      "summary": "Body, soul and spirit each give the other two a way into their world.",
+      "quote": {
+        "text": "Your spirit is a door, your body's a door and your soul is a door to those three separate rooms.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "8:07",
+        "start_s": 487,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "All three affect you",
+      "summary": "That's why stress can show up in the body, and why caring for each part matters.",
+      "quote": {
+        "text": "Because you're all three, what happens to any of them bothers you.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "46:01",
+        "start_s": 2761,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "It's subtle",
+      "summary": "Expecting something big and dramatic is how people miss what's already there.",
+      "quote": {
+        "text": "Most spiritual experiences are very subtle and you miss out on them if you're not paying attention.",
+        "video_title": "A Lifestyle of Immersion",
+        "youtube_id": "ugPKCbvHgAc",
+        "start": "9:01",
+        "start_s": 541,
+        "confirmed": true
+      }
+    },
+    {
+      "title": "Keep it simple",
+      "summary": "No secret technique: start simple, stay consistent.",
+      "quote": {
+        "text": "I started simple so it's still simple.",
+        "video_title": "You’re Trying Too Hard",
+        "youtube_id": "oQgeLYROdKo",
+        "start": "5:03",
+        "start_s": 303,
+        "confirmed": true
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "sp-check",
+      "title": "The triune check-in",
+      "why": "A quick daily notice of all three of you, the same idea as the guided exercise above, for when you have a few minutes.",
+      "sources": [
+        {
+          "youtube_id": "CZ6EgZ9CkJU"
+        },
+        {
+          "youtube_id": "oQgeLYROdKo"
+        }
+      ],
+      "short": {
+        "minutes": 4,
+        "steps": [
+          {
+            "text": "Sit or stand comfortably. Feel your feet and your breath. That's your body.",
+            "timer": "0:45"
+          },
+          {
+            "text": "Notice what's moving in you: thoughts, feelings, a mood. That's your soul. Just notice.",
+            "timer": "1:15"
+          },
+          {
+            "text": "Choose to turn your attention to your spirit, your innermost. Don't picture anything. Notice whatever is there, even if it's very faint.",
+            "timer": "1:15"
+          },
+          {
+            "text": "Wiggle your fingers, look around the room, and come back.",
+            "timer": "0:30"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 12,
+        "steps": [
+          {
+            "text": "Sit somewhere quiet. Feel your weight, your breath, the temperature of the air.",
+            "timer": "2:00"
+          },
+          {
+            "text": "Notice your soul: name the thoughts and feelings that are there without fixing them.",
+            "timer": "3:00"
+          },
+          {
+            "text": "Turn your attention to your spirit. Let it be subtle, like something at the edge of your vision.",
+            "timer": "3:00"
+          },
+          {
+            "text": "Hold all three in your attention together: body, soul and spirit.",
+            "timer": "2:30"
+          },
+          {
+            "text": "Come back: move, look around, drink some water. Write down anything you noticed.",
+            "timer": "1:30"
+          }
+        ]
+      },
+      "what_came": "Which part of me was easiest to notice today, and which was hardest?",
+      "quote": {
+        "text": "I'm not actually going anywhere. I'm choosing to experience where I already am.",
+        "video_title": "You’re Trying Too Hard",
+        "youtube_id": "oQgeLYROdKo",
+        "start": "4:04",
+        "start_s": 244,
+        "confirmed": true
+      },
+      "safety": "This is noticing, not leaving your body. If you feel unreal or detached afterwards, ground yourself and take a break."
+    },
+    {
+      "id": "sp-touch",
+      "title": "Three touches in a day",
+      "why": "In a seminar he touched three people three ways: a push, kind words, and his spirit without touching. Each felt something different. Watch for the same three in your day.",
+      "sources": [
+        {
+          "youtube_id": "CZ6EgZ9CkJU"
+        }
+      ],
+      "short": {
+        "minutes": 3,
+        "steps": [
+          {
+            "text": "Think back over today. Find one moment that touched your body: a push, a hug, cold, tiredness.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Find one moment that touched your soul: words, a mood you picked up, something that stirred a feeling.",
+            "timer": "1:00"
+          },
+          {
+            "text": "Find one moment that might have touched your spirit: a quiet knowing, peace you can't explain, a sense of presence. It's fine if you can't find one yet.",
+            "timer": "1:00"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 10,
+        "steps": [
+          {
+            "text": "Sit quietly and go back through your day from the morning.",
+            "timer": "2:00"
+          },
+          {
+            "text": "Body: list the moments your body was touched or moved.",
+            "timer": "2:00"
+          },
+          {
+            "text": "Soul: list the moments your thoughts or feelings were moved, by people, places or news.",
+            "timer": "2:30"
+          },
+          {
+            "text": "Spirit: ask the Royal Family to show you where your spirit was touched today. Listen.",
+            "timer": "2:30",
+            "phase": "listen"
+          },
+          {
+            "text": "Write down the three lists.",
+            "timer": "1:00"
+          }
+        ]
+      },
+      "what_came": "Body, soul, spirit: what touched each one today?",
+      "quote": {
+        "text": "All three of y'all felt something different. All three of them were real.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "23:21",
+        "start_s": 1401,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "sp-filter",
+      "title": "Name one filter",
+      "why": "He teaches that filters in the soul can bend what you hear, even when you've heard God rightly. Noticing one is the start of clearing it.",
+      "sources": [
+        {
+          "youtube_id": "CZ6EgZ9CkJU"
+        }
+      ],
+      "short": {
+        "minutes": 5,
+        "steps": [
+          {
+            "text": "Think of something good God or someone else has said about you that you find hard to believe.",
+            "timer": "1:30"
+          },
+          {
+            "text": "Ask: what belief makes this hard to accept? Where did I learn it?",
+            "timer": "2:00"
+          },
+          {
+            "text": "Tell the Royal Family about it, and ask them how they see it.",
+            "timer": "1:30",
+            "phase": "talk"
+          }
+        ]
+      },
+      "deeper": {
+        "minutes": 12,
+        "steps": [
+          {
+            "text": "Sit quietly. Ask the Royal Family to show you one filter that's in the way right now.",
+            "timer": "2:00",
+            "phase": "listen"
+          },
+          {
+            "text": "When something comes, ask where it came from: family, church, school, a hard experience.",
+            "timer": "3:00"
+          },
+          {
+            "text": "Talk with them about it. Tell them how it has shaped what you expect from them.",
+            "timer": "3:00",
+            "phase": "talk"
+          },
+          {
+            "text": "Listen for what they say is true instead.",
+            "timer": "3:00",
+            "phase": "listen"
+          },
+          {
+            "text": "Write it down, and add it to your web of nets above if you like.",
+            "timer": "1:00"
+          }
+        ]
+      },
+      "what_came": "Which filter did I notice, and what did they say instead?",
+      "quote": {
+        "text": "It's not that they didn't hear God.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "36:06",
+        "start_s": 2166,
+        "confirmed": true
+      },
+      "safety": "Go gently. If a memory comes up that feels too heavy, stop there and talk with someone you trust."
+    }
+  ],
+  "ready_when": [
+    {
+      "text": "You can tell, at least sometimes, whether something touched your body, your soul or your spirit.",
+      "from": {
+        "text": "All three of y'all felt something different. All three of them were real.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "23:21",
+        "start_s": 1401,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "You've named at least one filter, and you can notice when it speaks up.",
+      "from": {
+        "text": "Every filter you have is another thread there.",
+        "video_title": "Cave of Mystery: Body Soul Spirit",
+        "youtube_id": "CZ6EgZ9CkJU",
+        "start": "36:06",
+        "start_s": 2166,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "You notice small, quiet things instead of waiting for something big.",
+      "from": {
+        "text": "Most spiritual experiences are very subtle and you miss out on them if you're not paying attention.",
+        "video_title": "A Lifestyle of Immersion",
+        "youtube_id": "ugPKCbvHgAc",
+        "start": "9:01",
+        "start_s": 541,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "Turning toward your spirit feels less like travelling and more like noticing where you already are.",
+      "from": {
+        "text": "I'm not actually going anywhere. I'm choosing to experience where I already am.",
+        "video_title": "You’re Trying Too Hard",
+        "youtube_id": "oQgeLYROdKo",
+        "start": "4:04",
+        "start_s": 244,
+        "confirmed": true
+      }
+    },
+    {
+      "text": "You keep at it, a few minutes at a time.",
+      "from": {
+        "text": "You have to be consistent. It does take dedication, but it's not hard.",
+        "video_title": "You’re Trying Too Hard",
+        "youtube_id": "oQgeLYROdKo",
+        "start": "12:01",
+        "start_s": 721,
+        "confirmed": true
+      }
+    }
+  ],
+  "journal_prompts": [
+    "Which part of me do I know best: body, soul or spirit?",
+    "What did my soul pick up today that wasn't mine?",
+    "Which filter showed up today?",
+    "When did I notice my spirit, even faintly?",
+    "What small thing would I have missed if I hadn't been paying attention?",
+    "What would it look like to keep this simple?"
+  ],
+  "safety": "This is noticing, not leaving your body. If you feel unreal, detached or frightened afterwards, ground yourself and talk with someone you trust.",
+  "page": {
+    "kicker": "🎒 New here? Start here",
+    "layout": [
+      "care",
+      "trio",
+      "temple",
+      "nets",
+      "touch",
+      "triune",
+      "cards",
+      "practices",
+      "ready",
+      "journal"
+    ],
+    "sections": {
+      "trio": {
+        "heading": "You're three, not one",
+        "lead": "Tap a part of you to see the world it's made for and the door it opens.",
+        "pick": "Choose a part of you",
+        "world_label": "Its world",
+        "court_label": "In the temple",
+        "door_label": "The door it opens",
+        "all": "All three",
+        "parts": [
+          {
+            "id": "body",
+            "icon": "🧍🏾",
+            "label": "Body",
+            "world": "The physical world",
+            "court": "The outer court",
+            "text": "Your body meets the physical world through the five senses. He teaches that it's good, not something to escape.",
+            "door": "Your body gives your soul and spirit a way to act in the physical world.",
+            "quote": {
+              "text": "Your soul is a good thing and so is your body.",
+              "video_title": "Cave of Mystery: Body Soul Spirit",
+              "youtube_id": "CZ6EgZ9CkJU",
+              "start": "12:05",
+              "start_s": 725,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "soul",
+            "icon": "💭",
+            "label": "Soul",
+            "world": "The soul realm (astral)",
+            "court": "The inner court",
+            "text": "Your thinking, feelings and filters: where you learn. It sits between your body and your spirit.",
+            "door": "Your soul gives your body and spirit access to the soul realm. It's how you can feel someone else's mood.",
+            "quote": {
+              "text": "The soul is everything that has to do with your psychological level, your psychological state, the way you think and all your filters.",
+              "video_title": "Cave of Mystery: Body Soul Spirit",
+              "youtube_id": "CZ6EgZ9CkJU",
+              "start": "22:04",
+              "start_s": 1324,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "spirit",
+            "icon": "✨",
+            "label": "Spirit",
+            "world": "The spirit world",
+            "court": "The innermost court",
+            "text": "The deepest part of you, where he says the rivers of living water flow from. He teaches that it's as tangible as the other two.",
+            "door": "Your spirit gives your body and soul access to the spirit world.",
+            "quote": {
+              "text": "Your spirit gives your body and your soul access to the spirit world.",
+              "video_title": "Cave of Mystery: Body Soul Spirit",
+              "youtube_id": "CZ6EgZ9CkJU",
+              "start": "8:07",
+              "start_s": 487,
+              "confirmed": true
+            }
+          }
+        ],
+        "all_text": "You're never just one of these. He teaches that you're all three, always, and each one is a door for the other two.",
+        "all_quote": {
+          "text": "Your spirit is a door, your body's a door and your soul is a door to those three separate rooms.",
+          "video_title": "Cave of Mystery: Body Soul Spirit",
+          "youtube_id": "CZ6EgZ9CkJU",
+          "start": "8:07",
+          "start_s": 487,
+          "confirmed": true
+        },
+        "flag": "Fact check ✓: \"body, soul and spirit\" together is 1 Thessalonians 5:23, and Hebrews 4:12 speaks of dividing soul and spirit. \"You are a spirit that has a soul and lives in a body\" is a common church teaching line; this page shares his answer to it."
+      },
+      "temple": {
+        "heading": "The temple you are",
+        "lead": "He reads the temple's three courts as a map of you. Tap a court to step in.",
+        "pick": "Choose a court",
+        "courts": [
+          {
+            "id": "outer",
+            "label": "Outer court",
+            "part": "Body",
+            "icon": "🚪",
+            "text": "The gates: where you reach the physical world through your five senses. Everyone was allowed in here, and it's the easiest part of you to influence."
+          },
+          {
+            "id": "inner",
+            "label": "Inner court",
+            "part": "Soul",
+            "icon": "🕯️",
+            "text": "The lampstands, the altar of incense and the bread: the place of learning and of real conversation with God.",
+            "quote": {
+              "text": "This is the place where we actually do our learning.",
+              "video_title": "Cave of Mystery: Body Soul Spirit",
+              "youtube_id": "CZ6EgZ9CkJU",
+              "start": "24:05",
+              "start_s": 1445,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "innermost",
+            "label": "Innermost court",
+            "part": "Spirit",
+            "icon": "📦",
+            "text": "Where the ark stood. He teaches that everything you need is already here, on the inside.",
+            "quote": {
+              "text": "Your innermost is where your spirit is.",
+              "video_title": "Cave of Mystery: Body Soul Spirit",
+              "youtube_id": "CZ6EgZ9CkJU",
+              "start": "3:03",
+              "start_s": 183,
+              "confirmed": true
+            }
+          }
+        ],
+        "quote": {
+          "text": "The temple has three areas. It has the outer court, it has the inner court and then it has the innermost court.",
+          "video_title": "Cave of Mystery: Body Soul Spirit",
+          "youtube_id": "CZ6EgZ9CkJU",
+          "start": "0:01",
+          "start_s": 1,
+          "confirmed": true
+        },
+        "flag": "Fact check ✓: John 7:38 in the KJV says \"out of his belly\"; the Greek word (koilia) means belly or womb, and many modern translations say \"heart\" or \"innermost being\". Reading the temple courts as body, soul and spirit is his teaching."
+      },
+      "nets": {
+        "heading": "Filters: the web of nets",
+        "lead": "Your spirit's light shines out through your soul. Every filter is another thread in the way. Slide to see how it builds up, then name your own.",
+        "slider_label": "How many filters",
+        "left": "A few threads",
+        "right": "A wall",
+        "stops": [
+          {
+            "at": 0,
+            "label": "Clear",
+            "text": "Light comes through as it is."
+          },
+          {
+            "at": 35,
+            "label": "A few threads",
+            "text": "Most of the light gets through, but some words bend on the way."
+          },
+          {
+            "at": 70,
+            "label": "A thick net",
+            "text": "The light gets caught and broken up. You might hear God rightly and still say something else."
+          },
+          {
+            "at": 100,
+            "label": "A wall",
+            "text": "He describes some people's filters as a cinder-block wall, built from being lied to so much."
+          }
+        ],
+        "add_label": "Name a filter you've noticed",
+        "add_placeholder": "e.g. \"God is angry with me\"",
+        "add": "Add",
+        "ideas": [
+          "God is far away",
+          "I have to earn it",
+          "Spiritual things are scary",
+          "That's only for special people",
+          "My feelings can't be trusted",
+          "Women can't be called to that"
+        ],
+        "mine_heading": "My filters",
+        "none_yet": "None named yet. Tap an idea or write your own.",
+        "remove": "Remove",
+        "clear_note": "Saved on this device only. Naming a filter is the start of clearing it; talk it over with the Royal Family.",
+        "quote": {
+          "text": "Think of it like this giant spider web of nets.",
+          "video_title": "Cave of Mystery: Body Soul Spirit",
+          "youtube_id": "CZ6EgZ9CkJU",
+          "start": "35:04",
+          "start_s": 2104,
+          "confirmed": true
+        },
+        "quote2": {
+          "text": "Some people got a wall. It looked like cinder block, because they just been lied to that much.",
+          "video_title": "Cave of Mystery: Body Soul Spirit",
+          "youtube_id": "CZ6EgZ9CkJU",
+          "start": "36:06",
+          "start_s": 2166,
+          "confirmed": true
+        }
+      },
+      "touch": {
+        "heading": "Three touches",
+        "lead": "In a seminar he touched three people three ways: a push, kind words, and his spirit without touching. Each felt something different. Where would you put these?",
+        "note": "Written for this site from his demonstration; these moments aren't his words.",
+        "pick": "Which part does this touch?",
+        "parts": {
+          "body": "🧍🏾 Body",
+          "soul": "💭 Soul",
+          "spirit": "✨ Spirit"
+        },
+        "items": [
+          {
+            "text": "Someone bumps your shoulder in a crowd.",
+            "answer": "body",
+            "why": "A physical touch. As he said of his push: nothing supernatural about it."
+          },
+          {
+            "text": "A friend says \"I'm proud of you\" and something in you lifts.",
+            "answer": "soul",
+            "why": "Kind words touch the soul, the way his encouragement touched his volunteer."
+          },
+          {
+            "text": "You walk into a room and sense someone's upset before anyone speaks.",
+            "answer": "soul",
+            "why": "He teaches that your soul is a door: it's how you can feel someone else's mood."
+          },
+          {
+            "text": "Cold water on your face first thing in the morning.",
+            "answer": "body",
+            "why": "Your body meeting the physical world through the senses."
+          },
+          {
+            "text": "An old belief makes you doubt something good said about you.",
+            "answer": "soul",
+            "why": "That's a filter, and filters live in the soul."
+          },
+          {
+            "text": "Someone prays for you without touching you, and you feel something real.",
+            "answer": "spirit",
+            "why": "He released his spirit without touching his third volunteer. He says your spirit is tangible too."
+          },
+          {
+            "text": "In prayer, a quiet knowing arrives all at once, without words.",
+            "answer": "spirit",
+            "why": "What he calls a direct download in the spirit."
+          }
+        ],
+        "right": "Yes",
+        "not_quite": "Not quite. Try again.",
+        "next": "Next",
+        "score": "{n} of {total} sorted",
+        "done": "All sorted. Most moments touch more than one part; the point is to start noticing.",
+        "again": "Start again",
+        "quote": {
+          "text": "This isn't supernatural. I just pushed him.",
+          "video_title": "Cave of Mystery: Body Soul Spirit",
+          "youtube_id": "CZ6EgZ9CkJU",
+          "start": "21:06",
+          "start_s": 1266,
+          "confirmed": true
+        },
+        "quote2": {
+          "text": "All three of y'all felt something different. All three of them were real.",
+          "video_title": "Cave of Mystery: Body Soul Spirit",
+          "youtube_id": "CZ6EgZ9CkJU",
+          "start": "23:21",
+          "start_s": 1401,
+          "confirmed": true
+        }
+      },
+      "triune": {
+        "heading": "🧭 The triune exercise",
+        "lead": "A first exercise to notice all three of you: body, soul and spirit. About eight minutes. Each step has a timer; afterwards, mark what you noticed.",
+        "banner": "Choose, don't strain. Small beginnings count.",
+        "not_his": "Written for this site from his public teachings. It isn't his course: his full triunion training is on his own site, caveofmystery.org.",
+        "steps": [
+          {
+            "id": "body",
+            "icon": "🧍🏾",
+            "title": "Land in your body",
+            "text": "Feet on the floor. Notice your weight, your breath, the air on your skin. This is your body, in the physical world.",
+            "timer": 60
+          },
+          {
+            "id": "soul",
+            "icon": "💭",
+            "title": "Notice your soul",
+            "text": "Notice what's moving in you: thoughts, feelings, a mood you may have picked up from a room or a person. Don't fix anything. Just notice it's there.",
+            "timer": 120,
+            "quote": {
+              "text": "That's why when someone else is feeling upset you can physically feel it.",
+              "video_title": "Cave of Mystery: Body Soul Spirit",
+              "youtube_id": "CZ6EgZ9CkJU",
+              "start": "8:07",
+              "start_s": 487,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "spirit",
+            "icon": "✨",
+            "title": "Turn toward your spirit",
+            "text": "Choose to turn your attention to your spirit, your innermost. Don't picture anything and don't try to leave your body. It's often faint, like something at the edge of your vision.",
+            "timer": 120,
+            "quote": {
+              "text": "I even like to describe seeing in the spirit kind of like using your peripheral vision, that it's not always direct.",
+              "video_title": "A Lifestyle of Immersion",
+              "youtube_id": "ugPKCbvHgAc",
+              "start": "10:01",
+              "start_s": 601,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "all",
+            "icon": "🔺",
+            "title": "All three at once",
+            "text": "Now hold all three: your body here, your soul moving, your spirit underneath. You're not going anywhere. You're noticing where you already are.",
+            "timer": 120,
+            "quote": {
+              "text": "I'm not actually going anywhere. I'm choosing to experience where I already am.",
+              "video_title": "You’re Trying Too Hard",
+              "youtube_id": "oQgeLYROdKo",
+              "start": "4:04",
+              "start_s": 244,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "back",
+            "icon": "🌿",
+            "title": "Come back",
+            "text": "Wiggle your fingers and toes, look around the room, drink some water. Then mark what you noticed below.",
+            "timer": 60
+          }
+        ],
+        "start": "Start timer",
+        "pause": "Pause",
+        "resume": "Resume",
+        "timer_label": "Time left",
+        "done": "Time. Move on when you're ready.",
+        "step": "Step {i} of {n}",
+        "back": "Back",
+        "next": "Next",
+        "again": "Do it again",
+        "checkin_heading": "What did you notice?",
+        "checkin_lead": "Tick any that were there, even faintly. \"Nothing yet\" counts too.",
+        "options": [
+          {
+            "id": "body",
+            "label": "🧍🏾 My body"
+          },
+          {
+            "id": "soul",
+            "label": "💭 My soul"
+          },
+          {
+            "id": "spirit",
+            "label": "✨ My spirit"
+          },
+          {
+            "id": "none",
+            "label": "🌱 Nothing yet"
+          }
+        ],
+        "note_label": "A few words about it (optional)",
+        "note_placeholder": "Anything at all",
+        "save": "Save to my log",
+        "saved": "Saved. Small beginnings count.",
+        "log_heading": "My triune log",
+        "log_lead": "The last 14 days. Each column is a day; a lit dot means you noticed that part.",
+        "log_empty": "Nothing logged yet. Try the exercise, then save what you noticed.",
+        "rows": {
+          "body": "Body",
+          "soul": "Soul",
+          "spirit": "Spirit"
+        },
+        "stats": "{n} sessions logged · {d} days this fortnight",
+        "day_label": "{d}: {parts}",
+        "day_none": "nothing logged",
+        "recent_heading": "Recent notes",
+        "remove": "Remove",
+        "clear_note": "Saved on this device only.",
+        "care": "If you feel unreal, detached or frightened afterwards, stop, put your feet on the floor, drink cold water and talk with someone you trust.",
+        "quote": {
+          "text": "I don't have to leave my body in order to have an experience in the spirit world or the astral plane.",
+          "video_title": "A Lifestyle of Immersion",
+          "youtube_id": "ugPKCbvHgAc",
+          "start": "13:04",
+          "start_s": 784,
+          "confirmed": true
+        }
+      },
+      "cards": {
+        "heading": "The teaching",
+        "lead": "Ten short cards, each with his own words and the moment in the video they come from.",
+        "style": "path",
+        "path_label": "The cards, as a path",
+        "progress": "{n} of {total} cards opened",
+        "step": "Card {i} of {n}",
+        "prev": "Back",
+        "next": "Next",
+        "all": "Show all cards",
+        "one": "One at a time"
+      },
+      "practices": {
+        "heading": "Practice",
+        "lead": "Three practices to keep going: a daily check-in, three touches in a day, and naming a filter. Pick one, choose short or deeper, and begin.",
+        "short": "Short · about {m} min",
+        "deeper": "Deeper · about {m} min",
+        "begin": "Begin",
+        "length_label": "Length"
+      },
+      "ready": {
+        "heading": "Signs it's growing",
+        "lead": "Not a test. Tick what feels true."
+      },
+      "journal": {
+        "heading": "Your journal"
+      }
+    }
+  }
+}

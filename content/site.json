@@ -79,6 +79,10 @@
       ],
       "extras": [
         {
+          "slug": "starter",
+          "label": "🎒 Starter Pack"
+        },
+        {
           "slug": "prayer",
           "label": "🙏🏾 Prayer"
         },

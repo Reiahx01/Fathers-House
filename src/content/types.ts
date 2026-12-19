@@ -574,6 +574,107 @@ export interface ChooseCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Home page: the "New here? Start here" tile (links to a page; shows "visited" once opened). */
+export interface StartHereCopy {
+  to: string;
+  icon: string;
+  kicker: string;
+  title: string;
+  text: string;
+  cta: string;
+  visited: string;
+}
+
+/** Starter Pack: body, soul and spirit, one at a time or all three. */
+export interface TrioCopy extends SectionCopy {
+  pick: string;
+  world_label: string;
+  court_label: string;
+  door_label: string;
+  all: string;
+  parts: { id: 'body' | 'soul' | 'spirit'; icon: string; label: string; world: string; court: string; text: string; door: string; quote: Quote }[];
+  all_text: string;
+  all_quote: Quote;
+  flag: string;
+}
+
+/** Starter Pack: the temple's three courts as a map of you. */
+export interface TempleCopy extends SectionCopy {
+  pick: string;
+  courts: { id: 'outer' | 'inner' | 'innermost'; label: string; part: string; icon: string; text: string; quote?: Quote }[];
+  quote: Quote;
+  flag: string;
+}
+
+/** Starter Pack: filters in the soul as a web of nets. */
+export interface NetsCopy extends SectionCopy {
+  slider_label: string;
+  left: string;
+  right: string;
+  stops: { at: number; label: string; text: string }[];
+  add_label: string;
+  add_placeholder: string;
+  add: string;
+  ideas: string[];
+  mine_heading: string;
+  none_yet: string;
+  remove: string;
+  clear_note: string;
+  quote: Quote;
+  quote2: Quote;
+}
+
+/** Starter Pack: sort everyday moments into body, soul or spirit. */
+export interface TouchCopy extends SectionCopy {
+  note: string;
+  pick: string;
+  parts: { body: string; soul: string; spirit: string };
+  items: { text: string; answer: 'body' | 'soul' | 'spirit'; why: string }[];
+  right: string;
+  not_quite: string;
+  next: string;
+  score: string;
+  done: string;
+  again: string;
+  quote: Quote;
+  quote2: Quote;
+}
+
+/** Starter Pack: the guided triune exercise and the triune log. */
+export interface TriuneCopy extends SectionCopy {
+  banner: string;
+  not_his: string;
+  steps: { id: 'body' | 'soul' | 'spirit' | 'all' | 'back'; icon: string; title: string; text: string; timer: number; quote?: Quote }[];
+  start: string;
+  pause: string;
+  resume: string;
+  timer_label: string;
+  done: string;
+  step: string;
+  back: string;
+  next: string;
+  again: string;
+  checkin_heading: string;
+  checkin_lead: string;
+  options: { id: 'body' | 'soul' | 'spirit' | 'none'; label: string }[];
+  note_label: string;
+  note_placeholder: string;
+  save: string;
+  saved: string;
+  log_heading: string;
+  log_lead: string;
+  log_empty: string;
+  rows: { body: string; soul: string; spirit: string };
+  stats: string;
+  day_label: string;
+  day_none: string;
+  recent_heading: string;
+  remove: string;
+  clear_note: string;
+  care: string;
+  quote: Quote;
+}
+
 /** Home page: a dismissible notice from Nelson with a donation link (an outside page; the site handles no money). */
 export interface SupportCopy {
   id: string;
@@ -645,6 +746,11 @@ export interface SectionsCopy {
   twoways?: TwoWaysCopy;
   thathow?: ThatHowCopy;
   choose?: ChooseCopy;
+  trio?: TrioCopy;
+  temple?: TempleCopy;
+  nets?: NetsCopy;
+  touch?: TouchCopy;
+  triune?: TriuneCopy;
 }
 
 export interface StagePageConfig {
@@ -654,6 +760,8 @@ export interface StagePageConfig {
   sense_options?: SenseOption[];
   notice_items?: Labelled[];
   fruit?: FruitConfig;
+  /** Home page only: the "New here? Start here" tile shown above the hero. */
+  start_here?: StartHereCopy;
 }
 
 export interface GoLink {

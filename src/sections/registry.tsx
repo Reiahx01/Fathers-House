@@ -49,6 +49,11 @@ import { ChaseSection } from '../features/economy/ChaseSection';
 import { TwoWaysSection } from '../features/economy/TwoWaysSection';
 import { ThatHowSection } from '../features/economy/ThatHowSection';
 import { ChooseSection } from '../features/economy/ChooseSection';
+import { TrioSection } from '../features/starter/TrioSection';
+import { TempleSection } from '../features/starter/TempleSection';
+import { NetsSection } from '../features/starter/NetsSection';
+import { TouchSection } from '../features/starter/TouchSection';
+import { TriuneSection } from '../features/starter/TriuneSection';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -93,4 +98,9 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   twoways: TwoWaysSection,
   thathow: ThatHowSection,
   choose: ChooseSection,
+  trio: TrioSection,
+  temple: TempleSection,
+  nets: NetsSection,
+  touch: TouchSection,
+  triune: TriuneSection,
 };

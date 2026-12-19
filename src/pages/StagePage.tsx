@@ -18,6 +18,7 @@ import { SupportCard } from '../features/support/SupportCard';
 import { GoLinks } from '../features/golinks/GoLinks';
 import { FirstVideoContext } from '../components/FirstVideo';
 import { firstVideoKey } from './firstVideo';
+import { StartHere } from '../features/starter/StartHere';
 
 export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
   const { site } = useApp();
@@ -62,6 +63,7 @@ export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: bo
   return (
     <FirstVideoContext.Provider value={first}>
       <StageNav current={slug} />
+      {stage.page.start_here ? <StartHere copy={stage.page.start_here} /> : null}
       <header className="hero">
         <div className="orb" aria-hidden="true" />
         <p className="kicker">{stage.page.kicker}</p>
