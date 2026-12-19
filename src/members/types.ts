@@ -554,6 +554,9 @@ export interface MembersVault {
   spirits?: SpiritsData;
   royal?: RoyalData;
   kingdom?: KingdomData;
+  herbs?: HerbsData;
+  crystals?: CrystalsData;
+  fabrics?: FabricsData;
 }
 
 export type EnergiesWorldId = 'natural' | 'astral' | 'spirit';
@@ -899,6 +902,256 @@ export interface KingdomData {
     src: string;
   };
   guides: KingdomGuide[];
+  practices: { id: string; name: string; emoji: string; text: string; src: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+export interface HerbsPoint {
+  title: string;
+  text: string;
+  /** His words, verbatim. */
+  quote?: string;
+  src: string;
+}
+
+export interface HerbsSide {
+  name: string;
+  emoji: string;
+  text: string;
+  quote?: string;
+  flag?: string;
+  src?: string;
+}
+
+/** A two-sided toggle drawn in CSS (`id` picks the drawing: scale, smoke or path). */
+export interface HerbsDuo {
+  id: 'scale' | 'smoke' | 'path';
+  label: string;
+  a: HerbsSide;
+  b: HerbsSide;
+}
+
+export type HerbArt = 'flower' | 'leaf' | 'spike' | 'drop' | 'stick' | 'tree' | 'palm' | 'fruit' | 'grape' | 'root' | 'beads' | 'grain' | 'heart' | 'mush';
+
+/** One card in the plant finder. */
+export interface HerbPlant {
+  id: string;
+  name: string;
+  /** Which CSS drawing to use. */
+  art: HerbArt;
+  /** CSS colour of the drawing. */
+  color: string;
+  /** Use ids (see HerbsData.uses). */
+  uses: string[];
+  /** Member ids (see HerbsData.members) the text links to this plant. */
+  who: string[];
+  /** One line on the card. */
+  tag: string;
+  /** His view as taught. */
+  text: string;
+  /** His words, verbatim. */
+  quotes: string[];
+  src: string;
+  /** His oil number (MHz), if he gives one. */
+  mhz?: number;
+  /** The number is approximate ("~96"). */
+  approx?: boolean;
+  flag?: string;
+  /** Key into HerbsData.safety. */
+  safe?: string;
+  /** This library's own line (not his words). */
+  mine?: string;
+}
+
+/** The interactive Herbs & Plants page (#/members/herbs). Every word comes from the vault. */
+export interface HerbsData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  careTop: string[];
+  stance: { quote: string; text: string; duo: HerbsDuo; points: HerbsPoint[] };
+  uses: { id: string; label: string; emoji: string }[];
+  members: { id: string; name: string; color: string; note: string; quote?: string }[];
+  likes: { text: string; quote: string; src: string };
+  plants: HerbPlant[];
+  safety: Record<string, string>;
+  oils: { body: number; note: string; unnumbered: string[]; src: string };
+  anoint: {
+    steps: { id: string; title: string; text: string; quote?: string }[];
+    /** `at` = [x, y] percent positions of the markers on the drawn figure. */
+    spots: { id: string; name: string; at: [number, number][]; text: string }[];
+    quotes: string[];
+    points: HerbsPoint[];
+    link: { l: string; h: string };
+  };
+  smoke: { duo: HerbsDuo; points: HerbsPoint[] };
+  food: {
+    ladder: { id: string; name: string; text: string; quote?: string }[];
+    rainbow: { title: string; text: string; src: string };
+    points: HerbsPoint[];
+  };
+  paths: { duo: HerbsDuo; points: HerbsPoint[] };
+  practices: { id: string; name: string; emoji: string; text: string; src: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+export interface CrystalFact {
+  kind: 'science' | 'claim';
+  text: string;
+}
+
+/** A stone in the finder. `css1`/`css2` colour the drawn gem (artwork only, not teaching). */
+export interface CrystalStone {
+  id: string;
+  name: string;
+  /** One-line tag shown above the name in the detail card. */
+  tag: string;
+  css1: string;
+  css2: string;
+  /** Shape of the drawn gem. */
+  cut: 'point' | 'round' | 'tumble' | 'bead';
+  /** "Among the most powerful" (his words). */
+  power: boolean;
+  /** Use ids (see CrystalsData.uses). */
+  uses: string[];
+  /** Five-fold office ids it's charted under. */
+  offices: string[];
+  /** What he says it's for; '' when it's only on the five-fold chart. */
+  text: string;
+  /** His words, verbatim. */
+  quote?: string;
+  /** A story or example he gives. */
+  story?: string;
+  /** Its place among the Royal Family's stones. */
+  family?: string;
+  facts: CrystalFact[];
+  src: string;
+}
+
+/** A chakra colour band on the spectrum, crown first. `stones` are the ones he names for it. */
+export interface CrystalBand {
+  id: string;
+  name: string;
+  color: string;
+  css1: string;
+  css2: string;
+  stones: string[];
+  note?: string;
+}
+
+/** The interactive Crystals & Stones page (#/members/crystals). Every word comes from the vault. */
+export interface CrystalsData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  keyQuotes: string[];
+  how: { id: string; title: string; text: string; quote?: string; facts: CrystalFact[]; src: string }[];
+  bands: CrystalBand[];
+  stones: CrystalStone[];
+  uses: { id: string; label: string }[];
+  offices: { id: string; name: string; emoji: string }[];
+  officesNote: string;
+  familyNote: string;
+  space: { items: { id: string; label: string; emoji: string }[]; quote: string; note: string };
+  metals: {
+    list: { id: string; name: string; css1: string; css2: string; text: string; points: string[]; quote?: string; facts: CrystalFact[]; src: string }[];
+    points: { text: string; src: string }[];
+  };
+  /** Tappable points on the drawn body; `x`/`y` are percent positions on the drawing. */
+  body: { id: string; name: string; x: number; y: number; text: string; points: string[]; quote?: string; facts: CrystalFact[]; src: string }[];
+  scripture: {
+    /** Art colours for the twelve drawn breastplate stones (their ancient identities are debated). */
+    plate: string[];
+    plateText: string;
+    plateHis: string;
+    items: { id: string; emoji: string; title: string; text: string; quote?: string; points: string[]; facts: CrystalFact[]; src: string }[];
+  };
+  practices: { id: string; name: string; emoji: string; text: string; src: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+export interface FabricsPoint {
+  text: string;
+  quote?: string;
+  src: string;
+  /** e.g. "Testimony". */
+  tag?: string;
+}
+
+/** One rung of his fabric ladder. `num` is his number as given; `val` places it on the meter. */
+export interface FabricsFabric {
+  id: string;
+  name: string;
+  num: string;
+  val: number;
+  /** In his "cotton, linen, wool" group. */
+  favor: boolean;
+  says: string;
+  quotes: string[];
+  /** Fact check shown with the rung. */
+  fact?: string;
+  note?: string;
+  src: string;
+}
+
+/** The interactive Fabrics & Garments page (#/members/fabrics). Every word comes from the vault. */
+export interface FabricsData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  how: { id: string; title: string; text: string; quotes: string[]; src: string }[];
+  fabrics: FabricsFabric[];
+  /** The healthy body he compares fabric to (a dashed mark on each meter). */
+  body: { val: number; text: string; link: { l: string; h: string } };
+  simple: string;
+  /** "My wardrobe check" (page design): slots to fill, and the id of the wool + linen rung. */
+  wardrobe: { slots: { id: string; label: string }[]; mix: string; quote: string };
+  /** Tappable spots on the drawn room; `x`/`y` are percent positions. */
+  room: { spots: { id: string; name: string; glyph: string; x: number; y: number; points: FabricsPoint[] }[] };
+  priest: {
+    pieces: { id: string; name: string; refs: string; text: string; quote?: string; scripture?: string; src: string }[];
+    /** Piece that shows the "robes off" toggle. */
+    offPiece: string;
+    offText: string;
+  };
+  royal: {
+    src: string;
+    members: {
+      id: string;
+      name: string;
+      colors: { name: string; css?: string; print?: boolean }[];
+      dress: string;
+      dressQuote?: string;
+      points: FabricsPoint[];
+    }[];
+    more: { text: string; src: string; flag?: boolean }[];
+  };
+  white: { points: FabricsPoint[]; curtain: FabricsPoint; scripture: { ref: string; text: string }[] };
+  wear: {
+    intro: string[];
+    steps: { id: string; name: string; kind: 'spirit' | 'face'; glyph: string; text: string; red?: boolean }[];
+    close: string;
+    src: string;
+  };
+  pictures: { id: string; title: string; text: string; quote?: string; ref?: string; src: string }[];
   practices: { id: string; name: string; emoji: string; text: string; src: string }[];
   prompts: string[];
   disagree: [string, string, string][];

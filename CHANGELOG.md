@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.40.0 — 2026-12-18
+- Members: the three practice-material wings are now interactive pages (teaching pages stay at `/N`, linked from each page's chapter-card map). Everything saved stays on this device; each page opens with a care note (his spiritual teaching, not medical advice; nothing here cures a disease).
+  - **🌿 Herbs & Plants** (`#/members/herbs`): his stance up top (herbalism is "a course on its own" he hasn't taught), an illustrated finder of 35 plants by use and by Royal Family member / Spirit / neter, "my apothecary" (have / want), his oil numbers flagged against Tainio's chart, anointing places on a figure, incense, food plants, alcohol and mind-altering plants.
+  - **💎 Crystals & Stones** (`#/members/crystals`): how they work (his view vs the fact check), a finder of 29 faceted stones by chakra colour, use and office, "my collection", a space checklist, metals, the crystalline body, stones in scripture (breastplate left unnamed, since its stones are debated).
+  - **🧵 Fabrics & Garments** (`#/members/fabrics`): his fabric ranking as a ladder (his numbers, not measurements), a wardrobe check, bedding, the priests' garments on a tappable figure, the Royal Family's robes, white cloth, garments as spiritual pictures.
+- New pure helpers with unit tests: `herbsStore`, `crystalsStore`, `fabricsStore`.
+
 ## 0.39.0 — 2026-12-18
 - Members: the five study wings are now interactive pages (teaching pages stay at `/N`, linked from a chapter-card map on each page). Everything you save stays on this device.
   - **⚡ The Energies** (`#/members/energies`): three energies as animated rising flows, a frequency dial with today's raise/lower ticks, one tone at a time, 14 exercises filterable by world with a guided player and timer, "master all three" tubes; links to *Gathering the energies* instead of repeating it.
