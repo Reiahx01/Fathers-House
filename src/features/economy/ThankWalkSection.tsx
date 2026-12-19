@@ -111,7 +111,7 @@ export function ThankWalkSection() {
           ))}
         </ol>
 
-        <div className="ew-step" aria-live="polite" key={`${round}-${step.id}`}>
+        <div className="ew-step" aria-live="polite">
           <p className="small">{template(cfg.step, { i: i + 1, n: steps.length })}</p>
           <h3>
             <span aria-hidden="true">{step.icon} </span>
@@ -121,7 +121,7 @@ export function ThankWalkSection() {
           <p className="small ew-principle">✦ {step.principle}</p>
         </div>
 
-        {step.timer ? <WalkTimer key={`${round}-${step.id}`} seconds={step.timer} labels={timerLabels} /> : null}
+        <div className="ew-timer">{step.timer ? <WalkTimer key={`${round}-${step.id}`} seconds={step.timer} labels={timerLabels} /> : null}</div>
 
         {step.id === 'look' ? (
           <div className="ew-look">

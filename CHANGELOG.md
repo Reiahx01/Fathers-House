@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.46.1 — 2026-12-19
+- Economy of El walk: moving to the next step left the previous step's text on screen. The step panel now updates in place and the timer has its own wrapper.
+
 ## 0.46.0 — 2026-12-19
 - New public page beside the path: **👑 The Economy of El** (`#/economy`), from his public seminar *The Economy of El - Imperial Keys for Financial Breakthrough* (`L1jvC-7Bruc`, added to the public-source list). 26 quotes, each checked word for word against the captions with its start time.
   - **Walk in, look around, thank him** (the practical illustration): his steps as a walk through an animated scene: somewhere quiet (timer), into the palace (doors open on a gold floor and the Father on the throne), look around (add what you see, or tap an idea), thank him as already given (each line rises), release the how (the "how" balloons float off), rest with him (timer). Each step carries the manifestation principle behind it. Everything thanked for goes into **My thank-you log** on this device, where you can mark "It showed up".
