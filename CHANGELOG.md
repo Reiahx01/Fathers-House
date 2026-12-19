@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.36.4 — 2026-12-18
+- Spirit scene: tighter masks so only the smoke column and the pool surface lift (no ghost of the bowl rising).
+
 ## 0.36.3 — 2026-12-18
 - Gathering the energies, spirit scene: the smoke and vapor now visibly rise. The old soft blobs blended into the painted smoke and were too faint to notice; now drifting copies of the painting's own smoke column and the pool's light lift and fade upward (three staggered layers each). Vapor shows from the start, not only after ticking.
 
