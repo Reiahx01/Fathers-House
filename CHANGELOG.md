@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.43.1 — 2026-12-19
+- Healing home: the breathing affirmation now closes with "Ase. Let it settle." (was "Amen").
+
 ## 0.43.0 — 2026-12-19
 - Healing: second half of the interactive facelift. Every Healing room is now interactive. Teaching text unchanged; everything saved stays on this device.
   - **🌅 Foundations:** the 12 teachings are a deck of cards to turn over (turned cards stay marked, or show all); the **three worlds** as tappable layers (made from, it's for, runs on); a **⚖️ power or authority?** sorter with eight cards from his examples and a score; the four principles of the mind as a **wheel**; the station teachings on a **📻 radio dial** you tune.
