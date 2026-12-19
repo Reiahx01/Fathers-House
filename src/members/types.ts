@@ -557,6 +557,8 @@ export interface MembersVault {
   herbs?: HerbsData;
   crystals?: CrystalsData;
   fabrics?: FabricsData;
+  diet?: DietData;
+  neteru?: NeteruData;
 }
 
 export type EnergiesWorldId = 'natural' | 'astral' | 'spirit';
@@ -1152,6 +1154,158 @@ export interface FabricsData {
     src: string;
   };
   pictures: { id: string; title: string; text: string; quote?: string; ref?: string; src: string }[];
+  practices: { id: string; name: string; emoji: string; text: string; src: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+export interface DietCard {
+  id: string;
+  title: string;
+  emoji?: string;
+  text: string;
+  /** His words, verbatim. */
+  quote?: string;
+  /** Where he teaches it (plain label). */
+  src: string;
+  /** Fact flag from the wing (kept apart from his view). */
+  fact?: string;
+  /** 🩺 safety line (the page's, not his). */
+  safe?: string;
+}
+
+/** A food on the purple-plate builder. `color` is the CSS colour of its plate slice; `rank` is his 1-3 ranking. */
+export interface DietFood extends DietCard {
+  color: string;
+  rank?: number;
+}
+
+/** A version of the health trinity, with its three legs. */
+export interface DietTrio extends DietCard {
+  legs: string[];
+}
+
+/** A fasting length he names. `hours` places it on the drawn timeline; `warn` styles it as higher risk. */
+export interface DietLength extends DietCard {
+  span: string;
+  hours: number;
+  warn?: boolean;
+}
+
+export interface DietList {
+  points: string[];
+  src: string;
+  fact?: string;
+}
+
+/** The interactive Diet, Energy & Purple Plates page (#/members/diet). Every word comes from the vault. */
+export interface DietData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  insight: { points: string[]; who: string; quote: string };
+  culture: DietCard[];
+  trinity: { versions: DietTrio[]; move: DietList; rest: DietList };
+  plate: { foods: DietFood[]; notes: DietCard[] };
+  water: DietCard[];
+  /** The per-day tally's ticks (no targets). */
+  tracker: { ticks: { id: string; emoji: string; label: string }[] };
+  rest: { quote: string; fact: string; cards: DietCard[] };
+  fast: {
+    care: string;
+    what: string[];
+    whatSrc: string;
+    marks: { hours: number; label: string }[];
+    /** Hours at the right end of the timeline. */
+    max: number;
+    lengths: DietLength[];
+    why: DietCard[];
+    notes: DietCard[];
+  };
+  plates: { story: string[]; storySrc: string; storyFact: string; claim: string; fact: string; uses: DietCard[]; bg: DietCard[] };
+  toolkit: { rows: { tool: string; short: string; l: string; h?: string }[]; fact: string };
+  station: {
+    quote: string;
+    said: string;
+    text: string;
+    src: string;
+    items: { id: string; emoji: string; label: string }[];
+    env: DietCard;
+    rock: DietCard;
+  };
+  practices: { id: string; name: string; emoji: string; text: string; src: string; care?: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+export interface NeteruCard {
+  id: string;
+  /** Entry number in the wing (1-71). */
+  n: number;
+  /** The entry title exactly as in the wing, e.g. '1. Ra (Re)' (the key into wing.say). */
+  title: string;
+  name: string;
+  /** pdf = his encyclopedia (1-27), new = the new neteru (28-64), bod = from the Book of the Dead (65-71). */
+  group: 'pdf' | 'new' | 'bod';
+  /** Representative medu neter signs (may be ''; the card then shows the name's first letter). */
+  glyph: string;
+  /** Transliteration. */
+  medu: string;
+  means: string;
+  /** "What it is" (Book of the Dead entries only). */
+  what: string;
+  /** Nelson's entry from his PDF (his view as taught). */
+  his: string;
+  /** Nelson's domains, verbatim from his list. */
+  domains: string[];
+  /** His teaching (SOTE readings), kept apart from the Kemetic context. */
+  teach: string[];
+  /** Royal Family role from the grid ('' if unassigned) and its note. */
+  role: string;
+  roleNote: string;
+  /** Element (Air / Water / Earth / Ether) from the grid ('' if unassigned) and its note. */
+  element: string;
+  elementNote: string;
+  /** NeteruData.families ids this neter belongs to. */
+  family: string[];
+  /** Kemetic context (Egyptology), short. */
+  ctx: string;
+  bod: string;
+  /** Deification of the Members (Ch. 42) line. */
+  member: string;
+  flags: string[];
+  /** Card colour hue (0-359). */
+  hue: number;
+}
+
+/** The interactive Neteru Encyclopedia page (#/members/neteru). Every word comes from the vault. */
+export interface NeteruData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  /** `page` = start of the chapter-page title that holds these entries in full. */
+  groups: { id: NeteruCard['group']; name: string; page: string; lead: string }[];
+  families: { id: string; name: string; text: string }[];
+  cards: NeteruCard[];
+  /** Deification of the Members: `card` is a NeteruCard id; x / y are percent positions on the drawn figure. */
+  body: {
+    zones: { id: string; name: string }[];
+    parts: { id: string; part: string; zone: string; card: string; line: string; x: number; y: number }[];
+  };
+  /** On his list but not in this encyclopedia (the four element-sons). */
+  also: { name: string; domains: string }[];
+  /** Questions per quiz round, and how many domains each question shows. */
+  quiz: { count: number; domains: number };
   practices: { id: string; name: string; emoji: string; text: string; src: string }[];
   prompts: string[];
   disagree: [string, string, string][];

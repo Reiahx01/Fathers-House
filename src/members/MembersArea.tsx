@@ -28,6 +28,8 @@ import { EnergyPage } from './pages/EnergyPage';
 import { ChristhoodPage } from './pages/ChristhoodPage';
 import { WarfarePage } from './pages/WarfarePage';
 import { TimesPage } from './pages/TimesPage';
+import { DietPage } from './pages/DietPage';
+import { NeteruPage } from './pages/NeteruPage';
 import { HerbsPage } from './pages/HerbsPage';
 import { CrystalsPage } from './pages/CrystalsPage';
 import { FabricsPage } from './pages/FabricsPage';
@@ -87,6 +89,8 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
   else if (route.page === 'wing' && route.id === 'herbs' && vault.herbs && !/\d$/.test(path)) page = <HerbsPage />;
   else if (route.page === 'wing' && route.id === 'crystals' && vault.crystals && !/\d$/.test(path)) page = <CrystalsPage />;
   else if (route.page === 'wing' && route.id === 'fabrics' && vault.fabrics && !/\d$/.test(path)) page = <FabricsPage />;
+  else if (route.page === 'wing' && route.id === 'diet' && vault.diet && !/\d$/.test(path)) page = <DietPage />;
+  else if (route.page === 'wing' && route.id === 'neteru' && vault.neteru && !/\d$/.test(path)) page = <NeteruPage />;
   else if (route.page === 'wing' && route.id === 'warfare' && vault.war && !/\d$/.test(path)) page = <WarfarePage />;
   else if (route.page === 'wing') page = vault.wings[route.id] ? <WingPage wing={vault.wings[route.id]!} page={route.n} /> : <Missing />;
   else if (route.page === 'divinity') page = vault.divinity ? <DivinityPage /> : <Missing />;

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.41.0 — 2026-12-18
+- Members: the last two wings are now interactive pages, so every members wing has its own visual page (teaching pages stay at `/N`, linked from each chapter-card map). Everything saved stays on this device.
+  - **🍇 Diet, Energy & Purple Plates** (`#/members/diet`): what "diet" means (culture), the health trinity, a purple-plate builder (his view, fact check and safety kept apart), a daily water & rest tally with no targets, water and rest as taught, a fasting guide by length where every length carries its own 🩺 safety line, purple plates & BioGeometry with a fact check, the charging station. Care notes at the top and bottom: his spiritual teaching, not medical advice; check with a doctor before longer fasts, and dry fasting is dangerous.
+  - **📜 Neteru Encyclopedia** (`#/members/neteru`): 71 drawn neter cards with search and filters (family, role, element, my neteru), the 🔊 pronunciation on every card, an entry panel with his view, Kemetic context and fact flags, "met / studying" saved on the device, the Deification of the Members on a tappable figure (Book of the Dead ch. 42), flashcards and a quiz.
+- New pure helpers with unit tests: `dietStore`, `neteruStore`.
+
 ## 0.40.0 — 2026-12-18
 - Members: the three practice-material wings are now interactive pages (teaching pages stay at `/N`, linked from each page's chapter-card map). Everything saved stays on this device; each page opens with a care note (his spiritual teaching, not medical advice; nothing here cures a disease).
   - **🌿 Herbs & Plants** (`#/members/herbs`): his stance up top (herbalism is "a course on its own" he hasn't taught), an illustrated finder of 35 plants by use and by Royal Family member / Spirit / neter, "my apothecary" (have / want), his oil numbers flagged against Tainio's chart, anointing places on a figure, incense, food plants, alcohol and mind-altering plants.
