@@ -75,14 +75,17 @@ export function EnergyPage() {
           </>
         ) : null}
         {world.id === 'spirit' ? (
-          <span className="en-smoke" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-          </span>
+          <>
+            {['a', 'b', 'c'].map((k) => (
+              <span key={`s${k}`} className={`en-rise en-rise-smoke en-rise-${k}`} aria-hidden="true" style={{ backgroundImage: `url(./art/energy/${world.art})` }} />
+            ))}
+            {['a', 'b', 'c'].map((k) => (
+              <span key={`v${k}`} className={`en-rise en-rise-vap en-rise-${k}`} aria-hidden="true" style={{ backgroundImage: `url(./art/energy/${world.art})` }} />
+            ))}
+          </>
         ) : null}
         {world.id === 'spirit' ? (
-          <span className="en-vapor" aria-hidden="true" style={{ opacity: 0.35 + 0.65 * fill }}>
+          <span className="en-vapor" aria-hidden="true" style={{ opacity: 0.7 + 0.3 * fill }}>
             <span />
             <span />
             <span />

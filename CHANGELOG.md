@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.36.3 — 2026-12-18
+- Gathering the energies, spirit scene: the smoke and vapor now visibly rise. The old soft blobs blended into the painted smoke and were too faint to notice; now drifting copies of the painting's own smoke column and the pool's light lift and fade upward (three staggered layers each). Vapor shows from the start, not only after ticking.
+
 ## 0.36.2 — 2026-12-18
 - Gathering the energies: the spirit scene's incense smoke now curls up from the bowl (with the vapor rising off the pool), and the natural scene has slow drifting fog over the orchard and moving light on the stream. All still under reduced motion.
 
