@@ -13,7 +13,8 @@ export function EmpireSection() {
   return (
     <Section heading={cfg.heading} lead={cfg.lead}>
       <div className="card ee-card">
-        <ol className="ee-tiers" role="group" aria-label={cfg.pick}>
+        <div role="group" aria-label={cfg.pick}>
+        <ol className="ee-tiers">
           {cfg.tiers.map((x, i) => (
             <li key={x.id}>
               <button type="button" className={`ee-tier ee-tier-${i}`} aria-pressed={i === cur} onClick={() => setCur(i)}>
@@ -26,6 +27,7 @@ export function EmpireSection() {
             </li>
           ))}
         </ol>
+        </div>
         {t ? (
           <div className="ee-text" aria-live="polite" key={t.id}>
             <h3>
