@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.45.2 — 2026-12-19
+- Members, Accessing heaven: **a goat now hops up the ram's stair** in the artwork, one tread at a time, pauses at the top, turns round and hops back down, on a 16-second loop. It glows when the ram way is chosen. With reduced motion on, it just stands at the foot of the stair.
+
 ## 0.45.1 — 2026-12-19
 - Warfare, the spinning shield: the person (or home) is now large (92 px, was showing at 26 px) and the rings are brighter with a soft glow. Cause: the "peel the layers" section reuses the `.w-ring` / `.w-core` class names and its later rules were overriding the shield; the shield's rules are now scoped under `.w-shield`. Shield is a bit bigger overall (260 px; 300 px around the home), with a smaller size on narrow phones.
 

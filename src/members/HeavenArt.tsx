@@ -1,8 +1,10 @@
 /**
  * The heaven-access artwork: a night sky rising through seven luminous heavens to the throne, a gate
- * at the foot, the ram's stair on one side and the eagle's flight on the other. Purely decorative
+ * at the foot, the ram's stair on one side (with a goat hopping up and down it) and the eagle's flight on the other. Purely decorative
  * (aria-hidden); the page says in words whatever the art shows.
  */
+
+import { useEffect, useState } from 'react';
 
 const W = 400;
 const H = 560;
@@ -30,6 +32,50 @@ const stairPoints = (): string => {
   return pts.join(' ');
 };
 
+/** The goat's route: hop from the ground onto each tread in turn (an arc per hop), ending on the top tread. */
+const goatPath = (): string => {
+  let d = 'M 36 528';
+  let px = 36;
+  for (let n = 1; n <= 7; n++) {
+    const x = 56 + 16 * (n - 1);
+    const y = bandY(n) + 14;
+    d += ` Q ${(px + x) / 2} ${y - 16} ${x} ${y}`;
+    px = x;
+  }
+  return d;
+};
+
+/** True when the visitor asked for less motion (the goat then just stands at the foot of the stair). */
+function useReducedMotion(): boolean {
+  const [reduced, setReduced] = useState(() => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true);
+  useEffect(() => {
+    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    if (!mq) return;
+    const on = () => setReduced(mq.matches);
+    mq.addEventListener?.('change', on);
+    return () => mq.removeEventListener?.('change', on);
+  }, []);
+  return reduced;
+}
+
+/** A small goat, feet at (0,0), facing right. */
+function Goat() {
+  return (
+    <g className="hv-goat-body">
+      <path className="hv-goat-tail" d="M -7 -11 l -3 -3" />
+      <line x1="-4" y1="-6" x2="-5" y2="0" />
+      <line x1="-1" y1="-6" x2="-1" y2="0" />
+      <line x1="3" y1="-6" x2="3" y2="0" />
+      <line x1="5.5" y1="-6" x2="6.5" y2="0" />
+      <ellipse cx="0" cy="-9" rx="7.5" ry="4.5" />
+      <path className="hv-goat-neck" d="M 5 -11 L 8 -15" />
+      <ellipse cx="10" cy="-16" rx="3.4" ry="2.4" />
+      <path className="hv-goat-horn" d="M 9 -18 Q 7 -24 3 -22" />
+      <path className="hv-goat-beard" d="M 12 -14 l -0.5 3" />
+    </g>
+  );
+}
+
 export interface ArtProps {
   way: string;
   /** Ram way: the heaven you're in now (0 = not started). */
@@ -40,6 +86,7 @@ export interface ArtProps {
 
 export function HeavenArt({ way, level, stage }: ArtProps) {
   const gates = way === 'gates';
+  const still = useReducedMotion();
   return (
     <svg className={`hv-art way-${way || 'none'}`} viewBox={`0 0 ${W} ${H}`} aria-hidden="true" focusable="false">
       <defs>
@@ -75,6 +122,25 @@ export function HeavenArt({ way, level, stage }: ArtProps) {
         );
       })}
       <polyline className={`hv-stair${way === 'ram' ? ' on' : ''}`} points={stairPoints()} />
+      <path id="hv-goat-path" d={goatPath()} fill="none" stroke="none" />
+      <g className={`hv-goat${way === 'ram' ? ' on' : ''}`}>
+        {still ? (
+          <g transform="translate(36 528)">
+            <Goat />
+          </g>
+        ) : (
+          <g>
+            {/* Up the stair, a pause at the top, then back down; it turns round at the top and the foot. */}
+            <animateMotion dur="16s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;0.44;0.5;0.94;1">
+              <mpath href="#hv-goat-path" />
+            </animateMotion>
+            <g>
+              <animateTransform attributeName="transform" type="scale" values="1 1;-1 1;1 1" keyTimes="0;0.47;0.97" calcMode="discrete" dur="16s" repeatCount="indefinite" />
+              <Goat />
+            </g>
+          </g>
+        )}
+      </g>
       <path className={`hv-flight${way === 'eagle' ? ' on' : ''}`} d="M 300 505 C 380 400, 250 300, 330 200 S 260 80, 205 52" />
       <g className={`hv-eagle${way === 'eagle' ? ' on' : ''}`} transform="translate(318 214)">
         <path d="M -14 0 Q -6 -8 0 0 Q 6 -8 14 0" />
