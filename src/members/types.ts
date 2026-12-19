@@ -500,6 +500,30 @@ export interface WarData {
   labels: Record<string, string>;
 }
 
+/** The interactive Times, Seasons & Prayer page (#/members/times-seasons). Every word comes from the vault. */
+export interface TimesData {
+  kicker: string;
+  title: string;
+  lead: string;
+  quote: string;
+  care: string;
+  worlds: { id: string; name: string; rel: string; where: 'over' | 'level' | 'under'; text: string }[];
+  gap: { steps: { id: string; title: string; text: string }[]; quote: string };
+  gathering: { from: number; text: string }[];
+  positions: { id: string; title: string; text: string }[];
+  aquila: { scorpio: string; aquila: string; quote: string };
+  stages: { n: number; name: string; kind: 'ascetical' | 'mystical'; text: string }[];
+  tenth: { name: string; text: string };
+  triunion: { id: string; name: string; circles: [string, string, string]; steps: string[]; minutes: number; note?: string }[];
+  journey: { steps: string[]; stay: number; minutes: number };
+  practices: { id: string; name: string; emoji: string; text: string; src: string }[];
+  prompts: string[];
+  disagree: [string, string, string][];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export type MembersUi = Record<string, string | string[]>;
 
 export interface MembersVault {
@@ -524,4 +548,5 @@ export interface MembersVault {
   christ?: ChristData;
   manifest?: ManifestData;
   war?: WarData;
+  times?: TimesData;
 }
