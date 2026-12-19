@@ -471,6 +471,7 @@
       "care",
       "heavens",
       "cards",
+      "startline",
       "storehouses",
       "practices",
       "ready",
@@ -809,6 +810,23 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "startline": {
+        "heading": "Finish line, or starting line?",
+        "lead": "Where does heaven sit on the road of your life? Flip the track and see the difference he teaches.",
+        "pick": "Which view",
+        "old_label": "Finish line",
+        "his_label": "Starting line",
+        "old_text": "The usual picture: heaven waits at the end of the road, after death, and life is the long walk toward it.",
+        "his_text": "His picture: heaven is where you start. You run from it, carrying what you see there into the earth, because you can't do what you're called to do on earth without it.",
+        "quote": {
+          "text": "Heaven is not our end goal. Heaven is actually our starting line.",
+          "video_title": "The 7 Heavens - Heavenly Access & Heavenly Structures",
+          "youtube_id": "ZN2sxU9Lf34",
+          "start": "1:38",
+          "start_s": 98,
+          "confirmed": true
+        }
       }
     }
   }

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.45.0 — 2026-12-19
+- Warfare, the spinning shield: a **ball of light now circles you (or your home)**, with a smaller one counter-orbiting. It drifts slowly before you start, and each ⚡ "Spin faster" tap speeds it up along with the rings.
+- One more visual on each of the other side pages, built from that page's own cards and reusing their checked quotes:
+  - **Heavens:** *Finish line, or starting line?* Flip the track and heaven moves from the end of the road to where you start.
+  - **Immortality:** *Covered.* Mark the Passover doorpost, then let the shadow come: marked, it passes over.
+  - **Demons:** *Some are made by us.* Add people sharing the same fear and a shape forms; "Think differently" dissolves it.
+  - **Times:** *Two kinds of time.* A ticking chronos clock stills into one bright kairos moment.
+  - **Warfare:** *Volume or authority?* Shouting louder doesn't move the shadow; speaking with authority sends it off.
+- Motion respects reduced-motion settings.
+
 ## 0.44.0 — 2026-12-19
 - Public pages: **the first video on every page now starts open** (stages 0–4 and every page beside the path). It's the first public video a visitor meets, in page order; the button can still hide it. Pure helper `src/pages/firstVideo.ts`, unit tested; checked that each of the 13 pages opens exactly one video, the first.
 - Beside-the-path pages: the teaching cards are now a **path of glowing stones** (tap a stone or step along; opened cards stay lit on this device; "Show all cards" still lists them). Set per page with `page.sections.cards.style: "path"`.

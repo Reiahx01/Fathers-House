@@ -431,6 +431,60 @@ export interface AimCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Heavens page: finish line or starting line. */
+export interface StartLineCopy extends SectionCopy {
+  pick: string;
+  old_label: string;
+  his_label: string;
+  old_text: string;
+  his_text: string;
+  quote: Quote;
+}
+
+/** Immortality page: the Passover doorpost. */
+export interface DoorpostCopy extends SectionCopy {
+  covered_on: string;
+  covered_off: string;
+  pass: string;
+  idle: string;
+  after_covered: string;
+  after_open: string;
+  quote: Quote;
+}
+
+/** Demons page: entities formed by shared thinking. */
+export interface FormedCopy extends SectionCopy {
+  slider_label: string;
+  few: string;
+  some: string;
+  many: string;
+  turn: string;
+  turned: string;
+  again: string;
+  quote: Quote;
+}
+
+/** Times page: chronos and kairos. */
+export interface KairosCopy extends SectionCopy {
+  pick: string;
+  chronos_label: string;
+  kairos_label: string;
+  chronos_text: string;
+  kairos_text: string;
+  quote: Quote;
+}
+
+/** Warfare page: volume or authority. */
+export interface VolumeCopy extends SectionCopy {
+  slider_label: string;
+  speak: string;
+  again: string;
+  idle_text: string;
+  loud_text: string;
+  gone_text: string;
+  quote: Quote;
+}
+
 /** Home page: a dismissible notice from Nelson with a donation link (an outside page; the site handles no money). */
 export interface SupportCopy {
   id: string;
@@ -491,6 +545,11 @@ export interface SectionsCopy {
   growth?: GrowthCopy;
   pair?: PairCopy;
   aim?: AimCopy;
+  startline?: StartLineCopy;
+  doorpost?: DoorpostCopy;
+  formed?: FormedCopy;
+  kairos?: KairosCopy;
+  volume?: VolumeCopy;
 }
 
 export interface StagePageConfig {

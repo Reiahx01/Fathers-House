@@ -486,6 +486,7 @@
       "care",
       "courts",
       "cards",
+      "doorpost",
       "reread",
       "fragrance",
       "practices",
@@ -803,6 +804,24 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "doorpost": {
+        "heading": "Covered",
+        "lead": "At the first Passover, the lamb's blood on the doorpost kept the angel of death away. Mark the door, then let the shadow come.",
+        "covered_on": "The door is marked",
+        "covered_off": "Mark the doorpost",
+        "pass": "Let the shadow come",
+        "idle": "Mark the door, or don't, and press the button.",
+        "after_covered": "It passed over. In his reading, saying you're covered in the blood is saying death can't touch you.",
+        "after_open": "Unmarked, the door had nothing to stop it. Mark it and try again.",
+        "quote": {
+          "text": "To say that you're covered in the blood is to say that death can't touch you.",
+          "video_title": "Immortality",
+          "youtube_id": "LD9DYGQMtEI",
+          "start": "11:13",
+          "start_s": 673,
+          "confirmed": true
+        }
       }
     }
   }

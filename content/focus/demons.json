@@ -349,6 +349,7 @@
       "care",
       "cards",
       "umbrella",
+      "formed",
       "reread",
       "feed",
       "practices",
@@ -623,6 +624,25 @@
           "youtube_id": "Nh7js1lC1qs",
           "start": "26:30",
           "start_s": 1590,
+          "confirmed": true
+        }
+      },
+      "formed": {
+        "heading": "Some are made by us",
+        "lead": "He teaches that enough people believing, fearing or thinking the same thing gives it form in the astral world. Slide to add people thinking the same fear.",
+        "slider_label": "How many people share the same fear",
+        "few": "A few minds: it's only a thought, without much shape.",
+        "some": "More minds join in: it starts to take a shape.",
+        "many": "Many minds, one fear: in his teaching, this is how an entity gets built out of collective thinking.",
+        "turn": "Think differently",
+        "turned": "The thought changed, and what it was feeding on is gone. What we built by thinking, he teaches, can be unbuilt the same way.",
+        "again": "Back to the fear",
+        "quote": {
+          "text": "we create entities that torture us on a regular basis.",
+          "video_title": "Spiritual Warfare & Deliverance Course- Class 2",
+          "youtube_id": "Nh7js1lC1qs",
+          "start": "21:43",
+          "start_s": 1303,
           "confirmed": true
         }
       }

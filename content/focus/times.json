@@ -199,6 +199,7 @@
       "watches",
       "sky",
       "months",
+      "kairos",
       "cards",
       "practices",
       "ready",
@@ -588,6 +589,23 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "kairos": {
+        "heading": "Two kinds of time",
+        "lead": "Greek has two words for time. Watch the clock tick, then switch to the other kind.",
+        "pick": "Which time",
+        "chronos_label": "Chronos",
+        "kairos_label": "Kairos",
+        "chronos_text": "Chronos: time as it ticks by, second after second. He calls it earth time.",
+        "kairos_text": "Kairos: the right, appointed moment. He calls it heaven's time, already finished in eternity, and teaches that a miracle is kairos breaking into chronos.",
+        "quote": {
+          "text": "That's heaven's time. That's eternity's time.",
+          "video_title": "Ascension Codes",
+          "youtube_id": "fUQApU7REX4",
+          "start": "1:22:44",
+          "start_s": 4964,
+          "confirmed": true
+        }
       }
     }
   }

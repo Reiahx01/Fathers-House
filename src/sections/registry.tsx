@@ -38,6 +38,11 @@ import { WaysSection } from '../features/seeing/WaysSection';
 import { GrowthSection } from '../features/seeing/GrowthSection';
 import { PairSection } from '../features/tongues/PairSection';
 import { AimSection } from '../features/tongues/AimSection';
+import { StartLineSection } from '../features/heavens/StartLineSection';
+import { DoorpostSection } from '../features/immortality/DoorpostSection';
+import { FormedSection } from '../features/demons/FormedSection';
+import { KairosSection } from '../features/times/KairosSection';
+import { VolumeSection } from '../features/warfare/VolumeSection';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -71,4 +76,9 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   growth: GrowthSection,
   pair: PairSection,
   aim: AimSection,
+  startline: StartLineSection,
+  doorpost: DoorpostSection,
+  formed: FormedSection,
+  kairos: KairosSection,
+  volume: VolumeSection,
 };

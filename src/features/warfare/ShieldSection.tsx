@@ -1,4 +1,4 @@
-/** The spinning shield: a guided, timed exercise. Tap to spin faster; extend it around your home. */
+/** The spinning shield: a guided, timed exercise with a ball of light circling you (or your home). Tap to spin faster. */
 
 import { useState, type CSSProperties } from 'react';
 import { useStage } from '../../pages/StageContext';
@@ -20,12 +20,19 @@ function ShieldRun({ cfg, minutes }: { cfg: ShieldCopy; minutes: number }) {
   const { remaining, progress, running, started, toggle } = useChimeTimer(minutes * 60, () => setDone(true));
   useWakeLock(running);
   const step = Math.min(cfg.steps.length - 1, Math.floor(progress * cfg.steps.length));
-  const style = { '--spin': `${(6 / speed).toFixed(2)}s` } as CSSProperties;
+  // The ball of light always circles; once running it speeds up with each ⚡ tap.
+  const style = { '--spin': `${(6 / speed).toFixed(2)}s`, '--orbit': running ? `${(3 / speed).toFixed(2)}s` : '7s' } as CSSProperties;
   return (
     <>
       <div className={`w-shield${running ? ' is-running' : ''}${home ? ' is-home' : ''}`} style={style} role="img" aria-label={template(cfg.orb_label, { n: speed })}>
         <div className="w-ring" aria-hidden="true" />
         <div className="w-ring w-ring-2" aria-hidden="true" />
+        <div className="w-orbit" aria-hidden="true">
+          <span className="w-ball" />
+        </div>
+        <div className="w-orbit w-orbit-2" aria-hidden="true">
+          <span className="w-ball w-ball-sm" />
+        </div>
         <span className="w-core" aria-hidden="true">
           {home ? '🏠' : '🧍🏾'}
         </span>

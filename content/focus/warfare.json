@@ -441,6 +441,7 @@
       "cards",
       "doors",
       "layers",
+      "volume",
       "discern",
       "armor",
       "shield",
@@ -1106,6 +1107,24 @@
           "youtube_id": "LuUZSE2mPck",
           "start": "49:03",
           "start_s": 2943,
+          "confirmed": true
+        }
+      },
+      "volume": {
+        "heading": "Volume or authority?",
+        "lead": "Turn up the volume and see what happens. Then speak with authority instead.",
+        "slider_label": "How loud you shout",
+        "speak": "Speak with authority",
+        "again": "Try again",
+        "idle_text": "Something is hanging around. Try shouting at it.",
+        "loud_text": "Louder and louder, and it hasn't moved. In his teaching, volume, spectacle and special words don't move it.",
+        "gone_text": "You simply told it to leave, and it left. Rank and authority, not noise.",
+        "quote": {
+          "text": "They don't respond to volume. They respond to authority.",
+          "video_title": "Spiritual Warfare & Deliverance Course- Class 5",
+          "youtube_id": "oNtZ3L8yXdQ",
+          "start": "50:23",
+          "start_s": 3023,
           "confirmed": true
         }
       }
