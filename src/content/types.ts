@@ -353,6 +353,84 @@ export interface FeedCopy extends SectionCopy {
   quote: Quote;
 }
 
+/** Teaching cards; side pages can show them as a path of stones. */
+export interface CardsCopy extends SectionCopy {
+  style?: 'path';
+  path_label?: string;
+  progress?: string;
+  step?: string;
+  prev?: string;
+  next?: string;
+  all?: string;
+  one?: string;
+}
+
+/** Prayer page: the Lord's Prayer as a blueprint, innermost ring outward. */
+export interface BlueprintCopy extends SectionCopy {
+  rings_label: string;
+  rings: { id: string; icon: string; label: string; text: string }[];
+  flow: string;
+  stop: string;
+  quote: Quote;
+}
+
+/** Prayer page: reaching up or being picked up. */
+export interface LiftedCopy extends SectionCopy {
+  slider_label: string;
+  left: string;
+  right: string;
+  stops: { at: number; label: string; text: string }[];
+  quote: Quote;
+}
+
+/** Seeing page: the ways seeing shows up. */
+export interface WaysCopy extends SectionCopy {
+  ways: { id: string; label: string; art: string; text: string; quote?: Quote }[];
+  works_on: string;
+  works_off: string;
+  works_tag: string;
+  count: string;
+  none: string;
+}
+
+/** Seeing page: how it grew, step by step. */
+export interface GrowthCopy extends SectionCopy {
+  steps: { icon: string; label: string; text: string }[];
+  step: string;
+  back: string;
+  next: string;
+  again: string;
+  quote: Quote;
+}
+
+/** Tongues page: tongues and interpretation, and the talk-then-listen round. */
+export interface PairCopy extends SectionCopy {
+  pick: string;
+  parts: Record<'speak' | 'both' | 'hear', { label: string; text: string }>;
+  round_heading: string;
+  round_idle: string;
+  round_talk: string;
+  round_listen: string;
+  round_done: string;
+  round_start: string;
+  round_stop: string;
+  quote: Quote;
+}
+
+/** Tongues page: loose versus aimed. */
+export interface AimCopy extends SectionCopy {
+  pick: string;
+  loose: string;
+  focused: string;
+  loose_text: string;
+  focused_text: string;
+  goal_label: string;
+  goal_placeholder: string;
+  goal_default: string;
+  note: string;
+  quote: Quote;
+}
+
 /** Home page: a dismissible notice from Nelson with a donation link (an outside page; the site handles no money). */
 export interface SupportCopy {
   id: string;
@@ -384,7 +462,7 @@ export interface SupportCopy {
 export interface SectionsCopy {
   support?: SupportCopy;
   practices?: PracticesCopy;
-  cards?: SectionCopy;
+  cards?: CardsCopy;
   ready?: SectionCopy;
   journal?: SectionCopy;
   notice?: NoticeCopy;
@@ -407,6 +485,12 @@ export interface SectionsCopy {
   layers?: LayersCopy;
   umbrella?: UmbrellaCopy;
   feed?: FeedCopy;
+  blueprint?: BlueprintCopy;
+  lifted?: LiftedCopy;
+  ways?: WaysCopy;
+  growth?: GrowthCopy;
+  pair?: PairCopy;
+  aim?: AimCopy;
 }
 
 export interface StagePageConfig {

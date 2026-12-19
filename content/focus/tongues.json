@@ -443,7 +443,9 @@
     "kicker": "Gifts of the Spirit",
     "layout": [
       "care",
+      "pair",
       "cards",
+      "aim",
       "practices",
       "ready",
       "journal"
@@ -451,7 +453,15 @@
     "sections": {
       "cards": {
         "heading": "The teaching",
-        "lead": "Eight short cards, each with his own words and the moment in the video they come from."
+        "lead": "Eight short cards, each with his own words and the moment in the video they come from.",
+        "style": "path",
+        "path_label": "The cards, as a path",
+        "progress": "{n} of {total} cards opened",
+        "step": "Card {i} of {n}",
+        "prev": "Back",
+        "next": "Next",
+        "all": "Show all cards",
+        "one": "One at a time"
       },
       "practices": {
         "heading": "Practice",
@@ -467,6 +477,61 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "pair": {
+        "heading": "Two gifts, one rhythm",
+        "lead": "Tongues and interpretation are listed as separate gifts, but in his teaching they're meant to work together. Tap each circle.",
+        "pick": "Show a gift",
+        "parts": {
+          "speak": {
+            "label": "Tongues",
+            "text": "Your spirit speaks through you: a prayer language, mostly heavenly. It builds power, and in his teaching it can help with everything else."
+          },
+          "both": {
+            "label": "Talk, then listen",
+            "text": "Where the two meet: pray in tongues, then sit in silence for just as long. Your spirit may already be praying the exact advice you need."
+          },
+          "hear": {
+            "label": "Interpretation",
+            "text": "Knowing what was said. He says churches rarely teach it, so ask for it too, and practice listening for it."
+          }
+        },
+        "round_heading": "Try one round",
+        "round_idle": "One minute out, one minute in. Pray (in tongues, or your own words), then just listen.",
+        "round_talk": "Talk",
+        "round_listen": "Listen",
+        "round_done": "Done. What came while you listened?",
+        "round_start": "Start a round",
+        "round_stop": "Stop",
+        "quote": {
+          "text": "After I've gotten my talking done, now it's time to listen.",
+          "video_title": "How to Pray in Tongues & The Benefits of Speaking in Tongues",
+          "youtube_id": "wsW7PC8ueF8",
+          "start": "17:07",
+          "start_s": 1027,
+          "confirmed": true
+        }
+      },
+      "aim": {
+        "heading": "Aim it",
+        "lead": "Praying in tongues builds power, but without a focus it just piles up, he teaches. Give it a goal and your spirit knows what to do with it.",
+        "pick": "Loose or aimed",
+        "loose": "No focus",
+        "focused": "With a goal",
+        "loose_text": "The power is there, but it drifts and piles up.",
+        "focused_text": "With a focus behind it, the power has somewhere to go.",
+        "goal_label": "Your goal (only on this screen, never saved)",
+        "goal_placeholder": "e.g. peace at home",
+        "goal_default": "your goal",
+        "note": "A picture of his teaching, not a measurement.",
+        "quote": {
+          "text": "When you put focus behind tongues, you give your spirit a mandate and your spirit doesn't miss.",
+          "video_title": "How to Pray in Tongues & The Benefits of Speaking in Tongues",
+          "youtube_id": "wsW7PC8ueF8",
+          "start": "13:22",
+          "start_s": 802,
+          "confirmed": true
+        }
       }
     }
   }

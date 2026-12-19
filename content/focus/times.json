@@ -564,7 +564,15 @@
       },
       "cards": {
         "heading": "In his words",
-        "lead": "Three short cards from his public livestream Ascension Codes."
+        "lead": "Three short cards from his public livestream Ascension Codes.",
+        "style": "path",
+        "path_label": "The cards, as a path",
+        "progress": "{n} of {total} cards opened",
+        "step": "Card {i} of {n}",
+        "prev": "Back",
+        "next": "Next",
+        "all": "Show all cards",
+        "one": "One at a time"
       },
       "practices": {
         "heading": "Practice",

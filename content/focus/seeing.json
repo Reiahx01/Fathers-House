@@ -455,6 +455,8 @@
     "kicker": "Spiritual senses",
     "layout": [
       "care",
+      "growth",
+      "ways",
       "cards",
       "practices",
       "ready",
@@ -463,7 +465,15 @@
     "sections": {
       "cards": {
         "heading": "The ways it shows up",
-        "lead": "Ten short cards, each with his own words and the moment in the video they come from."
+        "lead": "Ten short cards, each with his own words and the moment in the video they come from.",
+        "style": "path",
+        "path_label": "The cards, as a path",
+        "progress": "{n} of {total} cards opened",
+        "step": "Card {i} of {n}",
+        "prev": "Back",
+        "next": "Next",
+        "all": "Show all cards",
+        "one": "One at a time"
       },
       "practices": {
         "heading": "Practice",
@@ -479,6 +489,168 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "ways": {
+        "heading": "The ways it shows up",
+        "lead": "It rarely looks like a movie at first. Tap each way to read it, and mark the ones that already happen for you: he teaches to honor what already works, and the rest grows from there.",
+        "ways": [
+          {
+            "id": "light",
+            "label": "Light and colour",
+            "art": "sparks",
+            "text": "Sparks, shooting-star flashes, light behind you, waves of colour: in the dark, this is often where it starts for him.",
+            "quote": {
+              "text": "There would be sparks of light, shooting star-like entities, or I would start to see light radiating from behind me, or I would start to see waves of color.",
+              "video_title": "Early Life of a Seer",
+              "youtube_id": "QYlGc_jeaM0",
+              "start": "2:49",
+              "start_s": 169,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "corner",
+            "label": "Out of the corner of your eye",
+            "art": "corner",
+            "text": "More like peripheral vision than staring at something: a shimmer in the shape of a person, caught while you turn to do something else.",
+            "quote": {
+              "text": "I even like to describe seeing in the spirit kind of like using your peripheral vision that it's not always direct.",
+              "video_title": "A Lifestyle of Immersion",
+              "youtube_id": "ugPKCbvHgAc",
+              "start": "10:01",
+              "start_s": 601,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "memory",
+            "label": "In memory, afterwards",
+            "art": "replay",
+            "text": "An ordinary moment plays back like an instant replay, with what was really there filled in. For a long time this was the only way he saw.",
+            "quote": {
+              "text": "I would see only in memory, not in the moment.",
+              "video_title": "Early Life of a Seer",
+              "youtube_id": "QYlGc_jeaM0",
+              "start": "4:17",
+              "start_s": 257,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "feeling",
+            "label": "Feeling and sensing",
+            "art": "ripple",
+            "text": "You feel or sense something before you see it. He picked up angels and spirits by sensing them long before his eyes caught up.",
+            "quote": {
+              "text": "Not cuz I can see them yet, but I can feel them. I can sense them.",
+              "video_title": "Perichoresis - Oneness With Elohim",
+              "youtube_id": "ogKviG3wd90",
+              "start": "26:06",
+              "start_s": 1566,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "inner",
+            "label": "The inner eye",
+            "art": "eye",
+            "text": "He teaches the eye of Heru is the pineal gland: an eye inside your head that perceives the light your outer eyes can't.",
+            "quote": {
+              "text": "It helps you see the unseen.",
+              "video_title": "Kemetic Tuesday - The Eyes of Heru",
+              "youtube_id": "tVFCttJytY4",
+              "start": "2:00",
+              "start_s": 120,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "dreams",
+            "label": "Dreams and visions",
+            "art": "moon",
+            "text": "The same kind of message, asleep or awake, in his teaching. Both are a language that can be interpreted.",
+            "quote": {
+              "text": "Dreams and visions are only different in that you're asleep or you're awake, but they're the same thing. It's the same mailbox.",
+              "video_title": "The Gifts of the Spirit",
+              "youtube_id": "pthfZ2wWynE",
+              "start": "11:00",
+              "start_s": 660,
+              "confirmed": true
+            }
+          },
+          {
+            "id": "knowing",
+            "label": "Just knowing",
+            "art": "know",
+            "text": "Seeing isn't only pictures. Some people simply know names, places or numbers. When sight comes, it's often a little added on top of the world: AR, not VR.",
+            "quote": {
+              "text": "It's AR instead of VR where things are being added on top of the world that you're already used to seeing",
+              "video_title": "Early Life of a Seer",
+              "youtube_id": "QYlGc_jeaM0",
+              "start": "9:05",
+              "start_s": 545,
+              "confirmed": true
+            }
+          }
+        ],
+        "works_on": "This already happens for me",
+        "works_off": "Does this happen for you? Mark it",
+        "works_tag": "mine",
+        "count": "{n} already working for you. Start there.",
+        "none": "Nothing marked yet. Most people have at least one."
+      },
+      "growth": {
+        "heading": "How it grew for him",
+        "lead": "He says it came in stages, not all at once. Step through his story.",
+        "steps": [
+          {
+            "icon": "🧒🏾",
+            "label": "As a child",
+            "text": "He says he was supernatural as a kid: he saw angels and other beings."
+          },
+          {
+            "icon": "🙈",
+            "label": "Taught to be normal",
+            "text": "Growing up, he lost it as he was taught to be normal."
+          },
+          {
+            "icon": "🚪",
+            "label": "The dark closet",
+            "text": "He trained himself back, praying in a closet with the clothes moved out of the way, somewhere dark, where anything he saw had to be supernatural."
+          },
+          {
+            "icon": "✨",
+            "label": "Sparks and colour",
+            "text": "First came sparks of light, flashes, light behind him and waves of colour."
+          },
+          {
+            "icon": "⏪",
+            "label": "Only in memory",
+            "text": "For a long time he could only see afterwards, in an instant replay of the moment."
+          },
+          {
+            "icon": "🌊",
+            "label": "Sensing first",
+            "text": "He sensed beings around him before his eyes caught up."
+          },
+          {
+            "icon": "👁️",
+            "label": "In the moment",
+            "text": "Over time, sight came in the moment: often like augmented reality, a little added on top of the world."
+          }
+        ],
+        "step": "Step {i} of {n}",
+        "back": "Back",
+        "next": "Next",
+        "again": "Start again",
+        "quote": {
+          "text": "I was supernatural as a kid.",
+          "video_title": "Early Life of a Seer",
+          "youtube_id": "QYlGc_jeaM0",
+          "start": "0:01",
+          "start_s": 1,
+          "confirmed": true
+        }
       }
     }
   }

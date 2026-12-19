@@ -16,6 +16,8 @@ import { RichText } from '../features/glossary/GlossaryContext';
 import { SayButton } from '../components/SayButton';
 import { SupportCard } from '../features/support/SupportCard';
 import { GoLinks } from '../features/golinks/GoLinks';
+import { FirstVideoContext } from '../components/FirstVideo';
+import { firstVideoKey } from './firstVideo';
 
 export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
   const { site } = useApp();
@@ -46,8 +48,9 @@ export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: bo
 
 /** Exported for tests. */
 export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
-  const { site, glossary } = useApp();
+  const { site, glossary, allowlist } = useApp();
   const stage = useStage();
+  const first = firstVideoKey(stage, (id) => allowlist.has(id));
   const heading = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
@@ -57,7 +60,7 @@ export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: bo
   }, [stage, site.site_name, focusOnShow]);
 
   return (
-    <>
+    <FirstVideoContext.Provider value={first}>
       <StageNav current={slug} />
       <header className="hero">
         <div className="orb" aria-hidden="true" />
@@ -89,6 +92,6 @@ export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: bo
         return <SectionComponent key={id} />;
       })}
       <SiteFooter />
-    </>
+    </FirstVideoContext.Provider>
   );
 }

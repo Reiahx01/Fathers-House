@@ -487,7 +487,9 @@
     "kicker": "Ways of prayer",
     "layout": [
       "care",
+      "blueprint",
       "cards",
+      "lifted",
       "practices",
       "ready",
       "journal"
@@ -495,7 +497,15 @@
     "sections": {
       "cards": {
         "heading": "The teaching",
-        "lead": "Eleven short cards, each with his own words and the moment in the video they come from."
+        "lead": "Eleven short cards, each with his own words and the moment in the video they come from.",
+        "style": "path",
+        "path_label": "The cards, as a path",
+        "progress": "{n} of {total} cards opened",
+        "step": "Card {i} of {n}",
+        "prev": "Back",
+        "next": "Next",
+        "all": "Show all cards",
+        "one": "One at a time"
       },
       "practices": {
         "heading": "Practice",
@@ -511,6 +521,73 @@
       },
       "journal": {
         "heading": "Your journal"
+      },
+      "blueprint": {
+        "heading": "Pray in this manner",
+        "lead": "In his reading of Matthew 6, the Lord's Prayer is a pattern, not a script. It begins in the innermost place and moves outward. Tap a ring, or let it flow.",
+        "rings_label": "The three rings, innermost first",
+        "rings": [
+          {
+            "id": "father",
+            "icon": "🕯️",
+            "label": "The innermost: the Father",
+            "text": "Begin with the Father, already present, who already has what you need. You come to receive, not to earn, and not to beg."
+          },
+          {
+            "id": "heaven",
+            "icon": "✨",
+            "label": "Heaven",
+            "text": "From that inner place, what he has comes within reach. Prayer here is relationship: talking, then staying to listen, because you expect an answer."
+          },
+          {
+            "id": "earth",
+            "icon": "🌍",
+            "label": "Earth",
+            "text": "Then heaven comes to earth: into your day, your body, the people around you. It flows out from the inside, instead of you reaching up from outside."
+          }
+        ],
+        "flow": "Let it flow outward",
+        "stop": "Stop",
+        "quote": {
+          "text": "He starts with the father who has what he needs.",
+          "video_title": "How to Pray Like Christ - Mystical Prayer",
+          "youtube_id": "UHqnoxNXhoA",
+          "start": "7:49",
+          "start_s": 469,
+          "confirmed": true
+        }
+      },
+      "lifted": {
+        "heading": "Reaching up, or being picked up",
+        "lead": "He describes prayer growing from you climbing toward God to God lifting you, like a parent picking up a child who lifts their arms. Slide to see the difference.",
+        "slider_label": "From climbing to being lifted",
+        "left": "🪜 I climb",
+        "right": "🤲🏾 I'm lifted",
+        "stops": [
+          {
+            "at": 0,
+            "label": "Climbing the ladder",
+            "text": "The early stages: you reach up, rung by rung, working to get there. It's a real start, and he doesn't look down on it."
+          },
+          {
+            "at": 50,
+            "label": "Arms raised",
+            "text": "Somewhere in between, you stop climbing and lift your arms, like a child does. He teaches the key here is surrender, not just silence: talking first can help you get what's on your mind out, then rest."
+          },
+          {
+            "at": 100,
+            "label": "Picked up",
+            "text": "The higher stages: God reaches down and lifts you. You're no longer the one doing the work. You let them have you."
+          }
+        ],
+        "quote": {
+          "text": "One is you climbing a ladder. The other is God pulling you.",
+          "video_title": "How to Pray Like Christ - Mystical Prayer",
+          "youtube_id": "UHqnoxNXhoA",
+          "start": "13:54",
+          "start_s": 834,
+          "confirmed": true
+        }
       }
     }
   }

@@ -32,6 +32,12 @@ import { HomeSection } from '../features/warfare/HomeSection';
 import { LayersSection } from '../features/warfare/LayersSection';
 import { UmbrellaSection } from '../features/demons/UmbrellaSection';
 import { FeedSection } from '../features/demons/FeedSection';
+import { BlueprintSection } from '../features/prayer/BlueprintSection';
+import { LiftedSection } from '../features/prayer/LiftedSection';
+import { WaysSection } from '../features/seeing/WaysSection';
+import { GrowthSection } from '../features/seeing/GrowthSection';
+import { PairSection } from '../features/tongues/PairSection';
+import { AimSection } from '../features/tongues/AimSection';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -59,4 +65,10 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   layers: LayersSection,
   umbrella: UmbrellaSection,
   feed: FeedSection,
+  blueprint: BlueprintSection,
+  lifted: LiftedSection,
+  ways: WaysSection,
+  growth: GrowthSection,
+  pair: PairSection,
+  aim: AimSection,
 };

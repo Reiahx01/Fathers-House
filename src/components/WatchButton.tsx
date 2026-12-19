@@ -4,11 +4,14 @@ import { useState } from 'react';
 import { useApp } from '../app/AppContext';
 import { embedUrl } from '../core/url';
 import type { Quote } from '../content/types';
+import { useFirstVideo } from './FirstVideo';
+import { videoKey } from '../pages/firstVideo';
 
-/** `startOpen` shows the video straight away (the button can still hide it). */
+/** `startOpen` shows the video straight away (the button can still hide it); so does being the page's first video. */
 export function WatchButton({ quote, startOpen = false }: { quote: Quote; startOpen?: boolean }) {
   const { allowlist, site } = useApp();
-  const [open, setOpen] = useState(startOpen);
+  const first = useFirstVideo();
+  const [open, setOpen] = useState(startOpen || first === videoKey(quote));
   if (!allowlist.has(quote.youtube_id)) return null;
   const ui = site.ui.video;
   return (

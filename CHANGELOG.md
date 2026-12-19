@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.44.0 — 2026-12-19
+- Public pages: **the first video on every page now starts open** (stages 0–4 and every page beside the path). It's the first public video a visitor meets, in page order; the button can still hide it. Pure helper `src/pages/firstVideo.ts`, unit tested; checked that each of the 13 pages opens exactly one video, the first.
+- Beside-the-path pages: the teaching cards are now a **path of glowing stones** (tap a stone or step along; opened cards stay lit on this device; "Show all cards" still lists them). Set per page with `page.sections.cards.style: "path"`.
+- New visual sections, built only from what each page already teaches, reusing that page's checked quotes:
+  - **Prayer:** *Pray in this manner* (three rings, innermost first: the Father, then heaven, then earth; tap a ring or let it flow outward) and *Reaching up, or being picked up* (a slider moves you from climbing a ladder to being lifted).
+  - **Seeing:** *How it grew for him* (his seven steps as a lit timeline) and *The ways it shows up* (seven tiles with small moving pictures; mark the ones that already work for you, saved on this device).
+  - **Tongues:** *Two gifts, one rhythm* (tongues and interpretation as overlapping circles, plus a one-minute-out, one-minute-in round with a wave) and *Aim it* (sparks drift without a focus and stream to your goal with one; the goal is never saved).
+- Animations respect reduced motion; no newer CSS maths, so older phones get the same layout.
+
 ## 0.43.1 — 2026-12-19
 - Healing home: the breathing affirmation now closes with "Ase. Let it settle." (was "Amen").
 

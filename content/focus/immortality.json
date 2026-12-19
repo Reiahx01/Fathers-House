@@ -601,7 +601,15 @@
       },
       "cards": {
         "heading": "The teaching",
-        "lead": "Twelve short cards, each with his own words and the moment in the video they come from."
+        "lead": "Twelve short cards, each with his own words and the moment in the video they come from.",
+        "style": "path",
+        "path_label": "The cards, as a path",
+        "progress": "{n} of {total} cards opened",
+        "step": "Card {i} of {n}",
+        "prev": "Back",
+        "next": "Next",
+        "all": "Show all cards",
+        "one": "One at a time"
       },
       "reread": {
         "heading": "🔄 Reread it",
