@@ -15,7 +15,7 @@ import { StayTimer } from '../HeavenJourney';
 import { MazzarothWheel } from '../MazzarothWheel';
 import { useLabel, useVault } from '../MembersContext';
 import { Disagree, Flags, Journal, MemberNav, Sources } from '../parts';
-import { membersHref } from '../route';
+import { TeachingMap } from '../TeachingMap';
 import { splitPages } from '../paging';
 import { WorkPanel } from '../work/WorkPanel';
 import { WatchDial } from '../times/WatchDial';
@@ -254,15 +254,7 @@ export function TimesPage() {
       ) : null}
       <Journal pageId="times-seasons" title={[L('journal_h')]} intro={[L('journal_lead')]} prompts={d.prompts.map((p) => [p])} />
       <Section heading={L('map_h')} lead={L('map_lead')}>
-        <ul className="mf-map">
-          {pages.map((p, i) => (
-            <li key={`${i}-${p.title}`}>
-              <a className="card" href={membersHref(`times-seasons/${i + 1}`)}>
-                {p.title}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <TeachingMap wing="times-seasons" label={L('map_h')} items={pages.map((p, i) => ({ n: i + 1, title: p.title.replace(/^[^\p{L}\p{N}]+/u, '') }))} />
       </Section>
       <Disagree rows={d.disagree.map(([a, b, c]): [string[], string[], string[]] => [[a], [b], [c]])} />
       <div className="card hv-care" role="note">

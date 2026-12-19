@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.38.1 — 2026-12-18
+- Members Times and Warfare pages: "The full teaching" list was rendering as bulleted inline links with broken boxes. It's now a grid of numbered chapter cards (new `src/members/TeachingMap.tsx`, `.tmap` styles).
+
 ## 0.38.0 — 2026-12-18
 - Members: **⏳ Times, Seasons & Prayer** is now an interactive page (`#/members/times-seasons`; teaching pages stay at `/N`): where time sits in the three worlds, "close a gap of time" (kairos and chronos bars meet as you walk the three steps), an illustrated dial of the eight watches with a live hand, what happened at his 24-hour gathering in each watch, your sleep and work hours shaded so you can see which watches fit your day and where to pray across a boundary, a week-of-watches tracker, the Mazzaroth wheel, under → with → above the principalities, Scorpio → Aquila, a guided "meet the twelve principalities", the nine stages of prayer as a stair (climb, then be picked up) with triunion above it, a triunion slider (100% → 300%) with both versions and a timer, practices and a map of the teaching. Saved on the device only.
 

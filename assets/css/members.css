@@ -913,3 +913,15 @@ button.fm-no { border-color: var(--warn); color: var(--warn); }
 .tm-tri input[type='range'] { width: 100%; accent-color: var(--accent); min-height: var(--tap); }
 .tm-tried { border-color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .tm-moon { animation: none; } .tm-fill, .tm-seg, .tm-swap span, .tm-twelve span { transition: none; } }
+
+
+/* Teaching map: numbered chapter cards (Times, Warfare) */
+.tmap { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 10px; counter-reset: none; }
+.tmap li { margin: 0; padding: 0; }
+.tmap-card { display: flex; align-items: center; gap: 12px; height: 100%; min-height: 60px; padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, transparent), rgba(255, 255, 255, 0.02)); color: var(--ink); text-decoration: none; transition: border-color 0.2s, transform 0.2s, background 0.2s; }
+.tmap-card:hover, .tmap-card:focus-visible { border-color: var(--accent); transform: translateY(-1px); background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 20%, transparent), rgba(255, 255, 255, 0.03)); }
+.tmap-n { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent); color: var(--accent); font-family: var(--serif); font-size: 16px; }
+.tmap-t { flex: 1; font-size: 15px; line-height: 1.3; }
+.tmap-go { flex: none; color: var(--dim); }
+.tmap-card:hover .tmap-go { color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .tmap-card { transition: none; } }

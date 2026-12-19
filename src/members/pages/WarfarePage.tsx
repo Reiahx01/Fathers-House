@@ -15,7 +15,7 @@ import { template } from '../../core/format';
 import { StayTimer } from '../HeavenJourney';
 import { useVault } from '../MembersContext';
 import { Disagree, Flags, Journal, MemberNav, Sources } from '../parts';
-import { membersHref } from '../route';
+import { TeachingMap } from '../TeachingMap';
 import { WorkPanel } from '../work/WorkPanel';
 import { score } from '../christStore';
 import { addWarLog, blockedPowers, parseWarLog, removeWarLog } from '../warStore';
@@ -452,16 +452,7 @@ export function WarfarePage() {
       ) : null}
       <Journal pageId="warfare" title={[L('journal_h')]} intro={[L('journal_lead')]} prompts={d.prompts.map((p) => [p])} />
       <Section heading={L('map_h')} lead={L('map_lead')}>
-        <ul className="mf-map">
-          {d.teaching.map((p) => (
-            <li key={p.n}>
-              <a className="card" href={membersHref(`warfare/${p.n}`)}>
-                <span aria-hidden="true">{p.emoji} </span>
-                {p.title}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <TeachingMap wing="warfare" label={L('map_h')} items={d.teaching} />
       </Section>
       <Disagree rows={d.disagree.map(([a, b, c]): [string[], string[], string[]] => [[a], [b], [c]])} />
       <Flags flags={d.flags.map((f) => [f])} />
