@@ -134,7 +134,7 @@ function Tree({ d, L }: { d: RoyalData; L: Lab }) {
   };
   return (
     <Section heading={L('tree_h')} lead={L('tree_lead')}>
-      <div className="ry-tree-wrap" role="region" aria-label={L('tree_h')} tabIndex={0}>
+      <div className="ry-tree-wrap" role="region" aria-label={L('tree_h')}>
         <ul className="ry-tree">{rootsOf(all).map((x) => branch(x, 0))}</ul>
       </div>
       <p className="small ry-legend">
