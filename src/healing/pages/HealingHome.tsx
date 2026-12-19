@@ -1,13 +1,15 @@
-/** The healing home: the heart of it, today's affirmation, and the five rooms. */
+/** The healing home: the House of Life doors, the heart of it, today's affirmation by breath, and the garden. */
 
 import { useEffect } from 'react';
 import { Section } from '../../components/Section';
 import { useStoredState } from '../../hooks/useStoredState';
 import { Rich } from '../../members/Rich';
 import { useHealVault, useHL } from '../HealingContext';
-import { CareLine, Flags, HealNav, Sources, Tick } from '../parts';
+import { CareLine, Flags, HealNav } from '../parts';
 import { dayStorageKey, parseDay } from '../practiceLog';
-import { healingHref } from '../route';
+import { Breath } from '../home/Breath';
+import { Doors } from '../home/Doors';
+import { Garden } from '../home/Garden';
 
 export function HealingHome() {
   const v = useHealVault();
@@ -19,9 +21,9 @@ export function HealingHome() {
   return (
     <div className="m-page h-page">
       <HealNav />
-      <header className="hero m-hero">
-        <div className="m-emoji" aria-hidden="true">
-          🌿
+      <header className="hero m-hero h-hero">
+        <div className="h-hero-glow" aria-hidden="true">
+          <span>🌿</span>
         </div>
         <p className="kicker">{v.hero.kicker}</p>
         <h1 tabIndex={-1}>{v.hero.title}</h1>
@@ -33,39 +35,21 @@ export function HealingHome() {
         </p>
       </header>
       <CareLine />
+      <Section heading={`🚪 ${t('parts_heading')}`} lead={t('doors_lead')}>
+        <Doors />
+      </Section>
       <Section heading={`🔑 ${t('key_heading')}`}>
-        <div className="card">
+        <div className="card h-keycard">
           <p>
             <Rich nodes={v.key} />
           </p>
         </div>
       </Section>
       <Section heading={`🗣️ ${t('aff_heading')}`} lead={t('aff_say')}>
-        <div className="card h-aff">
-          {v.affirmation.lines.map((l) => (
-            <p key={l} className="h-aff-line">
-              {l}
-            </p>
-          ))}
-          <p className="small">
-            <Rich nodes={v.affirmation.note} />
-          </p>
-          <Sources src={v.affirmation.src} />
-          <Tick checked={Boolean(day.affirm)} onChange={(c) => setDay({ ...day, affirm: c })} label={t('aff_done')} />
-        </div>
+        <Breath said={Boolean(day.affirm)} onSaid={(c) => setDay({ ...day, affirm: c })} />
       </Section>
-      <Section heading={t('parts_heading')}>
-        <div className="m-wings">
-          {v.parts.map((p) => (
-            <a key={p.id} className="card m-wing" href={healingHref(p.id)}>
-              <span className="m-wing-art" aria-hidden="true">
-                {p.emoji}
-              </span>
-              <h3>{p.title}</h3>
-              <p>{p.blurb}</p>
-            </a>
-          ))}
-        </div>
+      <Section heading={`🌱 ${t('garden_heading')}`} lead={t('garden_lead')}>
+        <Garden today={day} />
       </Section>
       <Flags />
     </div>

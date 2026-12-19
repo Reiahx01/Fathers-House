@@ -2,7 +2,12 @@ import { describe, expect, it } from 'vitest';
 import { parseHash } from '../../src/app/router';
 import { parseHealingPath, healingHref } from '../../src/healing/route';
 import { isHealingVault } from '../../src/healing/HealingContext';
-import { addHealEntry, anyDone, dayStorageKey, lastSevenDays, parseDay, parseHealLog, removeHealEntry } from '../../src/healing/practiceLog';
+import {
+  addHealEntry, anyDone, dayStorageKey, doneCount, lastDays, lastSevenDays, moveInSession, parseDay, parseHealLog, parseSession, removeHealEntry,
+  sproutFor, toggleInSession,
+} from '../../src/healing/practiceLog';
+import { firstTryScore, isPlayable } from '../../src/healing/caseTrainer';
+import { minuteRange, worldsOf } from '../../src/healing/exercises/worlds';
 import { sampleHealing } from '../fixtures/healing-sample';
 
 describe('healing routes', () => {
@@ -49,5 +54,33 @@ describe('healing practice storage', () => {
     expect(parsed.map((e) => e.id)).toEqual(['b', 'a']);
     expect(removeHealEntry(parsed, 'b').map((e) => e.id)).toEqual(['a']);
     expect(parseHealLog(null)).toEqual([]);
+  });
+});
+
+describe('healing facelift helpers', () => {
+  it('lists n days and grows the garden', () => {
+    const days = lastDays(new Date(2026, 11, 19), 14);
+    expect(days).toHaveLength(14);
+    expect(dayStorageKey(days[0]!)).toBe('h:day:2026-12-06');
+    expect(doneCount({ a: true, b: false, c: true })).toBe(2);
+    expect([0, 1, 2, 4, 9].map(sproutFor)).toEqual(['none', 'seed', 'sprout', 'plant', 'flower']);
+  });
+  it('keeps a clean session list', () => {
+    expect(parseSession(['a', 'zz', 'a', 3, 'b'], ['a', 'b'])).toEqual(['a', 'b']);
+    expect(parseSession('junk', ['a'])).toEqual([]);
+    expect(toggleInSession(['a'], 'b')).toEqual(['a', 'b']);
+    expect(toggleInSession(['a', 'b'], 'a')).toEqual(['b']);
+    expect(moveInSession(['a', 'b', 'c'], 'c', -1)).toEqual(['a', 'c', 'b']);
+    expect(moveInSession(['a', 'b'], 'a', -1)).toEqual(['a', 'b']);
+  });
+  it('scores cases and skips unplayable ones', () => {
+    expect(firstTryScore([{ first: 0, firstOk: true }, undefined, { first: 1, firstOk: false }])).toBe(1);
+    const items = sampleHealing.cases?.items ?? [];
+    expect(items.map(isPlayable)).toEqual([true, false]);
+  });
+  it('describes exercise worlds and lengths', () => {
+    expect(worldsOf(sampleHealing.exercises)).toEqual(['Natural', 'Soul']);
+    expect(minuteRange([2, 5])).toBe('2–5');
+    expect(minuteRange([15])).toBe('15');
   });
 });

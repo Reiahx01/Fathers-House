@@ -13,6 +13,16 @@ export const sampleHealing: HealingVault = {
     log_kind: 'What was it?', log_change: '{b} → {a}', log_remove: 'Remove', kind_self: 'Myself', kind_injury: 'Injury',
     kind_oppression: 'Oppression', kind_unsure: 'Not sure', timer_label: 'Timer', start: 'Start', begin: 'Guide me', show_all: 'Show all',
     chakra_pick: 'Pick a chakra', principle_pick: 'Pick a principle', flow_pick: 'What are you dealing with?',
+    case_heading: 'Case trainer', case_pick: 'Pick a case', case_right: 'Yes.', case_wrong: 'Not quite.', case_next: 'Next question',
+    case_finish: 'See how I did', case_score: '{n} of {total} right on the first try.', case_again: 'Try this case again', case_other: 'Next case',
+    room_clear_one: 'Clear', room_count: '{n} of {total} cleared.', room_clear: 'Room clear.', deck_prev: 'Previous card', deck_next: 'Next card',
+    deck_count: 'Card {i} of {n}', deck_one: 'One card at a time', e_all: 'All', e_filter: 'Filter by world', s_add: 'Add {name} to my session',
+    s_remove: 'Remove {name} from my session', s_up: 'Move {name} earlier', s_down: 'Move {name} later', s_play: 'Play my session',
+    s_now: 'My session: {i} of {n}', s_next: 'Next exercise', s_finish: 'Finish session', s_stop: 'Stop session', s_heading: 'My session',
+    s_total: '{n} exercises · about {m} min', s_empty: 'Nothing yet.', doors_count: 'You have opened {n} of {total} doors.', door_seen: 'visited',
+    breath_begin: 'Begin', breath_next: 'Next breath', breath_last: 'Last line', breath_done: 'Amen.', breath_again: 'Again', breath_one: 'One line at a time',
+    breath_intro: 'Breathe.', breath_cue: 'Breathe in.', garden_day: '{n} ticked', garden_count: 'Grew on {n} of 14 days.', ask_q: 'Stays or moves?',
+    ask_stays: 'It stays put', ask_moves: 'It moves around', ask_note: 'A note.',
   },
   hero: { kicker: 'Healing', title: 'Healing', lead: ['Sample lead.'], quote: ['A sample quote.'] },
   care: ['A sample care line.'],
@@ -57,4 +67,15 @@ export const sampleHealing: HealingVault = {
   blessing: { text: ['A blessing.'], src: [] },
   journal: { title: ['Questions'], intro: ['Write.'], prompts: [['What came?']] },
   flags: [['A flag ✓']],
+  cases: {
+    intro: ['Practice.'],
+    note: ['Written for the site.'],
+    items: [
+      {
+        id: 'one', emoji: '🦶', title: 'Sample case', story: ['A story.'], end: ['See a doctor too.'], src: [{ l: 'Sample' }],
+        steps: [{ q: 'What first?', options: [{ t: 'Wrong pick', ok: false, why: ['Because.'] }, { t: 'Right pick', ok: true, why: ['Yes, because.'] }] }],
+      },
+      { id: 'broken', emoji: '❔', title: 'Unplayable', story: [], end: [], src: [], steps: [{ q: 'No right answer', options: [{ t: 'Nope', ok: false, why: [] }] }] },
+    ],
+  },
 };

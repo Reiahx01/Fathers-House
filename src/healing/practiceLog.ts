@@ -12,13 +12,55 @@ export const dayStorageKey = (date: Date): string => `h:day:${localDateKey(date)
 /** A day's ticks (unknown or junk values are dropped). */
 export const parseDay = booleanRecord;
 
-/** The seven local dates ending today, oldest first. */
-export function lastSevenDays(today: Date): Date[] {
-  return Array.from({ length: 7 }, (_, i) => {
+/** The `n` local dates ending today, oldest first. */
+export function lastDays(today: Date, n: number): Date[] {
+  return Array.from({ length: n }, (_, i) => {
     const d = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-    d.setDate(d.getDate() - (6 - i));
+    d.setDate(d.getDate() - (n - 1 - i));
     return d;
   });
+}
+
+/** The seven local dates ending today, oldest first. */
+export const lastSevenDays = (today: Date): Date[] => lastDays(today, 7);
+
+/** How many things were ticked on a day. */
+export const doneCount = (day: Record<string, boolean>): number => Object.values(day).filter(Boolean).length;
+
+/** The garden plant for a day with `n` ticks: nothing, a seed, a sprout, a plant, a flower. */
+export function sproutFor(n: number): 'none' | 'seed' | 'sprout' | 'plant' | 'flower' {
+  if (n <= 0) return 'none';
+  if (n === 1) return 'seed';
+  if (n <= 3) return 'sprout';
+  if (n <= 5) return 'plant';
+  return 'flower';
+}
+
+/** Which rooms the visitor has opened (for the glowing doors). */
+export const VISITS_KEY = 'h:visits';
+export const parseVisits = booleanRecord;
+
+/** "My session": an ordered list of exercise ids, kept only if they still exist (max 12, no repeats). */
+export const SESSION_KEY = 'h:session';
+export const MAX_SESSION = 12;
+export function parseSession(raw: unknown, known: readonly string[]): string[] {
+  if (!Array.isArray(raw)) return [];
+  const out: string[] = [];
+  for (const x of raw) if (typeof x === 'string' && known.includes(x) && !out.includes(x)) out.push(x);
+  return out.slice(0, MAX_SESSION);
+}
+export function toggleInSession(list: string[], id: string): string[] {
+  if (list.includes(id)) return list.filter((x) => x !== id);
+  return list.length >= MAX_SESSION ? list : [...list, id];
+}
+/** Move an item one place earlier (-1) or later (+1); out-of-range moves change nothing. */
+export function moveInSession(list: string[], id: string, by: -1 | 1): string[] {
+  const i = list.indexOf(id);
+  const j = i + by;
+  if (i < 0 || j < 0 || j >= list.length) return list;
+  const next = [...list];
+  [next[i], next[j]] = [next[j] as string, next[i] as string];
+  return next;
 }
 
 export const anyDone = (day: Record<string, boolean>): boolean => Object.values(day).some(Boolean);

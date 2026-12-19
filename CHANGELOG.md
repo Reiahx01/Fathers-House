@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.42.0 — 2026-12-19
+- Healing (`#/healing`): first half of the interactive facelift. Teaching text is unchanged; everything saved stays on this device.
+  - **Home:** the five rooms are now glowing doors that stay lit once visited ("You've opened 3 of 5 doors"); today's affirmation plays one line per breath inside a breathing ring (finishing ticks "I said it today"); a 14-day **garden** grows a seed, sprout, plant or flower for each day you practised.
+  - **🧭 How to heal:** one question ("does the pain stay put or move?") picks the flowchart path; the path lights up step by step. New **🎯 case trainer**: five short practice scenarios with 2–3 questions each, a reason for every answer, retries and a first-try score. Labelled as written for the site from the Healer Course (not his words); every quote in them is checked against the course content; each ends with "see a doctor too". The healer's etiquette is a card deck (or show all); **🧹 clear the room** lets you tap away each "out"; the times to say no are cards.
+  - **✋ Energy exercises:** a tile deck filtered by world (Natural, Soul, Spirit…), a player with step dots and an **energy ball that grows while the timer runs**, and **🎒 My session**: add exercises, reorder, and play them through in order.
+  - Animations respect reduced-motion. New unit and interaction tests for the garden, session list, case scoring, clearing the room and the exercise filter.
+
 ## 0.41.1 — 2026-12-18
 - Code tidy, no visible change: the ten new interactive members pages (Energies, Sons of Heru, Seven Spirits, Royal Family, Kingdom Within, Herbs, Crystals, Fabrics, Diet, Neteru) were 420–675 lines each. Each is now a short page file (70–100 lines) plus a folder of section modules (`src/members/<wing>/`, each under ~230 lines), matching the "keep modules small" rule in AGENTS.md. Rendered output checked byte-for-byte identical before and after.
 

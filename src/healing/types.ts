@@ -55,6 +55,26 @@ export interface CultureItem {
   detail: Rich;
 }
 
+/** A practice scenario for the case trainer (written for the site from the course, not his words). */
+export interface CaseOption {
+  t: string;
+  ok: boolean;
+  why: Rich;
+}
+export interface CaseStep {
+  q: string;
+  options: CaseOption[];
+}
+export interface HealCase {
+  id: string;
+  emoji: string;
+  title: string;
+  story: Rich;
+  steps: CaseStep[];
+  end: Rich;
+  src: SrcRef[];
+}
+
 export interface HealingVault {
   v: 1;
   made: string;
@@ -86,4 +106,6 @@ export interface HealingVault {
   blessing: { text: Rich; src: SrcRef[] };
   journal: { title: Rich; intro: Rich; prompts: Rich[] };
   flags: Rich[];
+  /** Practice scenarios (v0.42+); optional so older content still opens. */
+  cases?: { intro: Rich; note: Rich; items: HealCase[] };
 }

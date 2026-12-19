@@ -81,6 +81,28 @@ describe('healing interactions', () => {
     expect(items.length).toBe(1);
     expect(within(items[0] as HTMLElement).getByText('8 → 2')).toBeTruthy();
   });
+  it('plays a case: a wrong pick can be retried, then the score', () => {
+    renderUnlocked('how-to-heal');
+    expect(screen.queryByRole('button', { name: /Unplayable/ })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Wrong pick' }));
+    expect(screen.getByText('Not quite.')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Right pick' }));
+    fireEvent.click(screen.getByRole('button', { name: 'See how I did' }));
+    expect(screen.getByText('0 of 1 right on the first try.')).toBeTruthy();
+  });
+  it('clears the room one out at a time', () => {
+    renderUnlocked('how-to-heal');
+    fireEvent.click(screen.getByRole('button', { name: 'Clear: An out.' }));
+    expect(screen.getByText('Room clear.')).toBeTruthy();
+  });
+  it('filters exercises by world and plays a session', () => {
+    renderUnlocked('exercises');
+    fireEvent.click(screen.getByRole('button', { name: 'Soul' }));
+    expect(screen.queryByRole('button', { name: /Warm-up/ })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Add Mindless to my session' }));
+    fireEvent.click(screen.getByRole('button', { name: /Play my session/ }));
+    expect(screen.getByText(/My session: 1 of 1/)).toBeTruthy();
+  });
   it('ticks an exercise for today and counts it toward the daily culture', () => {
     renderUnlocked('exercises');
     const ticks = screen.getAllByLabelText('I did this today') as HTMLInputElement[];
