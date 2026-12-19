@@ -103,6 +103,27 @@ describe('healing interactions', () => {
     fireEvent.click(screen.getByRole('button', { name: /Play my session/ }));
     expect(screen.getByText(/My session: 1 of 1/)).toBeTruthy();
   });
+  it('sorts power and authority, then scores', () => {
+    renderUnlocked('foundations');
+    fireEvent.click(within(screen.getByRole('group', { name: 'Power or authority: A badge' })).getByRole('button', { name: /Authority/ }));
+    fireEvent.click(within(screen.getByRole('group', { name: 'Power or authority: A strongman' })).getByRole('button', { name: /Authority/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Check my piles' }));
+    expect(screen.getByText('1 of 2 in the right pile.')).toBeTruthy();
+  });
+  it('turns a foundation card and counts it', () => {
+    renderUnlocked('foundations');
+    fireEvent.click(screen.getByRole('button', { name: /First/ }));
+    expect(screen.getByText('1 of 2 cards turned.')).toBeTruthy();
+  });
+  it('tallies water and opens the blessing early', () => {
+    renderUnlocked('body');
+    fireEvent.click(screen.getByRole('button', { name: 'One glass more' }));
+    expect(screen.getByText('1 glasses')).toBeTruthy();
+    cleanup();
+    renderUnlocked('practice');
+    fireEvent.click(screen.getByRole('button', { name: 'Open it now anyway' }));
+    expect(screen.getByText('A blessing.')).toBeTruthy();
+  });
   it('ticks an exercise for today and counts it toward the daily culture', () => {
     renderUnlocked('exercises');
     const ticks = screen.getAllByLabelText('I did this today') as HTMLInputElement[];

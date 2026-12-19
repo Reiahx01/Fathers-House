@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.43.0 — 2026-12-19
+- Healing: second half of the interactive facelift. Every Healing room is now interactive. Teaching text unchanged; everything saved stays on this device.
+  - **🌅 Foundations:** the 12 teachings are a deck of cards to turn over (turned cards stay marked, or show all); the **three worlds** as tappable layers (made from, it's for, runs on); a **⚖️ power or authority?** sorter with eight cards from his examples and a score; the four principles of the mind as a **wheel**; the station teachings on a **📻 radio dial** you tune.
+  - **🌿 Body:** today's work · rest · diet check-in shapes a **balance triangle** (a feeling, not a measurement); the chakras sit on a **figure** you tap, with **Descend** walking them crown to root (his descension order); **what fed me today** (the metaphysical diet as a tick grid) and a **water tally** with no target; fasting as a **length line** (under a day, past a day, over a week), each stop with its own 🩺 care line, plus a strong care note at the top (doctor first, never stop medicine, no long dry fasts); his 24-hour autophagy timing marked as his claim.
+  - **📓 My practice:** a plant that grows as you tick the day's healing culture; a **before/after line chart** of the healing log with the average change; journal prompts as a **deck with shuffle**; his **blessing sealed** until seven days in a row (it can always be opened early).
+  - Fix: the case-trainer emoji with skin tone showed as two glyphs on Windows; now plain.
+  - New unit and interaction tests for streaks, balance, water, the sorter, the log chart, the flip deck and the blessing.
+
 ## 0.42.0 — 2026-12-19
 - Healing (`#/healing`): first half of the interactive facelift. Teaching text is unchanged; everything saved stays on this device.
   - **Home:** the five rooms are now glowing doors that stay lit once visited ("You've opened 3 of 5 doors"); today's affirmation plays one line per breath inside a breathing ring (finishing ticks "I said it today"); a 14-day **garden** grows a seed, sprout, plant or flower for each day you practised.

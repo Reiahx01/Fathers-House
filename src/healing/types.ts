@@ -108,4 +108,8 @@ export interface HealingVault {
   flags: Rich[];
   /** Practice scenarios (v0.42+); optional so older content still opens. */
   cases?: { intro: Rich; note: Rich; items: HealCase[] };
+  /** v0.43+: the three worlds as layers, the power/authority sorter, the fasting length guide. */
+  worlds?: { intro: Rich; close: Rich; src: SrcRef[]; items: { id: string; emoji: string; hue: string; name: string; made: string; forPart: string; runs: Rich }[] };
+  sorter?: { intro: Rich; src: SrcRef[]; items: { t: string; kind: 'power' | 'authority'; why: Rich }[] };
+  fastGuide?: { at: string; title: string; text: Rich; care: string }[];
 }

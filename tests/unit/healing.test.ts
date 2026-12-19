@@ -8,6 +8,7 @@ import {
 } from '../../src/healing/practiceLog';
 import { firstTryScore, isPlayable } from '../../src/healing/caseTrainer';
 import { minuteRange, worldsOf } from '../../src/healing/exercises/worlds';
+import { avgDrop, parseBalance, parseWater, sortScore, sparkPoints, streak, trianglePoints } from '../../src/healing/roomsLogic';
 import { sampleHealing } from '../fixtures/healing-sample';
 
 describe('healing routes', () => {
@@ -82,5 +83,27 @@ describe('healing facelift helpers', () => {
     expect(worldsOf(sampleHealing.exercises)).toEqual(['Natural', 'Soul']);
     expect(minuteRange([2, 5])).toBe('2–5');
     expect(minuteRange([15])).toBe('15');
+  });
+});
+
+describe('healing rooms logic', () => {
+  it('cleans water and balance', () => {
+    expect([parseWater(3), parseWater(-2), parseWater(99), parseWater('x')]).toEqual([3, 0, 30, 0]);
+    expect(parseBalance({ work: 12, rest: 'x', diet: 2.6 })).toEqual({ work: 10, rest: 5, diet: 3 });
+    expect(trianglePoints({ work: 10, rest: 10, diet: 10 }).split(' ')).toHaveLength(3);
+  });
+  it('counts streaks, letting today still be empty', () => {
+    expect(streak([true, true, true])).toBe(3);
+    expect(streak([true, true, false])).toBe(2);
+    expect(streak([true, false, true, true])).toBe(2);
+    expect(streak([false, false])).toBe(0);
+  });
+  it('scores the sorter and draws the log', () => {
+    expect(sortScore({ 0: 'power', 1: 'power' }, ['power', 'authority'])).toBe(1);
+    const e = (at: string, before: number, after: number) => ({ id: at, at, who: '', kind: 'self' as const, before, after, what: '' });
+    const log = [e('2026-12-02', 6, 2), e('2026-12-01', 10, 0)];
+    expect(sparkPoints(log, 'before', 100, 10)).toBe('0.0,0.0 100.0,4.0');
+    expect(avgDrop(log)).toBe(7);
+    expect(avgDrop([])).toBeNull();
   });
 });
