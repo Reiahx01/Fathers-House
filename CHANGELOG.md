@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.41.1 — 2026-12-18
+- Code tidy, no visible change: the ten new interactive members pages (Energies, Sons of Heru, Seven Spirits, Royal Family, Kingdom Within, Herbs, Crystals, Fabrics, Diet, Neteru) were 420–675 lines each. Each is now a short page file (70–100 lines) plus a folder of section modules (`src/members/<wing>/`, each under ~230 lines), matching the "keep modules small" rule in AGENTS.md. Rendered output checked byte-for-byte identical before and after.
+
 ## 0.41.0 — 2026-12-18
 - Members: the last two wings are now interactive pages, so every members wing has its own visual page (teaching pages stay at `/N`, linked from each chapter-card map). Everything saved stays on this device.
   - **🍇 Diet, Energy & Purple Plates** (`#/members/diet`): what "diet" means (culture), the health trinity, a purple-plate builder (his view, fact check and safety kept apart), a daily water & rest tally with no targets, water and rest as taught, a fasting guide by length where every length carries its own 🩺 safety line, purple plates & BioGeometry with a fact check, the charging station. Care notes at the top and bottom: his spiritual teaching, not medical advice; check with a doctor before longer fasts, and dry fasting is dangerous.
