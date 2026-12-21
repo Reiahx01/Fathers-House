@@ -9,7 +9,8 @@ import sourcesJson from '../../content/public-sources.json';
 import { validate, type Schema } from '../core/validate';
 import { createAllowlist, findUnlisted, type Allowlist } from '../core/sources';
 import * as schemas from './schemas';
-import { checkStageRules } from './rules';
+import { checkStageRules, collectQuotes } from './rules';
+import { formatStart } from '../core/format';
 import type { GlossaryEntry, PublicSource, Site, Stage } from './types';
 
 export class ContentError extends Error {
@@ -70,6 +71,10 @@ export function loadShared(raw: { site: unknown; glossary: unknown; sources: unk
   const allowlist = createAllowlist(sources);
   const unlisted = findUnlisted(glossary, allowlist);
   if (unlisted.length) throw new ContentError('glossary references videos that are not on the public allowlist', unlisted);
+  const wonderUnlisted = findUnlisted(site.ui.wonder, allowlist);
+  if (wonderUnlisted.length) throw new ContentError('the wonder welcome references videos that are not on the public allowlist', wonderUnlisted);
+  const wonderBad = collectQuotes(site.ui.wonder, 'site.ui.wonder').filter(({ quote }) => !quote.confirmed || formatStart(quote.start_s) !== quote.start);
+  if (wonderBad.length) throw new ContentError('the wonder welcome has unconfirmed or mistimed quotes', wonderBad.map((x) => x.path));
   return { site, glossary, sources, allowlist, stageSlugs: STAGE_SLUGS, pageSlugs: PAGE_SLUGS };
 }
 

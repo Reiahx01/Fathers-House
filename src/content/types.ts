@@ -907,6 +907,22 @@ export interface SiteUi {
   /** Labels for the background-music control on timers. */
   music?: { label: string; on_label: string; off_label: string; on: string; off: string; volume: string };
   support_banner?: { id: string; text: string; donate: string; url: string; read: string; label: string; dismiss_label: string };
+  /** First-visit "let your mind wonder" modal that becomes a bar at the bottom of the screen. */
+  wonder?: WonderCopy;
+}
+
+export interface WonderCopy {
+  label: string;
+  kicker: string;
+  title: string;
+  text: string[];
+  quotes: { quote: Quote; note?: string }[];
+  another: string;
+  go: string;
+  close: string;
+  keep: string;
+  bar_text: string;
+  bar_open: string;
 }
 
 export interface Site {

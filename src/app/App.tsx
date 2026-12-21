@@ -17,6 +17,7 @@ import { useMusicPrefsSync } from '../hooks/useMusic';
 import { StagePage } from '../pages/StagePage';
 import { MembersProvider } from '../members/MembersContext';
 import { HealingProvider } from '../healing/HealingContext';
+import { WonderInvite } from '../features/wonder/WonderInvite';
 
 const MembersArea = lazy(() => import('../members/MembersArea'));
 const HealingArea = lazy(() => import('../healing/HealingArea'));
@@ -87,6 +88,7 @@ function Shell() {
           </div>
         )}
       </main>
+      <WonderInvite />
       <MusicControl floating />
     </>
   );

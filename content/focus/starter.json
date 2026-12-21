@@ -827,7 +827,7 @@
           "soul": "Soul",
           "spirit": "Spirit"
         },
-        "stats": "{n} sessions logged · {d} days this fortnight",
+        "stats": "Sessions logged: {n} · Days this fortnight: {d}",
         "day_label": "{d}: {parts}",
         "day_none": "nothing logged",
         "recent_heading": "Recent notes",

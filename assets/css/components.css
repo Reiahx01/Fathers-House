@@ -892,3 +892,60 @@ a.sn-item:focus-visible { outline: 2px solid var(--moon); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   .sp-figure.is-all .sp-layer, .sp-tri.s-all .sp-tri-glow, .sp-part.is-wrong { animation: none; }
 }
+
+/* ---- v0.48: "Let your mind wonder" welcome (modal -> bottom bar) ----
+   Only transform and opacity animate, so the browser composites the slide on the GPU at the
+   display's full refresh rate (120 fps on a 120 Hz screen). No filters or blur while moving. */
+.wonder-modal { width: min(560px, calc(100% - 24px)); max-height: calc(100dvh - 24px); padding: 0; overflow: auto; color: var(--ink);
+  background: #070a16; border: 1px solid rgba(195, 166, 255, 0.35); border-radius: 22px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 60px rgba(195, 166, 255, 0.15);
+  will-change: transform, opacity; backface-visibility: hidden; animation: wd-in 900ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.wonder-modal::backdrop { background: rgba(3, 5, 13, 0.74); animation: wd-fade 600ms ease both; }
+.wonder-modal.is-leaving { animation: wd-out 420ms cubic-bezier(0.7, 0, 0.84, 0) both; pointer-events: none; }
+.wonder-modal.is-leaving::backdrop { animation: wd-fade-out 420ms ease both; }
+@keyframes wd-in { from { transform: translate3d(0, 105vh, 0) scale(0.94); opacity: 0; } 45% { opacity: 1; } to { transform: translate3d(0, 0, 0) scale(1); opacity: 1; } }
+@keyframes wd-out { from { transform: translate3d(0, 0, 0) scale(1); opacity: 1; } to { transform: translate3d(0, 70vh, 0) scale(0.55); opacity: 0; } }
+@keyframes wd-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes wd-fade-out { from { opacity: 1; } to { opacity: 0; } }
+.wonder-art { position: relative; height: clamp(170px, 32vh, 260px); overflow: hidden; border-radius: 21px 21px 0 0; }
+.wd-sky { display: block; width: 100%; height: 100%; }
+.wd-stars circle { fill: #fff; }
+.wd-stars .tw { animation: wd-tw 3.6s ease-in-out infinite; }
+@keyframes wd-tw { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+.wd-bright { fill: #fff4d6; animation: wd-tw 5s ease-in-out infinite; }
+.wd-shoot { stroke: rgba(255, 250, 235, 0.95); stroke-width: 1.6; stroke-linecap: round; opacity: 0; animation: wd-shoot 7s linear 1.4s infinite; }
+@keyframes wd-shoot { 0% { transform: translate(90px, 30px) rotate(22deg); opacity: 0; } 2% { opacity: 1; } 9% { transform: translate(400px, 155px) rotate(22deg); opacity: 0; } 100% { transform: translate(400px, 155px) rotate(22deg); opacity: 0; } }
+.wd-ground { fill: #070a16; }
+.wd-child { fill: #010207; }
+.wd-child .wd-limb { fill: none; stroke: #010207; stroke-width: 7; stroke-linecap: round; }
+.wd-child .wd-finger { fill: none; stroke: #010207; stroke-width: 2.6; stroke-linecap: round; }
+.wonder-body { padding: 2px 24px 20px; }
+.wonder-x { position: absolute; top: 10px; right: 10px; z-index: 2; min-width: var(--tap); min-height: var(--tap); border-radius: 50%; border: 1px solid rgba(233, 236, 245, 0.25);
+  background: rgba(5, 7, 15, 0.55); color: var(--ink); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.wonder-x:hover, .wonder-x:focus-visible { background: rgba(5, 7, 15, 0.85); }
+.wonder-kicker { margin: 0; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #c3a6ff; }
+.wonder-body h2 { margin: 2px 0 10px; font-family: var(--serif); font-size: clamp(24px, 5vw, 32px); }
+.wonder-quote { margin: 14px 0 6px; padding: 12px 14px; border-left: 2px solid #f2d38a; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; background: rgba(242, 211, 138, 0.07); min-height: 92px; }
+.wonder-quote .quote { margin: 0 0 4px; }
+.wonder-quote figcaption { margin-top: 4px; }
+.wonder-actions { justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.wonder-keep { margin: 10px 0 0; text-align: right; }
+/* the bar */
+.wonder-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 24; display: flex; align-items: center; justify-content: center; gap: 12px;
+  min-height: calc(56px + env(safe-area-inset-bottom)); padding: 0 14px env(safe-area-inset-bottom) 92px; margin: 0; overflow: hidden;
+  border: 0; border-top: 1px solid rgba(195, 166, 255, 0.35); background: #070a16; color: var(--ink); font: inherit; text-align: left; cursor: pointer;
+  box-shadow: 0 -10px 26px rgba(0, 0, 0, 0.45); will-change: transform; animation: wd-bar-in 650ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+@keyframes wd-bar-in { from { transform: translate3d(0, 110%, 0); } to { transform: translate3d(0, 0, 0); } }
+.wonder-bar .wd-sky { position: absolute; inset: 0; z-index: 0; }
+.wonder-bar-text, .wonder-bar-open { position: relative; z-index: 1; }
+.wonder-bar-text { font-family: var(--serif); font-size: 1.02rem; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9); }
+.wonder-bar-open { flex: none; padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(195, 166, 255, 0.55); background: rgba(5, 7, 15, 0.6); font-size: 0.9rem; }
+.wonder-bar:hover .wonder-bar-open, .wonder-bar:focus-visible .wonder-bar-open { background: rgba(195, 166, 255, 0.25); }
+@media (max-width: 520px) { .wonder-bar { padding-left: 64px; justify-content: space-between; } .wonder-bar-text { font-size: 0.92rem; } .wonder-body { padding: 2px 18px 18px; } }
+body.has-wonder-bar { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+body.has-wonder-bar .music-float { bottom: calc(68px + env(safe-area-inset-bottom)); }
+body.has-wonder-bar .pop { bottom: calc(76px + env(safe-area-inset-bottom)); }
+@media (prefers-reduced-motion: reduce) {
+  .wonder-modal, .wonder-modal.is-leaving, .wonder-bar { animation: wd-fade 200ms ease both; }
+  .wd-stars .tw, .wd-bright { animation: none; }
+  .wd-shoot { animation: none; opacity: 0; }
+}

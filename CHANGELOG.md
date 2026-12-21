@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.48.0 — 2026-12-21
+- New site-wide welcome: **"Let your mind wonder."** On a visitor's first load a modal slides up over the page (a native dialog: focus stays inside, Escape closes). It reminds people to come to sonship like a child looking up at the night sky: curious, asking questions, having fun with every step. Closing it slides it down into a slim bar fixed at the bottom of the screen, on every page; tapping the bar opens it again with another of his lines. Seen state is kept on this device only (`wonder:seen`).
+  - The background is drawn in SVG (no image file): a vast starry sky with the Milky Way, twinkling stars, a shooting star, and the silhouette of a child on a hill, head tipped back, pointing up. The bar uses a thin strip of the same sky.
+  - Motion uses only transform and opacity, so the browser composites it at the screen's full refresh rate (120 fps on 120 Hz displays). With reduced motion on, it simply fades and the stars hold still.
+  - Six of his lines, each checked word for word against the captions with its start time: *How to Pray Like Christ - Mystical Prayer* (19:10, 19:54), *You're Trying Too Hard* (9:04), *How to Pray* (4:06) and *The 7 Heavens* (21:14, Yeshua's question "Why can't you enjoy this?", labelled as his telling). The loader now refuses welcome quotes that aren't public, confirmed and correctly timed.
+  - The page reserves room at the bottom for the bar, and the floating music control and glossary pop-ups sit above it.
+- Starter Pack log: the stats line now reads "Sessions logged: 1 · Days this fortnight: 1" (was "1 sessions · 1 days").
+
 ## 0.47.0 — 2026-12-19
 - New public page: **🎒 Starter Pack** (`#/starter`), for people who are new. A "New here? Start here" tile now sits at the top of the home page (it shows "opened · revisit" once the page has been visited on this device), and the page is first in the "Beside the path" menu. Built from three public videos already on the source list (*Cave of Mystery: Body Soul Spirit*, *A Lifestyle of Immersion*, *You're Trying Too Hard*); 29 quotes, each checked word for word against the captions with its start time.
   - **You're three, not one:** a figure with three glowing layers; tap body, soul or spirit for its world, its court in the temple and the door it opens, or see all three. Fact check on 1 Thess 5:23 and Heb 4:12.

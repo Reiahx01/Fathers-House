@@ -185,6 +185,84 @@
       "on": "Turn the background music on",
       "off": "Turn the background music off",
       "volume": "Music volume"
+    },
+    "wonder": {
+      "label": "A reminder to wonder",
+      "kicker": "Before you begin",
+      "title": "Let your mind wonder",
+      "text": [
+        "Sonship isn't homework to get right. Come to it the way a child looks up at a night sky: curious, full of questions, ready to be amazed.",
+        "Ask the questions you really care about, even the silly ones. Let your imagination play. Enjoy every step of the way, including the small ones."
+      ],
+      "quotes": [
+        {
+          "quote": {
+            "text": "That childlike wonder and amazement is a masterful key.",
+            "video_title": "How to Pray Like Christ - Mystical Prayer",
+            "youtube_id": "UHqnoxNXhoA",
+            "start": "19:54",
+            "start_s": 1194,
+            "confirmed": true
+          }
+        },
+        {
+          "quote": {
+            "text": "You know, have fun. Be a kid again. Just ask questions for the sake of asking questions.",
+            "video_title": "You’re Trying Too Hard",
+            "youtube_id": "oQgeLYROdKo",
+            "start": "9:04",
+            "start_s": 544,
+            "confirmed": true
+          }
+        },
+        {
+          "quote": {
+            "text": "Let wonder take over and just ask them stuff.",
+            "video_title": "How to Pray – Building Relationship with Elohim",
+            "youtube_id": "WmEBW1j_ejQ",
+            "start": "4:06",
+            "start_s": 246,
+            "confirmed": true
+          }
+        },
+        {
+          "quote": {
+            "text": "Be a kid again. Start from your state of wonder and just start asking them questions that you care about.",
+            "video_title": "You’re Trying Too Hard",
+            "youtube_id": "oQgeLYROdKo",
+            "start": "9:04",
+            "start_s": 544,
+            "confirmed": true
+          }
+        },
+        {
+          "quote": {
+            "text": "I want you to come with that same childlike amazement, that same wonder, that same cheerfulness, that same expectancy.",
+            "video_title": "How to Pray Like Christ - Mystical Prayer",
+            "youtube_id": "UHqnoxNXhoA",
+            "start": "19:10",
+            "start_s": 1150,
+            "confirmed": true
+          }
+        },
+        {
+          "quote": {
+            "text": "Why can't you enjoy this?",
+            "video_title": "The 7 Heavens - Heavenly Access & Heavenly Structures",
+            "youtube_id": "ZN2sxU9Lf34",
+            "start": "21:14",
+            "start_s": 1274,
+            "confirmed": true
+          },
+          "note": "Yeshua's question to him one day in the heavens, as he tells it. After that, he says, he went back to sightseeing."
+        }
+      ],
+      "another": "Another of his words",
+      "go": "Let's go",
+      "close": "Close",
+      "keep": "This reminder will wait at the bottom of the screen. Tap it any time.",
+      "bar_text": "Let your mind wonder. Have fun with every step.",
+      "bar_open": "Open"
     }
   },
   "about": {

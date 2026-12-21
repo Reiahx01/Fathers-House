@@ -191,8 +191,18 @@ export const site: Schema = {
           type: 'object',
           props: { id: slug, text: shortText, donate: shortText, url: { type: 'string', pattern: /^https:\/\// }, read: shortText, label: shortText, dismiss_label: shortText },
         },
+        wonder: {
+          type: 'object',
+          props: {
+            label: shortText, kicker: shortText, title: shortText,
+            text: { type: 'array', items: text, min: 1 },
+            quotes: { type: 'array', min: 1, items: { type: 'object', props: { quote, note: text }, optional: ['note'], extra: false } },
+            another: shortText, go: shortText, close: shortText, keep: text, bar_text: shortText, bar_open: shortText,
+          },
+          extra: false,
+        },
       },
-      optional: ['support_banner', 'music'],
+      optional: ['support_banner', 'music', 'wonder'],
     },
     about: {
       type: 'object',
