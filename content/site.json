@@ -152,7 +152,13 @@
       "wrong": "That password didn't work. Check it and try again.",
       "error": "The members area couldn't open. Please refresh and try again.",
       "note": "Unlocking happens in your browser. Your password is never sent anywhere, and it's forgotten when you close this tab.",
-      "home_link": "Go to the members home"
+      "home_link": "Go to the members home",
+      "how": {
+        "heading": "How to get the password",
+        "text": "This area is for Nelson J. Castille's School of the Empire (SOTE) students. The password is given in the course's Discord server once you've taken the course and joined. It isn't shared anywhere else.",
+        "link_label": "Find his courses at caveofmystery.org",
+        "url": "https://caveofmystery.org"
+      }
     },
     "say": {
       "button": "Hear him say it",
@@ -171,7 +177,13 @@
       "wrong": "That password didn't work. Check it and try again.",
       "error": "The healing page couldn't open. Please refresh and try again.",
       "note": "Unlocking happens in your browser. Your password is never sent anywhere, and it's forgotten when you close this tab.",
-      "home_link": "Go to the healing home"
+      "home_link": "Go to the healing home",
+      "how": {
+        "heading": "How to get the password",
+        "text": "This page is for students of Nelson J. Castille's Healer Course. The password is given in the course's Discord server once you've taken the course and joined. It isn't shared anywhere else.",
+        "link_label": "Find his courses at caveofmystery.org",
+        "url": "https://caveofmystery.org"
+      }
     },
     "support_banner": {
       "id": "gofundme-2026-12",

@@ -73,3 +73,6 @@ A stage (or focus page) can end its introduction with cards to other pages: `int
 | `spirits[]` (lampstand) | `{ name, quote, note? }`, in Isaiah 11:2 order. The lamp colours are the book's own key (`SPIRIT_COLOURS`), not his teaching, and the page says so. |
 
 Saved on the device: `drawn:page` (the page you're on), `drawn:lamps` (seven booleans), `drawn:visited`.
+
+### Password screens: how to get the password (v0.50.0)
+`site.json` → `ui.members.how` and `ui.healing.how` (optional): `{ heading, text, link_label, url }`, shown under the sign-in form before unlocking. Say who the area is for and where the password is given. Never put a password, a hint, or a private invite link here.

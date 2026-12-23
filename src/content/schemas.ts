@@ -147,6 +147,20 @@ export const glossary: Schema = {
   },
 };
 
+/** A password screen's words, plus an optional "how to get the password" note (never the password itself). */
+const gateUi: Schema = {
+  type: 'object',
+  props: {
+    ...Object.fromEntries(['kicker', 'title', 'lead', 'password_label', 'unlock', 'unlocking', 'wrong', 'error', 'note', 'home_link'].map((k) => [k, shortText])),
+    how: {
+      type: 'object',
+      props: { heading: shortText, text, link_label: shortText, url: { type: 'string', pattern: /^https:\/\/[a-z0-9.-]+(\/[^\s]*)?$/ } },
+      extra: false,
+    },
+  },
+  optional: ['how'],
+};
+
 export const site: Schema = {
   type: 'object',
   props: {
@@ -157,8 +171,8 @@ export const site: Schema = {
       type: 'object',
       props: {
         shell: labels(['skip', 'preview_badge', 'loading', 'error_title', 'error_body', 'not_found_title', 'not_found_body', 'home_link', 'intro_label', 'members_link', 'healing_link']),
-        members: labels(['kicker', 'title', 'lead', 'password_label', 'unlock', 'unlocking', 'wrong', 'error', 'note', 'home_link']),
-        healing: labels(['kicker', 'title', 'lead', 'password_label', 'unlock', 'unlocking', 'wrong', 'error', 'note', 'home_link']),
+        members: gateUi,
+        healing: gateUi,
         session: labels([
           'dialog_label', 'next', 'back', 'pause', 'resume', 'skip_timer', 'end', 'end_confirm', 'end_yes', 'end_no',
           'timer_done', 'what_came_title', 'what_came_placeholder', 'save_entry', 'skip_entry', 'offer_deeper',

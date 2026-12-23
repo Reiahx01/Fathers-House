@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.50.0 — 2026-12-23
+- Both password screens now say how to get in, before you unlock. **Members** (`#/members`): the area is for Nelson J. Castille's School of the Empire (SOTE) students, and the password is given in the course's Discord server once you've taken the course and joined. **Healing** (`#/healing`): the same, for his Healer Course. Both link to caveofmystery.org so people can find the courses. The passwords are never shown or hinted at, and there are no Discord invite links (the servers are private). Words are in `site.json` (`ui.members.how`, `ui.healing.how`).
+- The Path, Drawn: the soft glows (lamp halos, the presence glow, the inner-court lamps) were clipped into squares; the blur now has room to spread.
+
 ## 0.49.0 — 2026-12-23
 - New public page beside the path: **🖍️ The Path, Drawn** (`#/drawn`), the whole sonship journey as a picture book. One small child walks every page, drawn in crayon-style SVG (no image files), from wonder to home. One page at a time with Back / Turn the page, progress dots and swipe on touch screens; the page you're on is remembered on this device (`drawn:page`). It's second in "Beside the path", and the Starter Pack's "Go further" cards link to it.
   - **The beginning (8 pages):** tap the stars and wonder · send your questions up · put down the rocks of earning · lift your hands and be picked up · sit 30 seconds in a breathing glow · ask, then listen for a minute · the dark place, with a sleeping mask (his word is "blindfold") · light one candle and the dark goes.

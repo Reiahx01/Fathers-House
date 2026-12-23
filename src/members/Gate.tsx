@@ -1,6 +1,7 @@
 /**
  * A password sign-in, checked by trying to unlock encrypted content in the browser.
  * Used by the members area (default) and the healing area (its own texts and password).
+ * Below the form, an optional note says who the area is for and where the password is given.
  */
 
 import { useId, useState, type FormEvent } from 'react';
@@ -57,6 +58,17 @@ export function Gate({ texts, unlock: unlockOther }: { texts?: MembersGateUi; un
         </p>
         <p className="small">{ui.note}</p>
       </form>
+      {ui.how ? (
+        <div className="card gate-how">
+          <h2 id={`${id}-how`}>{ui.how.heading}</h2>
+          <p>{ui.how.text}</p>
+          <p>
+            <a href={ui.how.url} target="_blank" rel="noopener noreferrer">
+              {ui.how.link_label}
+            </a>
+          </p>
+        </div>
+      ) : null}
     </section>
   );
 }

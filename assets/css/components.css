@@ -949,3 +949,8 @@ body.has-wonder-bar .pop { bottom: calc(76px + env(safe-area-inset-bottom)); }
   .wd-stars .tw, .wd-bright { animation: none; }
   .wd-shoot { animation: none; opacity: 0; }
 }
+
+/* ---- v0.50: how to get the password (members + healing lock screens) ---- */
+.gate-how { max-width: 560px; margin-left: auto; margin-right: auto; }
+.gate-how h2 { font-size: 18px; margin: 0 0 6px; }
+.gate-how a { color: var(--moon); }

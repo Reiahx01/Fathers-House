@@ -876,7 +876,17 @@ export interface ShellUi {
   healing_link: string;
 }
 
+/** Shown on a password screen before unlocking: who the area is for and where the password is given. */
+export interface GateHowUi {
+  heading: string;
+  text: string;
+  link_label: string;
+  url: string;
+}
+
 export interface MembersGateUi {
+  /** Optional "how to get the password" note (never the password, never an invite link). */
+  how?: GateHowUi;
   kicker: string;
   title: string;
   lead: string;

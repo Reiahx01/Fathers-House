@@ -31,7 +31,7 @@ export function CrayonDefs() {
           <feTurbulence type="fractalNoise" baseFrequency="0.4" numOctaves={2} seed={3} result="w" />
           <feDisplacementMap in="SourceGraphic" in2="w" scale={1.1} xChannelSelector="R" yChannelSelector="G" />
         </filter>
-        <filter id="dr-soft">
+        <filter id="dr-soft" x="-60%" y="-60%" width="220%" height="220%">
           <feGaussianBlur stdDeviation={10} />
         </filter>
       </defs>
