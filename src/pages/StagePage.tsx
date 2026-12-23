@@ -19,6 +19,8 @@ import { GoLinks } from '../features/golinks/GoLinks';
 import { FirstVideoContext } from '../components/FirstVideo';
 import { firstVideoKey } from './firstVideo';
 import { StartHere } from '../features/starter/StartHere';
+import { BookButton } from '../features/drawn/BookButton';
+import { HOME_SLUG } from '../app/router';
 
 export function StagePage({ slug, focusOnShow }: { slug: string; focusOnShow: boolean }) {
   const { site } = useApp();
@@ -63,6 +65,7 @@ export function StageView({ slug, focusOnShow }: { slug: string; focusOnShow: bo
   return (
     <FirstVideoContext.Provider value={first}>
       <StageNav current={slug} />
+      {slug === HOME_SLUG && site.ui.book ? <BookButton /> : null}
       {stage.page.start_here ? <StartHere copy={stage.page.start_here} /> : null}
       <header className="hero">
         <div className="orb" aria-hidden="true" />

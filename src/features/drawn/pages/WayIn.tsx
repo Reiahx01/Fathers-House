@@ -5,7 +5,7 @@
  */
 
 import { useState, type CSSProperties } from 'react';
-import { CRAYON, Drawing, FINE, GOLD, INK, NIGHT, SKIN, SHIRT, SOFT } from '../art';
+import { CRAYON, Drawing, FINE, GOLD, INK, NIGHT, SKIN, SHIRT, SOFT, SOFT_SM } from '../art';
 import { SPIRIT_COLOURS } from '../drawnStore';
 import { label, PageFrame, type PageProps } from '../PageFrame';
 import { template } from '../../../core/format';
@@ -73,7 +73,7 @@ export function WayInPage({ page }: PageProps) {
             const x = 382 + 6 * k;
             return (
               <g key={c}>
-                <circle className="dr-fade" cx={x} cy="297" r="4.5" fill={c} filter={SOFT} style={{ opacity: cur >= 3 ? 0.9 : 0, transitionDelay: `${k * 180}ms` }} />
+                <circle className="dr-fade" cx={x} cy="297" r="4.5" fill={c} filter={SOFT_SM} style={{ opacity: cur >= 3 ? 0.9 : 0, transitionDelay: `${k * 180}ms` }} />
                 <path d={`M${x} 300 C${x - 2} 298 ${x - 1.2} 295 ${x} 292.5 C${x + 1.2} 295 ${x + 2} 298 ${x} 300Z`} fill={c} opacity={lamps} />
               </g>
             );

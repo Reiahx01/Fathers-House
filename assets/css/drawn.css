@@ -53,7 +53,7 @@
 .dr-gather { transition: transform 2600ms cubic-bezier(0.33, 1, 0.68, 1), opacity 2600ms ease-in; }
 .dr-grow { transition: transform 2400ms cubic-bezier(0.16, 1, 0.3, 1), opacity 2400ms ease-out; }
 .dr-roll { transition: transform 1600ms cubic-bezier(0.33, 1, 0.68, 1); }
-.dr-room { transition: fill 2600ms ease-out; }
+.dr-room { transition: opacity 2600ms ease-out; }
 .dr-sun { transition: transform 2200ms cubic-bezier(0.16, 1, 0.3, 1), opacity 2200ms ease-out; }
 .dr-draw { transition: stroke-dashoffset 1100ms ease-out; }
 .dr-hand-turn { transition: transform 260ms linear; }
@@ -88,4 +88,68 @@
 @media (max-width: 520px) {
   .dr-nav .primary, .dr-nav .ghost { flex: 1 1 40%; }
   .dr-dots { order: 3; flex-basis: 100%; }
+}
+
+/* ---- v0.51: "Putting it all together" (Home button + the picture book in a modal) ----
+   Everything that moves here animates transform and opacity only, so the compositor runs it at the
+   screen's refresh rate (120 fps on a 120 Hz screen). Nothing animates size, position, filters or shadows. */
+.book-btn { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px; width: 100%; max-width: 760px; margin: 18px auto 0;
+  padding: 18px 20px; border-radius: var(--radius); border: 2px solid #f4b63c; color: var(--ink); text-align: left; font: inherit; cursor: pointer;
+  background: linear-gradient(135deg, rgba(244, 182, 60, 0.24), rgba(155, 91, 209, 0.2) 55%, rgba(61, 127, 214, 0.18));
+  box-shadow: 0 0 0 4px rgba(244, 182, 60, 0.12), 0 10px 34px rgba(244, 182, 60, 0.22); transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1); }
+.book-btn:hover, .book-btn:focus-visible { transform: translate3d(0, -3px, 0); }
+.book-btn:focus-visible { outline: 3px solid #f4b63c; outline-offset: 3px; }
+.book-btn-art svg { display: block; width: 112px; height: auto; }
+.book-btn-body { display: grid; gap: 3px; min-width: 0; }
+.book-btn-kicker { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #f4b63c; }
+.book-btn-title { font-family: var(--hand); font-size: clamp(24px, 4.6vw, 32px); line-height: 1.1; }
+.book-btn-text { font-size: 14px; color: var(--soft); }
+.book-btn-cta { font-size: 15px; font-weight: 600; color: var(--moon-ink); background: #f4b63c; border-radius: 999px; padding: 10px 16px; white-space: nowrap; }
+@media (max-width: 560px) {
+  .book-btn { grid-template-columns: 1fr; gap: 10px; padding: 16px; }
+  .book-btn-art svg { width: 96px; }
+  .book-btn-cta { justify-self: start; }
+}
+
+html.book-open { overflow: hidden; scrollbar-gutter: stable; }
+.book-modal { width: min(940px, calc(100% - 32px)); max-width: none; max-height: calc(100dvh - 32px); padding: 0; overflow: auto; overscroll-behavior: contain;
+  color: var(--ink); background: var(--night); border: 1px solid rgba(244, 182, 60, 0.45); border-radius: var(--radius);
+  animation: book-in 520ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.book-modal::backdrop { background: rgba(3, 5, 13, 0.8); animation: book-fade 380ms ease-out both; }
+.book-modal.is-leaving { animation: book-out 360ms cubic-bezier(0.7, 0, 0.84, 0) both; pointer-events: none; }
+.book-modal.is-leaving::backdrop { animation: book-fade-out 360ms ease-in both; }
+/* "to" is transform: none, so nothing stays transformed once it's open (fixed pop-ups inside keep the viewport). */
+@keyframes book-in { from { transform: translate3d(0, 48px, 0) scale(0.96); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes book-out { from { transform: none; opacity: 1; } to { transform: translate3d(0, 40px, 0) scale(0.97); opacity: 0; } }
+@keyframes book-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes book-fade-out { from { opacity: 1; } to { opacity: 0; } }
+.book-inner { padding: 0 22px 22px; }
+.book-head { position: sticky; top: 0; z-index: 3; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px;
+  margin: 0 -22px 8px; padding: 12px 22px 10px; background: var(--night); border-bottom: 1px solid var(--line); }
+.book-kicker { grid-column: 1; margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #f4b63c; }
+.book-head h2 { grid-column: 1; margin: 0; font-family: var(--hand); font-size: clamp(22px, 4.4vw, 30px); line-height: 1.15; }
+.book-x { grid-column: 2; grid-row: 1 / span 2; min-width: var(--tap); min-height: var(--tap); border-radius: 50%; border: 1px solid var(--line);
+  background: var(--raise); color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer; }
+.book-x:hover, .book-x:focus-visible { background: var(--raise-on); }
+.book-intro { max-width: 760px; margin: 0 auto 6px; }
+.book-name { margin: 6px 0 0; font-family: var(--hand); font-size: 18px; color: var(--soft); }
+.book-modal .dr-book { max-width: 760px; margin: 0 auto; }
+@media (max-width: 520px) {
+  .book-modal { width: 100%; height: 100dvh; max-height: none; margin: 0; border: 0; border-radius: 0; }
+  .book-inner { padding: 0 14px calc(18px + env(safe-area-inset-bottom)); }
+  .book-head { margin: 0 -14px 8px; padding: calc(10px + env(safe-area-inset-top)) 14px 10px; }
+}
+
+/* A turned page slides in from the side it came from. */
+.dr-page.turn-next { animation: dr-turn-next 420ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.dr-page.turn-back { animation: dr-turn-back 420ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+@keyframes dr-turn-next { from { transform: translate3d(36px, 0, 0); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes dr-turn-back { from { transform: translate3d(-36px, 0, 0); opacity: 0; } to { transform: none; opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .book-modal, .book-modal.is-leaving { animation: book-fade 200ms ease both; }
+  .book-modal.is-leaving { animation-name: book-fade-out; }
+  .book-btn { transition: none; }
+  .book-btn:hover, .book-btn:focus-visible { transform: none; }
+  .dr-page.turn-next, .dr-page.turn-back { animation: book-fade 200ms ease both; }
 }

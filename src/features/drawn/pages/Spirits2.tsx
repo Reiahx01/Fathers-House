@@ -4,7 +4,7 @@
  * you bring back), unlearning (take off customs, culture and carnal stuff) and "class is in you".
  */
 
-import { useMemo, useState, type CSSProperties } from 'react';
+import { useMemo, useRef, useState, type CSSProperties } from 'react';
 import { CRAYON, Drawing, Flame, GOLD, Kid, PALE, SOFT, Tap } from '../art';
 import { alongPoints, seeded, SPIRIT_COLOURS, starPath, type Point } from '../drawnStore';
 import { useLater, useTween } from '../motion';
@@ -76,28 +76,56 @@ export function CounselPage({ page }: PageProps) {
 
 const TRIP: Point[] = [[120, 330], [260, 250], [420, 180], [580, 210], [690, 330]];
 
+const DIM_STAR = '#4a4f74';
+const LIT_STAR = '#7d72d6';
+const START_POINT = alongPoints(TRIP, 0);
+const WALKER_START = `translate(${START_POINT[0].toFixed(1)} ${START_POINT[1].toFixed(1)}) scale(.9)`;
+const HALO_START = `translate(${START_POINT[0].toFixed(1)} ${(START_POINT[1] + 10).toFixed(1)})`;
+
 export function KnowledgePage({ page }: PageProps) {
-  const [pos, setPos] = useState(0);
   const [phase, setPhase] = useState<'home' | 'out' | 'there' | 'back' | 'done'>('home');
-  const [sparks, setSparks] = useState<{ x: number; y: number; r: number; c: string }[]>([]);
   const run = useTween();
   const rnd = useMemo(() => seeded(13), []);
+  // The trip moves the walker and its glow by writing their transforms each frame, lights the stars
+  // it passes and drops sparks into an empty group: the page itself doesn't re-render while it moves.
+  const walker = useRef<SVGGElement>(null);
+  const halo = useRef<SVGCircleElement>(null);
+  const stars = useRef<(SVGPathElement | null)[]>([]);
+  const sparks = useRef<SVGGElement>(null);
+  const place = (k: number) => {
+    const [x, y] = alongPoints(TRIP, k);
+    walker.current?.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(.9)`);
+    halo.current?.setAttribute('transform', `translate(${x.toFixed(1)} ${(y + 10).toFixed(1)})`);
+    return [x, y] as const;
+  };
+  const spark = (x: number, y: number) => {
+    const g = sparks.current;
+    if (!g) return;
+    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    c.setAttribute('cx', (x + (rnd() - 0.5) * 40).toFixed(0));
+    c.setAttribute('cy', (y + (rnd() - 0.5) * 60).toFixed(0));
+    c.setAttribute('r', (2 + rnd() * 3).toFixed(1));
+    c.setAttribute('fill', rnd() < 0.5 ? '#d9b8ff' : PALE);
+    g.appendChild(c);
+    if (g.childNodes.length > 60 && g.firstChild) g.removeChild(g.firstChild);
+  };
   const go = () => {
     if (phase === 'home') {
       setPhase('out');
-      run(4200, (_e, k) => setPos(k), () => setPhase('there'));
+      run(4200, (_e, k) => {
+        place(k);
+        stars.current.forEach((s, i) => {
+          if (s && k >= i / (TRIP.length - 1) - 0.01) s.setAttribute('fill', LIT_STAR);
+        });
+      }, () => setPhase('there'));
     } else if (phase === 'there') {
       setPhase('back');
       run(3000, (_e, k) => {
-        setPos(1 - k);
-        if (rnd() < 0.35) {
-          const [x, y] = alongPoints(TRIP, 1 - k);
-          setSparks((s) => [...s, { x: x + (rnd() - 0.5) * 40, y: y + (rnd() - 0.5) * 60, r: 2 + rnd() * 3, c: rnd() < 0.5 ? '#d9b8ff' : PALE }].slice(-60));
-        }
+        const [x, y] = place(1 - k);
+        if (rnd() < 0.35) spark(x, y);
       }, () => setPhase('done'));
     }
   };
-  const [x, y] = alongPoints(TRIP, pos);
   const glowing = phase === 'back' || phase === 'done';
   const art = (
     <Drawing label={page.label}>
@@ -110,15 +138,22 @@ export function KnowledgePage({ page }: PageProps) {
         <path d="M0 420 Q400 395 800 420 L800 480 L0 480Z" fill="#2e2f63" />
       </g>
       {TRIP.map(([px, py], i) => (
-        <path key={px} d={starPath(px, py - 60, 9, seeded(20 + i))} fill={phase !== 'home' && (phase !== 'out' || pos >= i / (TRIP.length - 1) - 0.01) ? '#7d72d6' : '#4a4f74'} />
+        <path
+          key={px}
+          ref={(el) => {
+            stars.current[i] = el;
+          }}
+          d={starPath(px, py - 60, 9, seeded(20 + i))}
+          fill={phase === 'home' || phase === 'out' ? DIM_STAR : LIT_STAR}
+        />
       ))}
-      <circle cx={x.toFixed(0)} cy={(y + 10).toFixed(0)} r="80" fill={colour(6)} filter={SOFT} opacity={glowing ? 0.7 : 0} />
-      {sparks.map((s, i) => (
-        <circle key={i} cx={s.x.toFixed(0)} cy={s.y.toFixed(0)} r={s.r.toFixed(1)} fill={s.c} />
-      ))}
-      <g filter={CRAYON} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(.9)`}>
-        <Flame x={46} y={-40} colour={colour(5)} sc={0.8} />
-        <Kid />
+      <circle ref={halo} cx="0" cy="0" r="80" transform={HALO_START} fill={colour(6)} filter={SOFT} opacity={glowing ? 0.7 : 0} />
+      <g ref={sparks} />
+      <g ref={walker} transform={WALKER_START}>
+        <g filter={CRAYON}>
+          <Flame x={46} y={-40} colour={colour(5)} sc={0.8} />
+          <Kid />
+        </g>
       </g>
     </Drawing>
   );
@@ -205,7 +240,8 @@ export function ClassInPage({ page }: PageProps) {
   };
   const art = (
     <Drawing label={page.label}>
-      <rect className="dr-room" width="800" height="480" style={{ fill: together ? 'rgb(245, 240, 230)' : '#141634' }} />
+      <rect width="800" height="480" fill="#141634" />
+      <rect className="dr-room" width="800" height="480" fill="rgb(245, 240, 230)" style={{ opacity: together ? 1 : 0 }} />
       <circle className="dr-grow" cx="400" cy="290" r="40" fill="#fffaf0" filter={SOFT} style={{ opacity: together ? 0.95 : 0, transform: together ? 'scale(11.5)' : 'none' }} />
       {ring.map((d) => (
         <g key={d.c} className="dr-gather" style={{ transform: together ? `translate(${(400 - d.x).toFixed(1)}px, ${(290 - d.y).toFixed(1)}px)` : 'none', opacity: together ? 0.1 : 1 }}>

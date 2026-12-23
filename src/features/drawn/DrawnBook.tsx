@@ -9,9 +9,10 @@ import { useStage } from '../../pages/StageContext';
 import { useStoredState } from '../../hooks/useStoredState';
 import { template } from '../../core/format';
 import { CrayonDefs } from './art';
-import { clampPage, PAGE_KEY, parsePage, parseVisited, VISITED_KEY } from './drawnStore';
+import { clampPage, PAGE_KEY, parsePage, parseVisited, turnDirection, VISITED_KEY } from './drawnStore';
 import { BookContext } from './PageFrame';
 import { PAGE_KINDS } from './kinds';
+import { reducedMotion } from './motion';
 
 export function DrawnBook() {
   const cfg = useStage().page.sections.drawn;
@@ -20,7 +21,7 @@ export function DrawnBook() {
   const top = useRef<HTMLElement>(null);
   const [stored, savePage] = useStoredState(PAGE_KEY, parsePage);
   const [visited, setVisited] = useStoredState(VISITED_KEY, parseVisited);
-  const [turned, setTurned] = useState(false);
+  const [turned, setTurned] = useState<'next' | 'back' | null>(null);
   const swipe = useRef<number | null>(null);
   const pages = cfg?.pages ?? [];
   const cur = clampPage(stored, pages.length);
@@ -32,7 +33,8 @@ export function DrawnBook() {
   useEffect(() => {
     if (!turned) return;
     heading.current?.focus({ preventScroll: true });
-    if (typeof top.current?.scrollIntoView === 'function') top.current.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    // Inside the modal this scrolls the dialog, not the page behind it.
+    if (typeof top.current?.scrollIntoView === 'function') top.current.scrollIntoView({ block: 'start', behavior: reducedMotion() ? 'auto' : 'smooth' });
   }, [cur, turned]);
 
   if (!cfg || pages.length === 0) return null;
@@ -40,8 +42,9 @@ export function DrawnBook() {
   if (!page) return null;
   const Kind = PAGE_KINDS[page.id] as (typeof PAGE_KINDS)[keyof typeof PAGE_KINDS] | undefined;
   const go = (n: number) => {
-    savePage(clampPage(((n % pages.length) + pages.length) % pages.length, pages.length));
-    setTurned(true);
+    const to = clampPage(((n % pages.length) + pages.length) % pages.length, pages.length);
+    savePage(to);
+    setTurned(turnDirection(cur, to, pages.length));
   };
   const last = cur === pages.length - 1;
   const onDown = (e: PointerEvent<HTMLDivElement>) => {
@@ -61,7 +64,8 @@ export function DrawnBook() {
     <section className="block dr-book" aria-labelledby={headingId} ref={top}>
       <CrayonDefs />
       <BookContext.Provider value={{ headingId, heading }}>
-        <div className="dr-page" key={page.id} onPointerDown={onDown} onPointerUp={onUp}>
+        {/* A turned page slides in with a transform/opacity animation (keyed, so it runs on every turn). */}
+        <div className={`dr-page${turned ? ` turn-${turned}` : ''}`} key={page.id} onPointerDown={onDown} onPointerUp={onUp}>
           {Kind ? <Kind page={page} /> : null}
         </div>
       </BookContext.Provider>

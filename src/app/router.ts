@@ -18,6 +18,15 @@ export const HEALING_HREF = '#/healing';
 
 export const HOME_SLUG = 'stage-0';
 
+/** "Putting it all together": the picture book opens as a modal over the page; "#/drawn" is its deep link. */
+export const BOOK_SLUG = 'drawn';
+export const BOOK_HREF = `#/${BOOK_SLUG}`;
+
+/** True for a link that should open the picture book instead of navigating ("#/drawn", "#/drawn/"). */
+export function isBookHref(href: string | null | undefined): boolean {
+  return typeof href === 'string' && href.replace(/\/+$/, '') === BOOK_HREF;
+}
+
 /** Link target for a stage. */
 export function hrefFor(slug: string): string {
   return slug === HOME_SLUG ? '#/' : `#/${slug}`;

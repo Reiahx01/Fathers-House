@@ -44,6 +44,12 @@ export const litCount = (lamps: readonly boolean[]): number => lamps.filter((x) 
 
 export const parseVisited = (raw: unknown): boolean => raw === true;
 
+/** Which way a page turn slides in: forward (or wrapping back to page 1 from the end) is "next". */
+export function turnDirection(from: number, to: number, count: number): 'next' | 'back' {
+  if (count > 1 && from === count - 1 && to === 0) return 'next';
+  return to < from ? 'back' : 'next';
+}
+
 /** The stored page, as a number (or 0). Clamped again once the page count is known. */
 export const parsePage = (raw: unknown): number => (typeof raw === 'number' && Number.isFinite(raw) && raw >= 0 ? Math.trunc(raw) : 0);
 

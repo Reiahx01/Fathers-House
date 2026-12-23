@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.51.0 — 2026-12-23
+- **Putting it all together**: The Path, Drawn is no longer a separate page. A strong button at the very top of Home ("Putting it all together", above the Starter Pack tile) opens the whole 22-page picture book in a native modal `<dialog>`. The "Beside the path" menu entry and the Starter Pack card open the same modal in place, and `#/drawn` still works as a deep link (it opens the book over Home). Words in `site.json` (`ui.book`).
+- The modal: Esc, the × button and a click on the backdrop close it; focus goes back to what opened it; the page behind doesn't scroll; full screen at ≤520 px with the book scrolling inside. Opening, closing and every page turn are transform/opacity animations only (compositor-run, so they keep up with 120 Hz screens); reduced motion gets a fade.
+- Smoother drawings: the walk home, the candle's light and the field trip now move one element per frame instead of re-rendering the page; the walker and halo transforms sit outside their crayon filters. The "class is in you" room brightens by fading a light layer (opacity) instead of animating its fill.
+- Fixed the inner-court lamp glows on "the way in" being clipped into squares (they now use a small blur sized for them).
+- Same pages, quotes, care notes, flags and saved state (`drawn:page`, `drawn:lamps`, `drawn:visited`). Inside the book no video opens by itself (an embed loading during the opening slide would stutter it); every Watch button still works. The book page's journal prompts aren't shown in the modal.
+
 ## 0.50.1 — 2026-12-23
 - The Path, Drawn, "the way in": the tiny walker now stays inside the frame at every step. At the last step it stands beside the lampstand in the inner court (steps 2 and 3 were also slightly reframed so the gate and the inner-court door show).
 - Lock screens: the "How to get the password" box is now the same width and alignment as the sign-in card.

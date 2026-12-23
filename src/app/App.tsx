@@ -5,7 +5,7 @@ import { loadShared } from '../content/load';
 import { createStore, probeLocalStorage } from '../core/storage';
 import { AppProvider, useApp } from './AppContext';
 import { ErrorBoundary } from './ErrorBoundary';
-import { useRoute, hrefFor, HOME_SLUG } from './router';
+import { useRoute, hrefFor, HOME_SLUG, BOOK_SLUG } from './router';
 import { GlossaryProvider } from '../features/glossary/GlossaryContext';
 import { JournalProvider } from '../features/journal/JournalContext';
 import { Starfield } from '../layout/Starfield';
@@ -18,6 +18,7 @@ import { StagePage } from '../pages/StagePage';
 import { MembersProvider } from '../members/MembersContext';
 import { HealingProvider } from '../healing/HealingContext';
 import { WonderInvite } from '../features/wonder/WonderInvite';
+import { BookModalProvider } from '../features/drawn/BookModal';
 
 const MembersArea = lazy(() => import('../members/MembersArea'));
 const HealingArea = lazy(() => import('../healing/HealingArea'));
@@ -50,7 +51,10 @@ function Root() {
 
 function Shell() {
   const { pageSlugs, site } = useApp();
-  const { route, navigations } = useRoute(pageSlugs);
+  const { route: at, navigations } = useRoute(pageSlugs);
+  // "#/drawn" is the picture book's deep link: it opens as a modal over Home (see BookModal).
+  const book = at.kind === 'stage' && at.slug === BOOK_SLUG;
+  const route = book ? { kind: 'stage' as const, slug: HOME_SLUG } : at;
   const mainRef = useRef<HTMLElement>(null);
   useMusicPrefsSync();
   const loading = (
@@ -59,7 +63,7 @@ function Shell() {
     </p>
   );
   return (
-    <>
+    <BookModalProvider deepLink={book} navigations={navigations}>
       <Starfield />
       <SkipLink target={mainRef} />
       <TopBar />
@@ -90,6 +94,6 @@ function Shell() {
       </main>
       <WonderInvite />
       <MusicControl floating />
-    </>
+    </BookModalProvider>
   );
 }

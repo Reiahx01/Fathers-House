@@ -920,6 +920,19 @@ export interface SiteUi {
   support_banner?: { id: string; text: string; donate: string; url: string; read: string; label: string; dismiss_label: string };
   /** First-visit "let your mind wonder" modal that becomes a bar at the bottom of the screen. */
   wonder?: WonderCopy;
+  /** "Putting it all together": the Home button and the modal that holds the picture book. */
+  book?: BookCopy;
+}
+
+export interface BookCopy {
+  kicker: string;
+  title: string;
+  text: string;
+  cta: string;
+  /** Shown on the Home button once the book has been opened on this device. */
+  resume: string;
+  /** The × button's accessible name. */
+  close: string;
 }
 
 export interface WonderCopy {

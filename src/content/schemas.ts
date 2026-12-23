@@ -215,8 +215,9 @@ export const site: Schema = {
           },
           extra: false,
         },
+        book: { type: 'object', props: { kicker: shortText, title: shortText, text, cta: shortText, resume: shortText, close: shortText }, extra: false },
       },
-      optional: ['support_banner', 'music', 'wonder'],
+      optional: ['support_banner', 'music', 'wonder', 'book'],
     },
     about: {
       type: 'object',

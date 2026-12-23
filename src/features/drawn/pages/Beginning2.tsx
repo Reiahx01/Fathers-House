@@ -188,22 +188,26 @@ export function DarkPage({ page }: PageProps) {
   );
 }
 
+/** The candle's light, as a transform on a circle of radius 700 (from a 20 px glow to the whole room). */
+const lightAt = (e: number): string => `translate(540 350) scale(${(e === 0 ? 0 : (20 + 680 * e) / 700).toFixed(4)})`;
+
 export function CandlePage({ page }: PageProps) {
-  const [r, setR] = useState(0);
   const [lit, setLit] = useState(false);
   const [done, setDone] = useState(false);
   const run = useTween();
+  // Each frame scales one mask circle; the page doesn't re-render while the light spreads.
+  const glow = useRef<SVGCircleElement>(null);
   const light = () => {
     if (lit) return;
     setLit(true);
-    run(3200, (e) => setR(20 + 680 * e), () => setDone(true));
+    run(3200, (e) => glow.current?.setAttribute('transform', lightAt(e)), () => setDone(true));
   };
   const art = (
     <Drawing label={page.label}>
       <defs>
         <mask id="dr-lightmask">
           <rect width="800" height="480" fill="white" />
-          <circle cx="540" cy="350" r={r.toFixed(0)} fill="black" filter={SOFT} />
+          <circle ref={glow} cx="0" cy="0" r="700" transform={lightAt(0)} fill="black" filter={SOFT} />
         </mask>
       </defs>
       <g filter={CRAYON}>

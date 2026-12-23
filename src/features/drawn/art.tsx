@@ -34,6 +34,10 @@ export function CrayonDefs() {
         <filter id="dr-soft" x="-60%" y="-60%" width="220%" height="220%">
           <feGaussianBlur stdDeviation={10} />
         </filter>
+        {/* For tiny glows (the inner-court lamps): a big blur on a small shape gets clipped into a square. */}
+        <filter id="dr-soft-sm" x="-150%" y="-150%" width="400%" height="400%">
+          <feGaussianBlur stdDeviation={2} />
+        </filter>
       </defs>
     </svg>
   );
@@ -41,6 +45,7 @@ export function CrayonDefs() {
 
 export const CRAYON = 'url(#dr-crayon)';
 export const SOFT = 'url(#dr-soft)';
+export const SOFT_SM = 'url(#dr-soft-sm)';
 export const FINE = 'url(#dr-fine)';
 
 /** One drawing, 800 × 480. Drawings with tappable parts are a labelled group; the rest are images. */

@@ -84,7 +84,7 @@
         },
         {
           "slug": "drawn",
-          "label": "🖍️ The Path, Drawn"
+          "label": "🖍️ Putting it all together"
         },
         {
           "slug": "prayer",
@@ -279,6 +279,14 @@
       "keep": "This reminder will wait at the bottom of the screen. Tap it any time.",
       "bar_text": "Let your mind wonder. Have fun with every step.",
       "bar_open": "Open"
+    },
+    "book": {
+      "kicker": "🖍️ The whole path, drawn",
+      "title": "Putting it all together",
+      "text": "The whole sonship journey as a 22-page picture book: wonder, letting go, the dark room, the inner court and the Seven Spirits, the four sons, and home.",
+      "cta": "Open the book",
+      "resume": "Pick up where you left off",
+      "close": "Close the book"
     }
   },
   "about": {

@@ -5,7 +5,7 @@ All visible words live in `content/`. Code never contains copy.
 ## Files
 | File | Holds |
 |---|---|
-| `site.json` | Site name, teacher, UI labels (`ui.shell`, `ui.session`, `ui.journal`, `ui.video`, `ui.glossary`, `ui.nav`, `ui.care`), footer, About |
+| `site.json` | Site name, teacher, UI labels (`ui.shell`, `ui.session`, `ui.journal`, `ui.video`, `ui.glossary`, `ui.nav`, `ui.care`), footer, About. Optional `ui.book` (`kicker`, `title`, `text`, `cta`, `resume`, `close`): the Home "Putting it all together" button and the modal that holds the picture book (`content/focus/drawn.json`; `#/drawn` and any link to it open the modal) |
 | `glossary.json` | Terms: `term`, `plain`, optional `bridges` (`church`, `other_path`), optional `quote`, `match` (words that link to it) |
 | `public-sources.json` | `{ youtube_id, title }` for every public video the site may reference. `title` must match each quote's `video_title`. |
 | `stages/stage-N.json` | One stage: intro, optional `care` note, cards, practices, ready-when, journal prompts, safety line, page copy and `page.layout` |

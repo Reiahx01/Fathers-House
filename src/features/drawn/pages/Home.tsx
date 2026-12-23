@@ -4,7 +4,7 @@
  * and small crown) up the path, and the door opens in golden light.
  */
 
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { CRAYON, Drawing, GOLD, Kid, SOFT } from '../art';
 import { mix, quadPoint, SPIRIT_COLOURS, type Point } from '../drawnStore';
 import { useTween } from '../motion';
@@ -19,17 +19,23 @@ const E: Point = [618, 226];
 const onPath = (t: number): [number, number] => (t < 0.5 ? quadPoint(A, B, C, t * 2) : quadPoint(C, D, E, (t - 0.5) * 2));
 const SON_STONES = ['#4cb35a', '#3d7fd6', '#e0393e', '#f4f6fb'];
 
+/** Where the child stands at t (0 … 1) along the path, as an SVG transform. */
+const placeAt = (t: number): string => {
+  const [x, y] = onPath(t);
+  return `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${mix(1.3, 0.4, t).toFixed(3)})`;
+};
+const START = placeAt(0);
+
 export function HomePage({ page }: PageProps) {
-  const [t, setT] = useState(0);
   const [walking, setWalking] = useState(false);
   const [home, setHome] = useState(false);
   const run = useTween();
+  // The walk moves one group each frame by writing its transform; the page itself doesn't re-render.
+  const kid = useRef<SVGGElement>(null);
   const walk = () => {
     setWalking(true);
-    run(5000, (e) => setT(e), () => setHome(true));
+    run(5000, (e) => kid.current?.setAttribute('transform', placeAt(e)), () => setHome(true));
   };
-  const [x, y] = onPath(t);
-  const sc = mix(1.3, 0.4, t);
   const stones = Array.from({ length: 12 }, (_, i) => ({ p: onPath((i + 0.5) / 12), c: SON_STONES[Math.floor(i / 3)] ?? GOLD }));
   const art = (
     <Drawing label={page.label}>
@@ -60,9 +66,11 @@ export function HomePage({ page }: PageProps) {
       ))}
       <path className="dr-slow" d="M600 230 L640 230 L760 480 L480 480Z" fill="#f7e3a1" filter={SOFT} style={{ opacity: home ? 0.7 : 0 }} />
       <rect x="600" y="170" width="40" height="60" fill="#fff3c4" opacity={home ? 1 : 0} />
-      <g filter={CRAYON} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${sc.toFixed(3)})`}>
-        <g transform="translate(0 -98)">
-          <Kid shirt="#9b5bd1" crown />
+      <g ref={kid} transform={START}>
+        <g filter={CRAYON}>
+          <g transform="translate(0 -98)">
+            <Kid shirt="#9b5bd1" crown />
+          </g>
         </g>
       </g>
     </Drawing>
