@@ -7,6 +7,7 @@ import '../assets/css/tokens.css';
 import '../assets/css/base.css';
 import '../assets/css/components.css';
 import '../assets/css/session.css';
+import '../assets/css/drawn.css';
 
 const el = document.getElementById('root');
 if (!el) throw new Error('Missing #root element');

@@ -751,6 +751,7 @@ export interface SectionsCopy {
   nets?: NetsCopy;
   touch?: TouchCopy;
   triune?: TriuneCopy;
+  drawn?: DrawnCopy;
 }
 
 export interface StagePageConfig {
@@ -941,4 +942,67 @@ export interface Site {
 export interface PublicSource {
   youtube_id: string;
   title: string;
+}
+
+/** "The Path, Drawn": the kinds of picture-book page (each has its own drawing and interaction). */
+export type DrawnKind =
+  | 'wonder' | 'questions' | 'letgo' | 'lifted' | 'presence' | 'listen' | 'dark' | 'candle'
+  | 'adoption' | 'wayin' | 'lampstand' | 'lord' | 'wisdom' | 'counsel' | 'knowledge' | 'unlearn' | 'classin'
+  | 'imsety' | 'hapi' | 'duamutef' | 'qebehsenuef' | 'home';
+
+export interface DrawnTry {
+  title: string;
+  text: string;
+}
+
+/** One step of "the way in" (into the inner court within). A step shows a quote or a labelled summary. */
+export interface DrawnStep {
+  heading: string;
+  quote?: Quote;
+  summary?: string;
+  summary_src?: string;
+  note?: string;
+  try: DrawnTry;
+}
+
+/** One lamp on the lampstand. */
+export interface DrawnSpirit {
+  name: string;
+  quote: Quote;
+  note?: string;
+}
+
+export interface DrawnPage {
+  id: DrawnKind;
+  /** What the drawing shows, for screen readers. */
+  label: string;
+  /** Small line above the heading ("page 1 of the beginning"). */
+  part: string;
+  heading: string;
+  /** His words on this page, in order (each verbatim and checked). */
+  quotes: Quote[];
+  /** A short note under the quotes (e.g. "Shown as captioned."). */
+  note?: string;
+  try?: DrawnTry;
+  care?: string;
+  flag?: string;
+  /** A link to the stage this page belongs to. */
+  link?: { to: string; text: string };
+  /** Button and status labels for this page's interaction. */
+  ui: Record<string, string>;
+  /** Labels drawn in the picture (rocks, weeds, signs…). */
+  items?: string[];
+  steps?: DrawnStep[];
+  spirits?: DrawnSpirit[];
+  /** A quote shown only after the visitor's action (e.g. after "Dwell"). */
+  after?: Quote;
+}
+
+export interface DrawnCopy extends SectionCopy {
+  /** "Page {i} of {n}" */
+  status: string;
+  back: string;
+  next: string;
+  restart: string;
+  pages: DrawnPage[];
 }

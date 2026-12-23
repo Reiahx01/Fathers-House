@@ -54,6 +54,7 @@ import { TempleSection } from '../features/starter/TempleSection';
 import { NetsSection } from '../features/starter/NetsSection';
 import { TouchSection } from '../features/starter/TouchSection';
 import { TriuneSection } from '../features/starter/TriuneSection';
+import { DrawnBook } from '../features/drawn/DrawnBook';
 
 export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   care: CareNote,
@@ -103,4 +104,5 @@ export const SECTION_COMPONENTS: Record<SectionId, ComponentType> = {
   nets: NetsSection,
   touch: TouchSection,
   triune: TriuneSection,
+  drawn: DrawnBook,
 };

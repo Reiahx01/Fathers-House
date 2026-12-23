@@ -28,6 +28,7 @@
   /* type */
   --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
   --sans: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --hand: 'Segoe Print', 'Bradley Hand', 'Chalkboard SE', 'Comic Sans MS', 'Comic Neue', cursive; /* picture book */
 
   /* shape */
   --radius: 18px;

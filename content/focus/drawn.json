@@ -1,0 +1,854 @@
+{
+  "n": 9,
+  "slug": "drawn",
+  "name": "The Path, Drawn",
+  "subtitle": "The whole sonship journey as a picture book",
+  "color": "dawn",
+  "intro": {
+    "his_words": {
+      "text": "Sonship is really the journey from coming from humanity to divinity.",
+      "video_title": "7 Spirits of God Excerpt",
+      "youtube_id": "vR6HEZix6cw",
+      "start": "1:02",
+      "start_s": 62,
+      "confirmed": true
+    },
+    "guide": [
+      "One small child walks the whole path: from wonder, to letting go, to the dark room, into the inner court and the school of the Seven Spirits, through the four sons, and home.",
+      "Each page has a drawing, one of his lines, and something small to try. Turn the pages at your own pace; the book remembers where you are on this device.",
+      "The drawings and the small exercises are this book's own. Only the quoted lines are his words."
+    ],
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "starter",
+        "icon": "🎒",
+        "title": "Starter Pack",
+        "text": "New here? Body, soul and spirit, and the temple you are."
+      },
+      {
+        "to": "stage-0",
+        "icon": "🌙",
+        "title": "Come home",
+        "text": "The path starts here: talking with the Royal Family, and letting them answer."
+      },
+      {
+        "to": "prayer",
+        "icon": "🙏🏾",
+        "title": "Prayer",
+        "text": "More on talking with the Royal Family, and letting them reach you."
+      }
+    ]
+  },
+  "cards": [],
+  "practices": [],
+  "ready_when": [],
+  "journal_prompts": [
+    "Which page did I want to stay on?",
+    "What would I ask if I let myself wonder like a kid?",
+    "Which rock is still in my backpack?",
+    "Which of the seven lamps feels closest to me right now?",
+    "Where am I on the path today, and is that okay?"
+  ],
+  "safety": "Go gently. Open your eyes whenever you want. Nothing has to appear. If anything leaves you frightened or unreal, stop, ground yourself and talk with someone you trust.",
+  "page": {
+    "kicker": "A picture book",
+    "layout": [
+      "drawn",
+      "journal"
+    ],
+    "sections": {
+      "drawn": {
+        "heading": "The Path, Drawn",
+        "status": "Page {i} of {n}",
+        "back": "Back",
+        "next": "Turn the page",
+        "restart": "Back to page 1",
+        "pages": [
+          {
+            "id": "wonder",
+            "label": "A small child on a green hill at night, pointing up at the stars and a crescent moon. Tap a star.",
+            "part": "page 1 of the beginning",
+            "heading": "It starts with looking up.",
+            "quotes": [
+              {
+                "text": "I want you to come with that same childlike amazement, that same wonder, that same cheerfulness, that same expectancy.",
+                "video_title": "How to Pray Like Christ - Mystical Prayer",
+                "youtube_id": "UHqnoxNXhoA",
+                "start": "19:10",
+                "start_s": 1150,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Try it (30 seconds)",
+              "text": "Tap a few stars. For each one, ask a question you really wonder about, the way a kid would. You don't need an answer yet."
+            },
+            "ui": {
+              "count": "Stars wondered at: {n}",
+              "star": "Star {i}"
+            }
+          },
+          {
+            "id": "questions",
+            "label": "A child sitting in a meadow at dusk, looking up. Each question the child asks floats up into the sky as a glowing question mark.",
+            "part": "page 2 of the beginning",
+            "heading": "Kids ask about everything. So can you.",
+            "quotes": [
+              {
+                "text": "Anyone with toddlers or little children knows that all they do is ask questions. What is that? Why does that work? Tell me why.",
+                "video_title": "How to Pray – Building Relationship with Elohim",
+                "youtube_id": "WmEBW1j_ejQ",
+                "start": "4:06",
+                "start_s": 246,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Try it",
+              "text": "Ask the Royal Family something you actually care about. Silly is allowed. Each press sends a question up."
+            },
+            "ui": {
+              "ask": "Ask a question",
+              "own": "Now ask one of your own.",
+              "count": "{n} questions in the sky",
+              "mark": "?"
+            },
+            "items": [
+              "What is that?",
+              "Why does that work?",
+              "Tell me why."
+            ]
+          },
+          {
+            "id": "letgo",
+            "label": "A child bent under a backpack piled with rocks labelled earning it, making them show up, doing it right and too big now. Tap each rock to put it down. When they are all down, the child stands up with arms raised.",
+            "part": "page 3 of the beginning",
+            "heading": "You don't have to carry the earning.",
+            "quotes": [
+              {
+                "text": "It's not about you earning it. It's about you surrendering to what is.",
+                "video_title": "How to Pray Like Christ - Mystical Prayer",
+                "youtube_id": "UHqnoxNXhoA",
+                "start": "14:33",
+                "start_s": 873,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Put them down",
+              "text": "Tap each rock. Notice which one feels heaviest for you today."
+            },
+            "ui": {
+              "first": "{n} rocks to put down",
+              "left": "{n} to put down",
+              "done": "All down. Lighter already.",
+              "rock": "Put down: {name}"
+            },
+            "items": [
+              "earning it",
+              "making them show up",
+              "doing it right",
+              "too big now"
+            ],
+            "flag": "The rock labels are mine, taken from his lines in the same video: trying “to make them show up” (14:46), and being “too big… everything must be earned” (18:03–18:11)."
+          },
+          {
+            "id": "lifted",
+            "label": "A child with both arms raised. Big golden arms reach down from a warm light above. Press lift and the child is picked up into the light.",
+            "part": "page 4 of the beginning",
+            "heading": "Lift your hands. Let yourself be picked up.",
+            "quotes": [
+              {
+                "text": "When they're little and they want you to pick them up, they walk up to you and they lift their hands.",
+                "video_title": "How to Pray Like Christ - Mystical Prayer",
+                "youtube_id": "UHqnoxNXhoA",
+                "start": "17:24",
+                "start_s": 1044,
+                "confirmed": true
+              },
+              {
+                "text": "When's the last time you got picked up? Just to be up.",
+                "video_title": "How to Pray Like Christ - Mystical Prayer",
+                "youtube_id": "UHqnoxNXhoA",
+                "start": "17:46",
+                "start_s": 1066,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Try it",
+              "text": "Lift your real hands, like a toddler, fully expecting to be picked up. Stay there a moment. Nothing to do, just to be up."
+            },
+            "ui": {
+              "lift": "Lift your hands",
+              "down": "Set me down"
+            }
+          },
+          {
+            "id": "presence",
+            "label": "A child sitting on a rug with eyes closed, inside a soft golden glow that grows and shrinks with the breath.",
+            "part": "page 5 of the beginning",
+            "heading": "You're already in it. Just notice.",
+            "quotes": [
+              {
+                "text": "It’s not a matter of distance. It’s a matter of awareness.",
+                "video_title": "You’re Trying Too Hard",
+                "youtube_id": "oQgeLYROdKo",
+                "start": "10:58",
+                "start_s": 658,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Sit for 30 seconds",
+              "text": "Breathe with the glow. Don't invite anything in. Just notice what's already here."
+            },
+            "ui": {
+              "start": "Start",
+              "again": "Again",
+              "in": "breathe in",
+              "out": "breathe out",
+              "left": "{phase} · {s} s",
+              "done": "You were in it the whole time."
+            }
+          },
+          {
+            "id": "listen",
+            "label": "A child sitting under a tree at dusk. First a speech bubble with a question mark appears. Then a clock in the sky ticks round while soft waves of sound come toward the child.",
+            "part": "page 6 of the beginning",
+            "heading": "Ask first. Then wait and listen.",
+            "quotes": [
+              {
+                "text": "I want you to ask them questions at the beginning of that hour. And I want you to listen for the rest of it.",
+                "video_title": "Spiritual Warfare & Deliverance Course- Class 1",
+                "youtube_id": "kzRu8x3d51k",
+                "start": "56:20",
+                "start_s": 3380,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Try a small one",
+              "text": "His homework is a whole hour. Here, try one question and one minute of listening."
+            },
+            "ui": {
+              "ask": "Ask",
+              "asked": "Asked. Now let it go out, and get quiet.",
+              "listen": "Listen for 1 minute",
+              "listening": "listening… {s} s",
+              "another": "Ask another",
+              "done": "Heard something? Ask another question and wait again. Nothing yet? That’s fine. This is practice.",
+              "mark": "?"
+            }
+          },
+          {
+            "id": "dark",
+            "label": "A child sitting cross-legged on a rug in a bedroom, wearing a sleeping mask. When the lamp goes off, small stars appear around the child's head.",
+            "part": "page 7 of the beginning",
+            "heading": "In the dark, you see with different eyes.",
+            "quotes": [
+              {
+                "text": "Find some place dark. Use blindfolds if you need to.",
+                "video_title": "Spiritual Warfare & Deliverance Course- Class 1",
+                "youtube_id": "kzRu8x3d51k",
+                "start": "56:41",
+                "start_s": 3401,
+                "confirmed": true
+              },
+              {
+                "text": "Practice seeing by intent alone out of the eyes of your spirit, out of the eyes of your soul.",
+                "video_title": "Spiritual Warfare & Deliverance Course- Class 1",
+                "youtube_id": "kzRu8x3d51k",
+                "start": "57:07",
+                "start_s": 3427,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Try it",
+              "text": "Put on a sleeping mask or turn off the light. Feel the presence around you first. Then, just by meaning to, look around the room with your inner eyes."
+            },
+            "ui": {
+              "off": "Turn the lamp off",
+              "on": "Turn the lamp back on"
+            },
+            "care": "Go gently. Open your eyes whenever you want. Nothing has to appear, and the dark is just a quiet place to practice.",
+            "flag": "The sleeping mask is a drawing of his word “blindfold”."
+          },
+          {
+            "id": "candle",
+            "label": "A dark room. Light the candle beside the child and the light spreads, pushing the dark back until the whole room shows.",
+            "part": "page 8 of the beginning",
+            "heading": "You don't fight the dark. You turn on a light.",
+            "quotes": [
+              {
+                "text": "It's the presence of light that drives out darkness.",
+                "video_title": "Esther & The Heavenly Empire",
+                "youtube_id": "iyXTDv4kzkc",
+                "start": "22:22",
+                "start_s": 1342,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Light the candle.",
+              "text": "Watch what the light does on its own."
+            },
+            "ui": {
+              "light": "Light the candle",
+              "done": "One light, and the whole room shows. Turn the page: the way in, where one light becomes seven."
+            }
+          },
+          {
+            "id": "adoption",
+            "label": "A child stands beside an old parchment covered in ink. Press the button and the old writing wipes clean, then seven coloured flames gather around the child.",
+            "part": "the school of the Seven Spirits · 1",
+            "heading": "When you're adopted, seven teachers come with it.",
+            "quotes": [
+              {
+                "text": "Seven people agreed to teach you everything you needed to know.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "0:00",
+                "start_s": 0,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Sign the adoption.",
+              "text": "In his picture of an old adoption, the parchment was wiped clean, so the only record of the child's life was this one."
+            },
+            "ui": {
+              "sign": "Sign the adoption",
+              "name": "a child of the house",
+              "done": "Seven teachers agreed to train you into maturity."
+            },
+            "flag": "Fact flag: the wiped-parchment adoption is his illustration; no historical source for it has been found yet. His joke in the same video: when the Father doesn't answer a question, “it's not his job”. The seven teachers are the ones teaching you."
+          },
+          {
+            "id": "wayin",
+            "label": "A child sits with eyes closed. A small temple is drawn inside the child's chest. Step by step the picture moves through the gate of the outer court into the inner court, where seven coloured lamps are already lit.",
+            "part": "the way in",
+            "heading": "The Spirits aren't far away. They're inside you.",
+            "quotes": [],
+            "ui": {
+              "step": "Step in",
+              "again": "Start again",
+              "outer": "outer court · body",
+              "inner": "inner court · soul",
+              "innermost": "innermost · spirit",
+              "step_of": "Step {i} of {n}"
+            },
+            "steps": [
+              {
+                "heading": "The Spirits aren't far away. They're inside you.",
+                "quote": {
+                  "text": "The temple has three areas. It has the outer court, it has the inner court and then it has the innermost court.",
+                  "video_title": "Cave of Mystery: Body Soul Spirit",
+                  "youtube_id": "CZ6EgZ9CkJU",
+                  "start": "0:01",
+                  "start_s": 1,
+                  "confirmed": true
+                },
+                "try": {
+                  "title": "Close your eyes.",
+                  "text": "You are the temple. Press “Step in” to walk inside."
+                }
+              },
+              {
+                "heading": "Through the gate: the outer court.",
+                "summary": "He reads the outer court as your body, the inner court as your soul, and the innermost as your spirit.",
+                "summary_src": "Cave of Mystery: Body Soul Spirit · a summary, not his exact words",
+                "try": {
+                  "title": "Feel your body first.",
+                  "text": "Your breath, your weight on the floor. That is the way in, not something to get away from."
+                }
+              },
+              {
+                "heading": "Into the inner court: your soul.",
+                "quote": {
+                  "text": "This is the place where we actually do our learning.",
+                  "video_title": "Cave of Mystery: Body Soul Spirit",
+                  "youtube_id": "CZ6EgZ9CkJU",
+                  "start": "24:05",
+                  "start_s": 1445,
+                  "confirmed": true
+                },
+                "try": {
+                  "title": "Go a little deeper.",
+                  "text": "Past the noise of the day, into the quiet room where you learn."
+                }
+              },
+              {
+                "heading": "The seven lamps are already lit.",
+                "quote": {
+                  "text": "Just as the body is the temple, they exist on the in the inner court. So, they're already in on the inside of you. You just got to start those conversations.",
+                  "video_title": "Esther & The Heavenly Empire",
+                  "youtube_id": "iyXTDv4kzkc",
+                  "start": "53:21",
+                  "start_s": 3201,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned.",
+                "try": {
+                  "title": "Say hello.",
+                  "text": "You don't have to travel or earn this. Turn the page and meet each one."
+                }
+              }
+            ],
+            "flag": "Fact check: in the tabernacle the lampstand stands in the Holy Place, the room before the innermost (Exodus 26:35, 40:24) ✓. Reading the courts as body, soul and spirit is his teaching."
+          },
+          {
+            "id": "lampstand",
+            "label": "A golden seven-branched lampstand in a dark inner court, with a small child looking up at it. Tap each lamp to light it.",
+            "part": "the school of the Seven Spirits",
+            "heading": "Seven teachers agreed to raise you.",
+            "quotes": [
+              {
+                "text": "He stands in the middle of the seven candlesticks, and those seven candlesticks are the seven spirits of God.",
+                "video_title": "Esther & The Heavenly Empire",
+                "youtube_id": "iyXTDv4kzkc",
+                "start": "21:18",
+                "start_s": 1278,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Tap each lamp",
+              "text": "to light it and meet that Spirit. Lamps you light stay lit on this device."
+            },
+            "note": "The colours are this book's own key, so you can tell the seven apart. They aren't from his teaching.",
+            "ui": {
+              "pick": "The Seven Spirits",
+              "idle": "Tap a lamp.",
+              "count": "{n} of 7 lamps lit",
+              "all": "All seven lamps are lit: seven colours, one white light. The light drives out the dark (Esther, 22:22).",
+              "lamp": "Light the lamp: {name}"
+            },
+            "spirits": [
+              {
+                "name": "Spirit of the Lord",
+                "quote": {
+                  "text": "Where the spirit of the Lord is there is freedom.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "2:02",
+                  "start_s": 122,
+                  "confirmed": true
+                },
+                "note": "Freedom, victory, omnipresence and authority. This teacher works alone."
+              },
+              {
+                "name": "Wisdom",
+                "quote": {
+                  "text": "Wisdom doesn't give you advice. Wisdom gives you clarity.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "4:03",
+                  "start_s": 243,
+                  "confirmed": true
+                }
+              },
+              {
+                "name": "Understanding",
+                "quote": {
+                  "text": "Understanding helps you understand what you're looking at.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "5:00",
+                  "start_s": 300,
+                  "confirmed": true
+                }
+              },
+              {
+                "name": "Counsel",
+                "quote": {
+                  "text": "Counsel gives you instructions.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "5:00",
+                  "start_s": 300,
+                  "confirmed": true
+                },
+                "note": "It teaches obedience."
+              },
+              {
+                "name": "Might",
+                "quote": {
+                  "text": "Might is where all the power is, but you don't really access that unless you can follow instructions.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "6:05",
+                  "start_s": 365,
+                  "confirmed": true
+                }
+              },
+              {
+                "name": "Knowledge",
+                "quote": {
+                  "text": "Knowledge is like that one teacher that takes you on all the field trips.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "6:05",
+                  "start_s": 365,
+                  "confirmed": true
+                }
+              },
+              {
+                "name": "Fear of the Lord",
+                "quote": {
+                  "text": "The radiance of what you've been around. It's the perfume of being around God.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "6:05",
+                  "start_s": 365,
+                  "confirmed": true
+                }
+              }
+            ],
+            "flag": "Fact check: Isaiah 11:2 names these seven (KJV) ✓. Revelation 4:5 calls seven lamps of fire “the seven Spirits of God” ✓. Revelation 1:20 says the seven candlesticks are the seven churches, so calling the candlesticks the Spirits is his reading. Isaiah 11:2 itself groups them as he does: the Spirit of the LORD, then “wisdom and understanding”, “counsel and might”, “knowledge and of the fear of the LORD” ✓. The lamp colours (red → violet) are this book's own colour key, used to tell the seven apart. They aren't his teaching."
+          },
+          {
+            "id": "lord",
+            "label": "A child stands with heavy chains around the arms. A red flame rests above. Press the button and the chains break apart and the child raises both arms, free.",
+            "part": "the school of the Seven Spirits · Spirit of the Lord",
+            "heading": "The first teacher sets you free.",
+            "quotes": [
+              {
+                "text": "When the spirit of the Lord rested upon him the chains broke, because where the spirit of the Lord is there is freedom.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "4:03",
+                "start_s": 243,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Freedom · victory · omnipresence · authority.",
+              "text": "He says this Spirit “teaches the class all by itself”. The other six work in pairs."
+            },
+            "ui": {
+              "rest": "Let the Spirit rest on you"
+            },
+            "flag": "Fact check: “where the Spirit of the Lord is, there is liberty” (2 Corinthians 3:17) ✓. The Spirit of the LORD came on Samson and the cords on his arms melted like burnt flax (Judges 15:14) ✓. He's clear this is not the Holy Spirit."
+          },
+          {
+            "id": "wisdom",
+            "label": "A child stands on a high hill above a valley full of fog. Wisdom clears the fog so the whole valley shows. Understanding then labels what the child is looking at.",
+            "part": "the school of the Seven Spirits · Wisdom & Understanding",
+            "heading": "Wisdom clears the view. Understanding tells you what you're seeing.",
+            "quotes": [
+              {
+                "text": "Wisdom doesn't give you advice. Wisdom gives you clarity.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "4:03",
+                "start_s": 243,
+                "confirmed": true
+              },
+              {
+                "text": "Understanding helps you understand what you're looking at. That's why they work together.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "5:00",
+                "start_s": 300,
+                "confirmed": true
+              }
+            ],
+            "ui": {
+              "wis": "Wisdom: clear the fog",
+              "und": "Understanding: what is it?"
+            },
+            "items": [
+              "a village",
+              "an old tree",
+              "a river",
+              "a garden"
+            ],
+            "flag": "His example: Solomon had wisdom and understanding, “the best seer in all of history”, but “didn't have counsel”, so he could see well and still make poor decisions (9:16). The labels in the drawing are mine."
+          },
+          {
+            "id": "counsel",
+            "label": "A child at the start of a path with a big boulder blocking the way. Counsel lights a green signpost. The child follows it to the boulder, then Might bursts blue and the boulder rolls away, showing a garden behind.",
+            "part": "the school of the Seven Spirits · Counsel & Might",
+            "heading": "Counsel gives the instruction. Might comes when you follow it.",
+            "quotes": [
+              {
+                "text": "Counsel gives you instructions.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "5:00",
+                "start_s": 300,
+                "confirmed": true
+              },
+              {
+                "text": "Might is where all the power is, but you don't really access that unless you can follow instructions.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "6:05",
+                "start_s": 365,
+                "confirmed": true
+              }
+            ],
+            "ui": {
+              "ask": "Ask Counsel",
+              "sign": "this way",
+              "asked": "Counsel: “This way.” Now follow it.",
+              "follow": "Follow the instruction",
+              "followed": "You followed it. Now the power.",
+              "might": "Might",
+              "done": "There is power in obedience."
+            },
+            "flag": "His example: a word of knowledge, then a healing right after. The power is in obeying, “which is what the spirit of counsel teaches you” (the captions read “power and obedience”, so only the second half is quoted)."
+          },
+          {
+            "id": "knowledge",
+            "label": "An indigo flame leads a child along a path of stars past the moon, planets and a garden. Coming back, the child glows violet, and little sparkles drift off like perfume.",
+            "part": "the school of the Seven Spirits · Knowledge & the Fear of the Lord",
+            "heading": "Knowledge shows you around. Awe is the glow you bring back.",
+            "quotes": [
+              {
+                "text": "Knowledge is like that one teacher that takes you on all the field trips.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "6:05",
+                "start_s": 365,
+                "confirmed": true
+              },
+              {
+                "text": "It produces the fear of the Lord, which is the radiance of what you've been around. It's the perfume of being around God.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "6:05",
+                "start_s": 365,
+                "confirmed": true
+              }
+            ],
+            "ui": {
+              "go": "Go on the field trip",
+              "went": "He showed you who and what God is, so you understand who and what you are.",
+              "back": "Come back glowing",
+              "done": "The perfume of where you’ve been. People feel it whether you say anything or not."
+            },
+            "flag": "“Fear of the Lord doesn't mean be scared of God” (Esther & The Heavenly Empire, 21:38). His examples of the perfume: Smith Wigglesworth and Charles Finney, invited places “just to be there” (his claim)."
+          },
+          {
+            "id": "unlearn",
+            "label": "A child wears a heavy hat, coat and boots labelled customs, culture and carnal stuff. Tap each one to take it off. Underneath is a simple royal robe and a small crown.",
+            "part": "the school of the Seven Spirits · unlearning",
+            "heading": "The school trains the old ways out of you.",
+            "quotes": [
+              {
+                "text": "They teach and they train us out of our customs, out of our culture, out of whatever carnal stuff we starting with.",
+                "video_title": "Esther & The Heavenly Empire",
+                "youtube_id": "iyXTDv4kzkc",
+                "start": "14:32",
+                "start_s": 872,
+                "confirmed": true
+              }
+            ],
+            "note": "From his teaching on Esther and the seven maidens.",
+            "try": {
+              "title": "Take them off",
+              "text": "Tap each piece. Like Esther with the seven maidens, you're being made ready to be royalty."
+            },
+            "ui": {
+              "first": "{n} pieces to take off",
+              "left": "{n} to take off",
+              "done": "Underneath: royalty. That was you the whole time.",
+              "piece": "Take off: {name}"
+            },
+            "items": [
+              "customs",
+              "culture",
+              "carnal stuff"
+            ],
+            "flag": "Fact check: Esther 2:9 ✓ (seven maidens given to her from the king's house). That the maidens picture the Seven Spirits is his teaching."
+          },
+          {
+            "id": "classin",
+            "label": "A child sits with seven coloured lights in a ring around them. Press the button and the lights come into the child's chest and become one white light that fills the room.",
+            "part": "the school of the Seven Spirits · where class is",
+            "heading": "Class isn't somewhere else. It's in you.",
+            "quotes": [
+              {
+                "text": "Now where is class? It's in you, and it's in heaven, because heaven's in you.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "6:05",
+                "start_s": 365,
+                "confirmed": true
+              },
+              {
+                "text": "You have access to class everywhere, if you choose to.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "7:04",
+                "start_s": 424,
+                "confirmed": true
+              }
+            ],
+            "ui": {
+              "bring": "Bring the seven together",
+              "done": "Seven colours, one white light, and no dark left in the room."
+            }
+          },
+          {
+            "id": "imsety",
+            "label": "A child kneels in a heart-shaped garden bed full of thorny weeds labelled hurt, anger and grief. Tap each weed and it turns into a flower. When all three bloom, fruit grows on the tree.",
+            "part": "the four sons · 1 · Imsety · earth",
+            "heading": "First, the garden of your own heart.",
+            "quotes": [
+              {
+                "text": "You start with working on you first, getting your heart in order, changing the way you see yourself, dealing with the chaos that you have going on on the inside of you.",
+                "video_title": "Kemetic Tuesday - 4 Sons of Heru & the Stages of Sonship",
+                "youtube_id": "hSkri1NjMeA",
+                "start": "2:44",
+                "start_s": 164,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Tend it gently.",
+              "text": "Tap each weed. None of them means you're doing it wrong. They're what this stage is for."
+            },
+            "ui": {
+              "first": "{n} to tend",
+              "left": "{n} to tend",
+              "done": "Fruit grows where the weeds were.",
+              "weed": "Tend: {name}"
+            },
+            "items": [
+              "hurt",
+              "anger",
+              "grief"
+            ],
+            "link": {
+              "to": "stage-1",
+              "text": "Go to Stage 1 · Imsety"
+            }
+          },
+          {
+            "id": "hapi",
+            "label": "A child on a windy hill. Three other children stand apart, each under a small grey cloud. Tap each one and the child goes to them, the cloud blows away, and they join hands in a circle.",
+            "part": "the four sons · 2 · Hapi · air",
+            "heading": "Then the love turns outward.",
+            "quotes": [
+              {
+                "text": "You love your neighbor to the point where you’re able to fight for your neighbor, that your neighbor’s issues become your issues.",
+                "video_title": "Kemetic Tuesday - 4 Sons of Heru & the Stages of Sonship",
+                "youtube_id": "hSkri1NjMeA",
+                "start": "3:08",
+                "start_s": 188,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Notice who's under a cloud.",
+              "text": "Tap each one. Small acts count: noticing, praying, a kind word."
+            },
+            "ui": {
+              "first": "{n} neighbours",
+              "left": "{n} more",
+              "done": "Their issues became your issues. Now there’s a circle.",
+              "go": "Go to this neighbour {i}"
+            },
+            "link": {
+              "to": "stage-2",
+              "text": "Go to Stage 2 · Hapi"
+            }
+          },
+          {
+            "id": "duamutef",
+            "label": "A child holds a big paintbrush in front of a dark wall. Painting leaves trails of red and gold light. Then the wall thins like a curtain and soft shapes of light, beings who were already there, show through.",
+            "part": "the four sons · 3 · Duamutef · fire",
+            "heading": "Creativity wakes up, and you start to see.",
+            "quotes": [
+              {
+                "text": "This is the stage where our souls become reignited and creativity springs forth. This is also the stage in which we begin to see in higher realms.",
+                "video_title": "Kemetic Tuesday - 4 Sons of Heru & the Stages of Sonship",
+                "youtube_id": "hSkri1NjMeA",
+                "start": "4:07",
+                "start_s": 247,
+                "confirmed": true
+              }
+            ],
+            "ui": {
+              "paint": "Paint",
+              "keep": "Keep painting",
+              "ready": "Your soul is reignited. Now look again.",
+              "look": "Look",
+              "done": "They were there the whole time. What was invisible becomes visible."
+            },
+            "care": "Go at your own pace. Some people see quickly and some don't. Seeing isn't engaging: you don't have to talk to everything you notice.",
+            "link": {
+              "to": "stage-3",
+              "text": "Go to Stage 3 · Duamutef"
+            }
+          },
+          {
+            "id": "qebehsenuef",
+            "label": "A child sits beside a still pool high above the clouds, with a white bird gliding nearby. Press visit and the child bobs up and drops back down. Press dwell and the child stays, and a little house appears beside the water.",
+            "part": "the four sons · 4 · Qebehsenuef · water",
+            "heading": "At last you stop visiting, and live there.",
+            "quotes": [
+              {
+                "text": "In this stage, you are living in heavenly places rather than visiting.",
+                "video_title": "Kemetic Tuesday - 4 Sons of Heru & the Stages of Sonship",
+                "youtube_id": "hSkri1NjMeA",
+                "start": "5:05",
+                "start_s": 305,
+                "confirmed": true
+              }
+            ],
+            "after": {
+              "text": "People ask me, “How often do you go to heaven?” I’ll give y’all a secret. I’ve never left.",
+              "video_title": "Ascension Codes",
+              "youtube_id": "fUQApU7REX4",
+              "start": "1:33:06",
+              "start_s": 5586,
+              "confirmed": true
+            },
+            "ui": {
+              "visit": "Visit",
+              "dwell": "Dwell",
+              "visited": "Up and back down. That’s visiting."
+            },
+            "link": {
+              "to": "stage-4",
+              "text": "Go to Stage 4 · Qebehsenuef"
+            }
+          },
+          {
+            "id": "home",
+            "label": "Evening. A long path climbs a hill to a large house with warm lit windows. The path is edged with green, blue, red and white stones for the four sons, and seven coloured lights glow above the door. Press walk home and the child, now taller, walks up the path and the door opens with golden light.",
+            "part": "home",
+            "heading": "Every step was the way home.",
+            "quotes": [
+              {
+                "text": "Sonship is really the journey from coming from humanity to divinity.",
+                "video_title": "7 Spirits of God Excerpt",
+                "youtube_id": "vR6HEZix6cw",
+                "start": "1:02",
+                "start_s": 62,
+                "confirmed": true
+              }
+            ],
+            "try": {
+              "title": "Look back down the path:",
+              "text": "wonder, letting go, the dark room, the seven lamps, the four sons. None of it was earned. All of it was given."
+            },
+            "ui": {
+              "walk": "Walk home",
+              "done": "Welcome home. The son comes back in the form of the Father."
+            }
+          }
+        ]
+      },
+      "journal": {
+        "heading": "Your journal"
+      }
+    }
+  }
+}

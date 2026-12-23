@@ -35,6 +35,12 @@
         "text": "The path starts here: talking with the Royal Family, and letting them answer."
       },
       {
+        "to": "drawn",
+        "icon": "🖍️",
+        "title": "The Path, Drawn",
+        "text": "The whole journey as a picture book, from wonder to home."
+      },
+      {
         "to": "seeing",
         "icon": "👁️",
         "title": "Seeing in the spirit",

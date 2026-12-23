@@ -95,9 +95,9 @@ export const stage: Schema = {
       optional: ['heart_line', 'heart_line_video_open', 'links_label', 'links'],
     },
     care,
-    cards: { type: 'array', items: card, min: 1 },
-    practices: { type: 'array', items: practice, min: 1 },
-    ready_when: { type: 'array', items: { type: 'object', props: { text, from: quote } }, min: 1 },
+    cards: { type: 'array', items: card },
+    practices: { type: 'array', items: practice },
+    ready_when: { type: 'array', items: { type: 'object', props: { text, from: quote } } },
     journal_prompts: { type: 'array', items: text, min: 1 },
     safety: text,
     page: {

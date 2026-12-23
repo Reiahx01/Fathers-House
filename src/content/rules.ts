@@ -37,8 +37,11 @@ export function checkStageRules(name: string, stage: Stage, kind: 'stage' | 'foc
     notice: stage.page.notice_items,
     fruit: stage.page.fruit,
   };
+  // cards, practices and ready-when lists may be empty only when their section isn't on the page.
+  const lists: Partial<Record<string, readonly unknown[]>> = { cards: stage.cards, practices: stage.practices, ready: stage.ready_when, journal: stage.journal_prompts };
   for (const id of layout) {
     if (id in needs && !needs[id]) problems.push(`${name}: layout has "${id}" but its content is missing`);
+    if (lists[id]?.length === 0) problems.push(`${name}: layout has "${id}" but its list is empty`);
     if (id !== 'care' && !stage.page.sections[id]) problems.push(`${name}: layout has "${id}" but page.sections.${id} is missing`);
   }
 

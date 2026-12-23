@@ -1,0 +1,91 @@
+/* "The Path, Drawn" picture book (src/features/drawn/). Motion is transform/opacity only. */
+.dr-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.dr-book { position: relative; }
+.dr-page { touch-action: pan-y; }
+.dr-art-wrap { margin: 8px 0 4px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #1f2547; }
+.dr-art { display: block; width: 100%; height: auto; }
+.dr-hand, .dr-part, .dr-heading, .dr-try b, .dr-spirit h3, .dr-q { font-family: var(--hand); }
+.dr-part { color: var(--dim); font-size: 17px; margin: 12px 0 0; }
+.dr-heading { font-size: clamp(26px, 5.4vw, 36px); font-weight: 400; line-height: 1.15; margin: 2px 0 6px; color: var(--ink); outline: none; }
+.dr-note, .dr-care { color: var(--soft); }
+.dr-summary { font-family: var(--serif); font-size: 19px; line-height: 1.45; margin: 18px 0 6px; }
+.dr-try { border-left: 4px solid var(--accent); padding: 4px 0 4px 14px; margin: 14px 0; }
+.dr-try p { margin: 0; color: var(--soft); }
+.dr-try b { display: block; font-weight: 400; font-size: 21px; color: var(--ink); }
+.dr-flag { border: 1px dashed var(--line); border-radius: var(--radius-sm); padding: 8px 12px; color: var(--soft); }
+.dr-line { min-height: 1.4em; color: var(--soft); }
+.dr-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+.dr-dots { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; flex: 1 1 160px; min-width: 0; }
+.dr-dots span { width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--moon); opacity: 0.6; }
+.dr-dots span.past { background: color-mix(in srgb, var(--moon) 45%, transparent); }
+.dr-dots span.on { background: var(--accent); border-color: var(--accent); opacity: 1; }
+.dr-status { text-align: center; margin-top: 6px; }
+.dr-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.dr-chip { display: inline-flex; align-items: center; gap: 8px; min-height: var(--tap); padding: 6px 14px; border-radius: 999px; border: 2px solid var(--line); background: var(--raise); color: var(--ink); font: inherit; font-family: var(--hand); font-size: 17px; cursor: pointer; }
+.dr-chip[aria-pressed='true'] { background: var(--raise-on); }
+.dr-chip:disabled { cursor: default; opacity: 0.75; }
+.dr-chip.is-lit { font-weight: 600; }
+.dr-dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid; flex: none; }
+.dr-spirit { min-height: 90px; }
+.dr-spirit h3 { font-weight: 400; font-size: 26px; margin: 4px 0; border-left: 10px solid var(--accent); padding-left: 10px; }
+
+/* tappable parts of a drawing */
+.dr-tap { cursor: pointer; }
+.dr-tap:focus { outline: none; }
+.dr-tap:focus-visible > * { stroke: #ffffff; stroke-width: 3px; }
+.dr-star, .dr-flame, .dr-fall, .dr-blow, .dr-gather, .dr-grow, .dr-roll { transform-box: fill-box; transform-origin: center; }
+.dr-flame { transform-origin: 50% 100%; }
+
+/* transitions: state changes glide; reduced motion jumps (see below) */
+.dr-fade, .dr-ink { transition: opacity 900ms ease-out; }
+.dr-slow { transition: opacity 1400ms ease-out; }
+.dr-slower, .dr-fog { transition: opacity 2200ms ease-out; }
+.dr-slower { transition-duration: 3000ms; }
+.dr-ink { transition-duration: 1500ms; }
+.dr-fall { transition: transform 900ms cubic-bezier(0.5, 0, 0.75, 0), opacity 900ms ease-in; }
+.dr-lift { transition: transform 1600ms cubic-bezier(0.16, 1, 0.3, 1); }
+.dr-zoom { transition: transform 1400ms cubic-bezier(0.16, 1, 0.3, 1); }
+.dr-walk { transition: transform 1400ms cubic-bezier(0.16, 1, 0.3, 1); }
+.dr-walk-mid { transition: transform 1200ms cubic-bezier(0.16, 1, 0.3, 1); }
+.dr-walk-slow { transition: transform 2400ms cubic-bezier(0.33, 1, 0.68, 1); }
+.dr-burst { transition: transform 1200ms cubic-bezier(0.16, 1, 0.3, 1), opacity 1200ms ease-out; }
+.dr-blow { transition: transform 900ms ease-in, opacity 900ms ease-in; }
+.dr-gather { transition: transform 2600ms cubic-bezier(0.33, 1, 0.68, 1), opacity 2600ms ease-in; }
+.dr-grow { transition: transform 2400ms cubic-bezier(0.16, 1, 0.3, 1), opacity 2400ms ease-out; }
+.dr-roll { transition: transform 1600ms cubic-bezier(0.33, 1, 0.68, 1); }
+.dr-room { transition: fill 2600ms ease-out; }
+.dr-sun { transition: transform 2200ms cubic-bezier(0.16, 1, 0.3, 1), opacity 2200ms ease-out; }
+.dr-draw { transition: stroke-dashoffset 1100ms ease-out; }
+.dr-hand-turn { transition: transform 260ms linear; }
+.dr-q { fill: #f4b63c; animation: dr-rise 4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.dr-q.is-still { animation: none; transform: translate(var(--dx), var(--dy)); fill: #fff3c4; }
+@keyframes dr-rise { to { transform: translate(var(--dx), var(--dy)); fill: #fff3c4; } }
+.dr-breathe { opacity: 0.28; transform-box: fill-box; transform-origin: center; }
+.dr-breathe.is-on { animation: dr-breathe 10s ease-in-out infinite; }
+@keyframes dr-breathe { 0%, 100% { transform: scale(0.86); opacity: 0.22; } 50% { transform: scale(1.43); opacity: 0.47; } }
+.dr-waves { opacity: 0; }
+.dr-waves.is-on { animation: dr-pulse 1.4s ease-in-out infinite; }
+@keyframes dr-pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.8; } }
+.dr-bob { animation: dr-bob 2s ease-in-out; }
+@keyframes dr-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-60px); } }
+.dr-shoot { animation: dr-shoot 7s ease-in infinite; }
+@keyframes dr-shoot { 0%, 78% { transform: translate(0, 0); opacity: 0; } 80% { opacity: 1; } 92% { transform: translate(-260px, 120px); opacity: 0; } 100% { opacity: 0; } }
+.dr-star.pop0 { animation: dr-pop-a 700ms ease-out forwards; }
+.dr-star.pop1 { animation: dr-pop-b 700ms ease-out forwards; }
+@keyframes dr-pop-a { 0% { transform: scale(1); } 40% { transform: scale(1.8) rotate(12deg); } 100% { transform: scale(1.25); } }
+@keyframes dr-pop-b { 0% { transform: scale(1); } 40% { transform: scale(1.8) rotate(12deg); } 100% { transform: scale(1.25); } }
+.dr-flame.is-lit { animation: dr-flick 1.6s ease-in-out infinite; }
+@keyframes dr-flick { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.12) scaleX(0.94); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-book *, .dr-book *::before, .dr-book *::after { transition-duration: 1ms !important; transition-delay: 0ms !important; animation: none !important; }
+  .dr-shoot { opacity: 0; }
+  .dr-star.pop0, .dr-star.pop1 { transform: scale(1.25); }
+  .dr-breathe.is-on { opacity: 0.4; }
+  .dr-waves.is-on { opacity: 0.6; }
+  .dr-q { transform: translate(var(--dx), var(--dy)); fill: #fff3c4; }
+}
+@media (max-width: 520px) {
+  .dr-nav .primary, .dr-nav .ghost { flex: 1 1 40%; }
+  .dr-dots { order: 3; flex-basis: 100%; }
+}

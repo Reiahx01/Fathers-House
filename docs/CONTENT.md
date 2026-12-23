@@ -61,3 +61,15 @@ A stage (or focus page) can end its introduction with cards to other pages: `int
 | `umbrella` | demons | `word`, `kinds` (quote optional) + labels. |
 | `feed` | demons | `states` (`feeds` true/false), `quote` + labels. Nothing saved. |
 
+
+### The Path, Drawn (v0.49.0)
+`content/focus/drawn.json` is a picture book: one page at a time, each with a crayon drawing (SVG, in `src/features/drawn/`), one or more of his quotes, a "try it" box and a small interaction. Its only page sections are `drawn` and `journal`, so its `cards`, `practices` and `ready_when` lists are empty; a list may be empty only when its section isn't in `page.layout` (checked by `checkStageRules`).
+
+| Field in `page.sections.drawn` | What it is |
+|---|---|
+| `heading`, `status` ("Page {i} of {n}"), `back`, `next`, `restart` | Book labels. |
+| `pages[]` | `{ id, label, part, heading, quotes[], note?, try?: { title, text }, care?, flag?, link?: { to, text }, ui: { … }, items?, steps?, spirits?, after? }`. `id` is the page kind (see `DRAWN_KINDS` in `drawnStore.ts`; `kinds.ts` maps each to its drawing). `label` describes the drawing for screen readers. `ui` holds that page's button and status labels. |
+| `steps[]` (way in) | `{ heading, quote? or summary + summary_src, note?, try }`: one per "Step in". |
+| `spirits[]` (lampstand) | `{ name, quote, note? }`, in Isaiah 11:2 order. The lamp colours are the book's own key (`SPIRIT_COLOURS`), not his teaching, and the page says so. |
+
+Saved on the device: `drawn:page` (the page you're on), `drawn:lamps` (seven booleans), `drawn:visited`.
