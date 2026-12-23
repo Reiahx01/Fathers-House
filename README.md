@@ -38,7 +38,7 @@ A page beside the path, [Seeing in the spirit](https://reiahx01.github.io/Father
 Everything on the five-stage path comes from videos that are public on his YouTube channel. Class recordings, courses and other non-public material are kept out of it.
 
 ## The members area
-For **Nelson's mentorship students** there's a password-protected members area. Tap **🔒 Members** in the top bar (or go to [#/members](https://reiahx01.github.io/Fathers-House/#/members)) and enter the password you were given.
+For **Nelson J. Castille's School of the Empire (SOTE) students** there's a password-protected members area. Tap **🔒 Members** in the top bar (or go to [#/members](https://reiahx01.github.io/Fathers-House/#/members)) and enter the password. It's given in the course's Discord server once you've taken the course and joined.
 
 It's a study library of his fuller teaching. The first wing covers:
 - **Presence · Anointing · Glory.** Three nested rings to explore, compared side by side, with his three-circle worksheet. There are pages for each one: a presence-size slider, a Seven Spirits picker, the priest → king → emperor ladder and a glory trust tracker.

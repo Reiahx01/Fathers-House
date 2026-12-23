@@ -43,14 +43,14 @@
         "to": "members/manifestation",
         "icon": "✨",
         "title": "Manifestation",
-        "text": "For mentorship students: his steps from spirit to soul to body, with a garden to track what you're growing.",
+        "text": "For School of the Empire (SOTE) students: his steps from spirit to soul to body, with a garden to track what you're growing.",
         "members": true
       },
       {
         "to": "members/energy",
         "icon": "⚡",
         "title": "Gathering the energies",
-        "text": "For mentorship students: how to gather natural, soul and spirit energy, with a painted scene for each.",
+        "text": "For School of the Empire (SOTE) students: how to gather natural, soul and spirit energy, with a painted scene for each.",
         "members": true
       }
     ]

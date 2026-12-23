@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.51.1 — 2026-12-23
+- Wording: the members area is now described as being for Nelson J. Castille's **School of the Empire (SOTE) students** everywhere on the public site, matching the members lock screen (v0.50.1). The 16 members "Go further" cards in Stages 1, 3 and 4 and in the Demons, Economy, Heavens, Immortality, Prayer, Seeing, Starter, Times, Tongues and Warfare pages now start "For School of the Empire (SOTE) students:" (was "For mentorship students:"). The README says the same and how the password is given (the course's Discord server). Healing wording unchanged. No passwords or invite links anywhere.
+
 ## 0.51.0 — 2026-12-23
 - **Putting it all together**: The Path, Drawn is no longer a separate page. A strong button at the very top of Home ("Putting it all together", above the Starter Pack tile) opens the whole 22-page picture book in a native modal `<dialog>`. The "Beside the path" menu entry and the Starter Pack card open the same modal in place, and `#/drawn` still works as a deep link (it opens the book over Home). Words in `site.json` (`ui.book`).
 - The modal: Esc, the × button and a click on the backdrop close it; focus goes back to what opened it; the page behind doesn't scroll; full screen at ≤520 px with the book scrolling inside. Opening, closing and every page turn are transform/opacity animations only (compositor-run, so they keep up with 120 Hz screens); reduced motion gets a fade.
