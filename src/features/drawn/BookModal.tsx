@@ -149,13 +149,13 @@ function BookDialog({ onClosed }: { onClosed: () => void }) {
       }}
     >
       <div className="book-inner">
-        <header className="book-head">
+        <div className="book-head">
           <p className="book-kicker">{ui.kicker}</p>
           <h2 id={titleId}>{ui.title}</h2>
           <button type="button" className="book-x" aria-label={ui.close} onClick={close}>
             ×
           </button>
-        </header>
+        </div>
         {state.status === 'ready' ? (
           <StageProvider stage={state.stage}>
             <GlossaryProvider>

@@ -101,7 +101,7 @@ export function KnowledgePage({ page }: PageProps) {
   const spark = (x: number, y: number) => {
     const g = sparks.current;
     if (!g) return;
-    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    const c = document.createElementNS(g.namespaceURI, 'circle'); // the SVG namespace, taken from the group
     c.setAttribute('cx', (x + (rnd() - 0.5) * 40).toFixed(0));
     c.setAttribute('cy', (y + (rnd() - 0.5) * 60).toFixed(0));
     c.setAttribute('r', (2 + rnd() * 3).toFixed(1));
