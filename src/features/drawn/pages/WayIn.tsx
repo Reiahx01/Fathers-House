@@ -10,10 +10,11 @@ import { SPIRIT_COLOURS } from '../drawnStore';
 import { label, PageFrame, type PageProps } from '../PageFrame';
 import { template } from '../../../core/format';
 
-/** The view for each step: [x, y, width] of the 800 × 480 picture to fill the frame with. */
-const VIEWS: [number, number, number][] = [[0, 0, 800], [255, 226, 290], [340, 250, 120], [364, 276, 72]];
+/** The view for each step: [x, y, width] of the 800 × 480 picture to fill the frame with (height = width × 0.6).
+ *  Each view keeps that step's walker fully in frame; at the last step it stands beside the lampstand. */
+const VIEWS: [number, number, number][] = [[0, 0, 800], [255, 236, 290], [340, 280, 120], [360, 284, 80]];
 /** Where the tiny walker stands at each step (null = not shown yet). */
-const WALK: ([number, number] | null)[] = [null, [400, 400], [400, 346], [400, 334]];
+const WALK: ([number, number] | null)[] = [null, [400, 400], [400, 346], [414, 327]];
 
 export function WayInPage({ page }: PageProps) {
   const steps = page.steps ?? [];
@@ -79,7 +80,7 @@ export function WayInPage({ page }: PageProps) {
           })}
           {walk ? (
             <>
-              <path d="M400 400 L400 346 L400 334" fill="none" stroke="#fbf6ec" strokeWidth="1" strokeDasharray="2 3" opacity="0.7" />
+              <path d="M400 400 L400 346 L414 327" fill="none" stroke="#fbf6ec" strokeWidth="1" strokeDasharray="2 3" opacity="0.7" />
               <g className="dr-walk" style={{ transform: `translate(${walk[0]}px, ${walk[1]}px)` }}>
                 <circle cx="0" cy="-5.5" r="2.4" fill={SKIN} />
                 <path d="M-2.4 -3 Q0 -3.6 2.4 -3 L3 2.5 Q0 3 -3 2.5Z" fill={SHIRT} />

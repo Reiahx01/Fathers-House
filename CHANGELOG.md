@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.50.1 — 2026-12-23
+- The Path, Drawn, "the way in": the tiny walker now stays inside the frame at every step. At the last step it stands beside the lampstand in the inner court (steps 2 and 3 were also slightly reframed so the gate and the inner-court door show).
+- Lock screens: the "How to get the password" box is now the same width and alignment as the sign-in card.
+- Members lock screen intro now says it's for Nelson J. Castille's School of the Empire (SOTE) students, matching the note below it.
+
 ## 0.50.0 — 2026-12-23
 - Both password screens now say how to get in, before you unlock. **Members** (`#/members`): the area is for Nelson J. Castille's School of the Empire (SOTE) students, and the password is given in the course's Discord server once you've taken the course and joined. **Healing** (`#/healing`): the same, for his Healer Course. Both link to caveofmystery.org so people can find the courses. The passwords are never shown or hinted at, and there are no Discord invite links (the servers are private). Words are in `site.json` (`ui.members.how`, `ui.healing.how`).
 - The Path, Drawn: the soft glows (lamp halos, the presence glow, the inner-court lamps) were clipped into squares; the blur now has room to spread.
