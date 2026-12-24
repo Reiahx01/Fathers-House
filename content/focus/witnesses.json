@@ -1,0 +1,2868 @@
+{
+  "n": 7,
+  "slug": "witnesses",
+  "name": "The Cloud of Witnesses",
+  "subtitle": "Mystics Nelson honours, and what they could do",
+  "color": "violet",
+  "intro": {
+    "his_words": {
+      "text": "It came down to the way that I learned how to pray, um, via the cloud of witnesses, which is just to sit and wait on the presence to manifest, and once it does, let it manifest more.",
+      "video_title": "5 Types of Power",
+      "youtube_id": "_U_KhJbACGw",
+      "start": "1:08:58",
+      "start_s": 4138,
+      "confirmed": true
+    },
+    "guide": [
+      "Hebrews 12:1 says we are ‘compassed about with so great a cloud of witnesses’. Nelson teaches that the saints who went before are alive in the heavens, and that some of them still mentor people today.",
+      "This page gathers the mystics he names in his public videos: what he says about each, and what they were known for, from healing and visions to fire, trances and being caught up.",
+      "Each gift is labelled by where the story comes from: scripture, their own account, witnesses, church records, later legend, or Nelson's own account. Some stories are well documented; some can't be checked. Read them with wonder, and with your eyes open."
+    ],
+    "heart_line": {
+      "text": "The cloud of witnesses says you are surrounded by a great cloud of witnesses. Those in the heavens that have passed on.",
+      "video_title": "Ascension Codes",
+      "youtube_id": "fUQApU7REX4",
+      "start": "1:12:07",
+      "start_s": 4327,
+      "confirmed": true
+    },
+    "links_label": "Go further",
+    "links": [
+      {
+        "to": "heavens",
+        "icon": "🌌",
+        "title": "The heavens",
+        "text": "How Nelson says the heavens are reached, and what's there."
+      },
+      {
+        "to": "immortality",
+        "icon": "♾️",
+        "title": "Immortality",
+        "text": "Enoch, Elijah and the ones who didn't die."
+      },
+      {
+        "to": "prayer",
+        "icon": "🙏🏾",
+        "title": "Prayer",
+        "text": "Sitting with the presence, the way he learned from the cloud of witnesses."
+      }
+    ]
+  },
+  "care": {
+    "title": "A gentle note",
+    "text": "These are Nelson J. Castille's views and the stories of these men and women as they've been recorded. Not every story has been verified, and some have been questioned; each card says which. Ask what's real and test it. Nothing here is medical advice: stories of healing are testimonies, not promises, and no one should stop medicine or try a long fast because of them.",
+    "help": [
+      "If you're struggling: in the US call or text 988 (Suicide & Crisis Lifeline).",
+      "Anywhere else: findahelpline.com lists free, confidential lines by country."
+    ]
+  },
+  "cards": [],
+  "practices": [],
+  "ready_when": [],
+  "journal_prompts": [
+    "Which witness's story stirred something in me, and why?",
+    "Which gift do I find myself hungry for? What would I do with it?",
+    "Which story do I doubt, and what would help me test it honestly?",
+    "If one of these men or women sat with me today, what would I ask them?"
+  ],
+  "safety": "Read these stories with wonder and with discernment. Stories of healing are testimonies, not promises; keep seeing your doctor, and never stop medicine or try a long fast because of something you read here.",
+  "page": {
+    "kicker": "Beside the path",
+    "layout": [
+      "care",
+      "witnesses",
+      "journal"
+    ],
+    "sections": {
+      "witnesses": {
+        "heading": "The cloud of witnesses",
+        "lead": "Mystics Nelson honours in his public teachings, in three rows. Tap “Read more” on any card for his words, their gifts in detail, their story and a fact check.",
+        "ui": {
+          "search_label": "Search the witnesses",
+          "search_placeholder": "A name, a place or a gift…",
+          "rows_label": "Show",
+          "all_rows": "Everyone",
+          "gifts_label": "Gifts",
+          "all_gifts": "Any gift",
+          "count": "{n} of {total} shown",
+          "none": "No one matches yet. Try another word or clear the filters.",
+          "clear": "Clear filters",
+          "read_more": "Read more",
+          "read_less": "Show less",
+          "says": "What Nelson says",
+          "gifts": "Gifts and abilities",
+          "story": "Their story",
+          "flags": "Fact check",
+          "deeper": "Go deeper",
+          "evidence_label": "Kind of evidence",
+          "portrait_by": "Image: {author}, {date} · {licence}",
+          "source_link": "image source",
+          "no_portrait": "No free portrait found; drawn in crayon instead.",
+          "copy_link": "Link to this card",
+          "link_note": "Opens this card from the address bar.",
+          "credits_heading": "Image credits",
+          "credits_lead": "All portraits are public-domain or openly licensed images from Wikimedia Commons, resized and cropped for this page. Paintings of biblical figures are artists' imaginings, not likenesses.",
+          "years_unknown": "Dates unknown"
+        },
+        "evidence": {
+          "own": "Their own account",
+          "witnesses": "Witnesses’ accounts",
+          "church": "Church record",
+          "legend": "Legend / later tradition",
+          "nelson": "Nelson’s account",
+          "scripture": "Scripture"
+        },
+        "marks": {
+          "ok": "✓ Checked",
+          "no": "✗ Not supported",
+          "claim": "Their claim",
+          "his": "Nelson’s reading",
+          "legend": "Legend"
+        },
+        "rows": [
+          {
+            "id": "historical",
+            "label": "Mystics in history",
+            "lead": "Men and women from the last eight centuries whose lives Nelson points to."
+          },
+          {
+            "id": "biblical",
+            "label": "Biblical mystics",
+            "lead": "From scripture. Every verse on these cards was checked in the King James Version."
+          },
+          {
+            "id": "living",
+            "label": "Living teachers he mentions",
+            "lead": "Teachers alive today. Out of respect, these cards hold only what Nelson himself says, in his words."
+          }
+        ],
+        "gift_list": [
+          {
+            "id": "heaven",
+            "label": "Caught up into heaven"
+          },
+          {
+            "id": "translation",
+            "label": "Translation & long life"
+          },
+          {
+            "id": "visions",
+            "label": "Visions & dreams"
+          },
+          {
+            "id": "trance",
+            "label": "Trances & ecstasy"
+          },
+          {
+            "id": "healing",
+            "label": "Healing"
+          },
+          {
+            "id": "raising",
+            "label": "Raising the dead"
+          },
+          {
+            "id": "presence",
+            "label": "A felt presence"
+          },
+          {
+            "id": "fire",
+            "label": "Fire"
+          },
+          {
+            "id": "levitation",
+            "label": "Levitation"
+          },
+          {
+            "id": "bilocation",
+            "label": "Bilocation"
+          },
+          {
+            "id": "animals",
+            "label": "Talking with animals"
+          },
+          {
+            "id": "tongues",
+            "label": "Tongues & languages"
+          },
+          {
+            "id": "prophecy",
+            "label": "Prophecy"
+          },
+          {
+            "id": "discernment",
+            "label": "Discerning spirits"
+          },
+          {
+            "id": "deliverance",
+            "label": "Deliverance"
+          },
+          {
+            "id": "wisdom",
+            "label": "Wisdom & seeing"
+          },
+          {
+            "id": "strength",
+            "label": "Strength"
+          },
+          {
+            "id": "favour",
+            "label": "Favour"
+          },
+          {
+            "id": "fasting",
+            "label": "Fasting"
+          },
+          {
+            "id": "stigmata",
+            "label": "Stigmata"
+          },
+          {
+            "id": "incorruption",
+            "label": "Incorruption"
+          },
+          {
+            "id": "imagination",
+            "label": "Imagination"
+          },
+          {
+            "id": "practice",
+            "label": "Practising the presence"
+          }
+        ],
+        "people": [
+          {
+            "slug": "sundar-singh",
+            "row": "historical",
+            "name": "Sadhu Sundar Singh",
+            "years": "1889–1929?",
+            "place": "Punjab, India · the Himalayas",
+            "blurb": "A Sikh-born seeker who met Christ in a vision at fifteen and walked India and Tibet barefoot as a sadhu. He wrote about being taken, again and again, into the spiritual world.",
+            "gifts": [
+              "heaven",
+              "visions",
+              "trance",
+              "fasting"
+            ],
+            "portrait": {
+              "file": "sundar-singh.jpg",
+              "alt": "Sadhu Sundar Singh in a saffron turban and robe",
+              "author": "Contemporary photograph, photographer unknown",
+              "licence": "Public domain",
+              "date": "early 20th century",
+              "source": "https://commons.wikimedia.org/wiki/File:SadhuSundarSingh.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "He would write about how he would be caught up in heaven 10 times a month.",
+                  "video_title": "Immortality",
+                  "youtube_id": "LD9DYGQMtEI",
+                  "start": "18:19",
+                  "start_s": 1099,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "I believe he got caught up like Enoch because he was already spending time physically in heaven, and he would talk about going up and eating food in heaven.",
+                  "video_title": "Immortality",
+                  "youtube_id": "LD9DYGQMtEI",
+                  "start": "18:19",
+                  "start_s": 1099,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "In fact, there’s a book that I would recommend for y’all um called Visions of the Spirit World.",
+                  "video_title": "Fire, The Baptism of Fire & The Lake of Fire",
+                  "youtube_id": "ItvO1U22n54",
+                  "start": "37:20",
+                  "start_s": 2240,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "So I read his book, Visions of the Spirit World, and I’m like, “Oh, he’s pretty much describing everything that I’m already seeing.”",
+                  "video_title": "Perichoresis - Oneness With Elohim",
+                  "youtube_id": "ogKviG3wd90",
+                  "start": "43:00",
+                  "start_s": 2580,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "The book was more so confirmation that I just wasn’t making this stuff up.",
+                  "video_title": "Perichoresis - Oneness With Elohim",
+                  "youtube_id": "ogKviG3wd90",
+                  "start": "43:00",
+                  "start_s": 2580,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "The vision that turned him",
+                "evidence": "own",
+                "text": "In December 1904, after praying all night and planning to throw himself under the morning train, he said a light filled his room and Jesus appeared and spoke to him. He was baptised the next year and put on the saffron robe of a sadhu."
+              },
+              {
+                "title": "Ecstasies and visits to the spiritual world",
+                "evidence": "own",
+                "text": "In Visions of the Spiritual World (1926) he describes being taken in ecstasy into the spiritual world, seeing what happens to souls after death and talking with angels and saints, and coming back each time."
+              },
+              {
+                "title": "Caught up often",
+                "evidence": "nelson",
+                "text": "Nelson says Sundar Singh was caught up into heaven about ten times a month, even ate food there, and may have been taken bodily like Enoch when he disappeared."
+              },
+              {
+                "title": "Rescued from the well",
+                "evidence": "own",
+                "text": "He told of being thrown into a dry well full of bones in Tibet for preaching, and of an unseen helper who let down a rope and pulled him out on the third night, then vanished."
+              },
+              {
+                "title": "Fasting",
+                "evidence": "own",
+                "text": "In 1913 he tried a forty-day fast alone in the jungle, as Jesus did. He was found close to death and said it left him with a deep peace."
+              }
+            ],
+            "health": "🩺 Long fasts can be dangerous. Don't try anything like a forty-day fast; talk with a doctor before any fast.",
+            "story": "Born in 1889 to a Sikh family in Rampur, Punjab, he lost his mother at fourteen and burned a Bible in anger. After his vision he became a wandering sadhu, preaching barefoot across India, Nepal and into Tibet, and he spoke in Europe, America and Australia in the early 1920s. In April 1929 he set out again for Tibet and was never seen again.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "His disappearance in 1929 is real; no trace of him was ever found, so how he died, or whether, is unknown."
+              },
+              {
+                "mark": "claim",
+                "text": "The ecstasies, the well rescue and the forty-day fast come from his own telling. No one else witnessed them."
+              },
+              {
+                "mark": "claim",
+                "text": "The ‘Maharishi of Mount Kailash’, a hermit hundreds of years old he said he met in the mountains, was doubted by critics in his own lifetime. There's no independent evidence for him."
+              },
+              {
+                "mark": "his",
+                "text": "‘Ten times a month’ and ‘caught up like Enoch’ are Nelson's words, not lines we found in Sundar Singh's books. His book's title is Visions of the Spiritual World."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Visions of the Spiritual World (1926), at the Internet Archive",
+                "url": "https://archive.org/details/visionsofspiritu0000sing"
+              },
+              {
+                "label": "Sadhu Sundar Singh, New World Encyclopedia",
+                "url": "https://www.newworldencyclopedia.org/entry/Sadhu_Sundar_Singh"
+              }
+            ]
+          },
+          {
+            "slug": "john-g-lake",
+            "row": "historical",
+            "name": "John G. Lake",
+            "years": "1870–1935",
+            "place": "Canada · USA · South Africa",
+            "blurb": "An insurance man turned healing missionary. He took the Pentecostal fire to South Africa and later ran ‘healing rooms’ in Spokane, Washington.",
+            "gifts": [
+              "healing",
+              "presence"
+            ],
+            "portrait": {
+              "file": "john-g-lake.jpg",
+              "alt": "John G. Lake in profile, in a high collar",
+              "author": "Unknown photographer",
+              "licence": "Public domain",
+              "date": "1900–1905",
+              "source": "https://commons.wikimedia.org/wiki/File:John_G_Lake.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "He dared the doctors to put the plague in his hand, looked at it under the microscope, and they watched the plague die on his hand.",
+                  "video_title": "Cave of Mystery: Body Soul Spirit",
+                  "youtube_id": "CZ6EgZ9CkJU",
+                  "start": "38:08",
+                  "start_s": 2288,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Healing",
+                "evidence": "own",
+                "text": "Lake said his wife Jennie, dying of tuberculosis, was healed instantly in 1898 after prayer, and he gave the rest of his life to divine healing. His Spokane healing rooms (from 1914) drew thousands, and his followers claimed tens of thousands of healings."
+              },
+              {
+                "title": "The plague on his hand",
+                "evidence": "own",
+                "text": "During a plague outbreak in South Africa he said he handled the dead, and let doctors put the deadly foam from a victim on his hand under a microscope: the germs died. He told it as proof of the Spirit living in the body."
+              },
+              {
+                "title": "The anointing",
+                "evidence": "own",
+                "text": "He described an anointing coming on him while kneeling in prayer, felt like warm rain through his body, after which healings became frequent."
+              },
+              {
+                "title": "Revival in Africa",
+                "evidence": "witnesses",
+                "text": "From 1908 to 1913 he led the Apostolic Faith Mission in South Africa. Supporters reported mass healings and conversions; the church he helped found is still one of the country's largest."
+              }
+            ],
+            "health": "🩺 Never handle infectious material or skip medical care because of a story like this. Prayer and medicine aren't enemies.",
+            "story": "Born in Ontario in 1870, Lake grew up in Michigan and made a fortune in insurance before joining John Alexander Dowie's healing movement in Zion, Illinois. In 1908 he sailed for Johannesburg with his family; Jennie died there in 1913 and he returned to America. He ran healing rooms in Spokane and later Portland, and died in Spokane in 1935.",
+            "flags": [
+              {
+                "mark": "claim",
+                "text": "The plague story is Lake's own account in his sermons. No doctor's report of it has been found."
+              },
+              {
+                "mark": "claim",
+                "text": "Claims like ‘100,000 healings’ and Spokane being called ‘the healthiest city in America’ come from his followers and ministry, not from public records."
+              },
+              {
+                "mark": "ok",
+                "text": "His South African ministry (1908–1913) and the Apostolic Faith Mission are well documented."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "John G. Lake's story, Healing Rooms Ministries",
+                "url": "https://healingrooms.com/about/johnGLake/?show=biography"
+              }
+            ]
+          },
+          {
+            "slug": "smith-wigglesworth",
+            "row": "historical",
+            "name": "Smith Wigglesworth",
+            "years": "1859–1947",
+            "place": "Bradford, England",
+            "blurb": "A plumber who couldn't read until his wife taught him, and became one of the best-known healing preachers in the world. He was famous for his blunt faith.",
+            "gifts": [
+              "healing",
+              "raising",
+              "presence",
+              "deliverance"
+            ],
+            "portrait": {
+              "file": "smith-wigglesworth.jpg",
+              "alt": "Smith Wigglesworth preaching, holding a small book",
+              "author": "Unknown author Unknown author",
+              "licence": "Public domain",
+              "date": "1920",
+              "source": "https://commons.wikimedia.org/wiki/File:Smith_Wigglesworth_preaching.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "I heard a story of Smith Wigglesworth where um he went to sleep, he was asleep and a demon manifested next to him, you know, outside of a body because sometimes they do that.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 5",
+                  "youtube_id": "oNtZ3L8yXdQ",
+                  "start": "1:13:30",
+                  "start_s": 4410,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "And he just looked at it and rolled back over and went back to sleep.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 5",
+                  "youtube_id": "oNtZ3L8yXdQ",
+                  "start": "1:13:44",
+                  "start_s": 4424,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "When he would have people come over to his house and pray with him, the intensity that would manifest would be too much and they’d have to step out. They couldn’t be in the room while he prayed.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "1:15:59",
+                  "start_s": 4559,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "He walked into a warehouse and everybody in the warehouse fell over and started crying.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "1:17:03",
+                  "start_s": 4623,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "People like Smith Wigglesworth and Charles Finney, they just be invited places just to be there, and people would get healed, delivered and set free.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "6:05",
+                  "start_s": 365,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Healing",
+                "evidence": "witnesses",
+                "text": "From 1907, when he was baptised in the Spirit at Sunderland, he travelled through Europe, America, Australia, New Zealand and South Africa praying for the sick. Newspapers and followers reported cancers, blindness and lameness healed, often with rough, commanding prayers."
+              },
+              {
+                "title": "Raising the dead",
+                "evidence": "witnesses",
+                "text": "His followers told of more than a dozen people raised from the dead under his prayers, including his own wife Polly in 1913, whom he said he let go when the Lord told him her time had come."
+              },
+              {
+                "title": "A presence others could feel",
+                "evidence": "witnesses",
+                "text": "Biographers tell of people unable to stay in a room while he prayed, and of strangers on a train being convicted of sin just by sitting near him."
+              },
+              {
+                "title": "Unbothered by demons",
+                "evidence": "nelson",
+                "text": "The well-known story: woken by a demon at his bedside, he said ‘Oh, it's only you,’ rolled over and went back to sleep."
+              },
+              {
+                "title": "Faith as a command",
+                "evidence": "own",
+                "text": "In Ever Increasing Faith (1924) he teaches that faith acts on God's word without waiting for feelings, and that the believer speaks to sickness rather than about it."
+              }
+            ],
+            "health": "🩺 Stories of healing are testimonies, not promises. Keep seeing your doctor.",
+            "story": "Born in Menston, Yorkshire in 1859, he worked in mills as a boy and became a plumber in Bradford. His wife Polly, a Salvation Army preacher, taught him to read. After his Spirit baptism in 1907 he left plumbing for preaching, and kept travelling into his eighties. He died at a funeral in 1947.",
+            "flags": [
+              {
+                "mark": "claim",
+                "text": "The raisings from the dead and most healings come from his own telling and his followers'; few were checked by doctors."
+              },
+              {
+                "mark": "legend",
+                "text": "The ‘Oh, it's only you’ demon story is a popular anecdote retold by many; we found no first-hand source."
+              },
+              {
+                "mark": "his",
+                "text": "Nelson tells the warehouse story about Wigglesworth. A very similar story, a whole factory falling to weeping when he walked in, is in Charles Finney's own Memoirs."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Ever Increasing Faith (1924), at the Internet Archive",
+                "url": "https://archive.org/details/everincreasingfa00wigg_0"
+              }
+            ]
+          },
+          {
+            "slug": "charles-finney",
+            "row": "historical",
+            "name": "Charles G. Finney",
+            "years": "1792–1875",
+            "place": "New York · Ohio, USA",
+            "blurb": "A lawyer who became the great revival preacher of America's Second Great Awakening. Rooms full of people were said to break down when he simply walked in.",
+            "gifts": [
+              "presence",
+              "heaven"
+            ],
+            "portrait": {
+              "file": "charles-finney.jpg",
+              "alt": "Charles Finney, bearded, in a dark coat",
+              "author": "Unknown author Unknown author",
+              "licence": "Public domain",
+              "date": "c. 1850",
+              "source": "https://commons.wikimedia.org/wiki/File:Charles_g_finney.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "People like Smith Wigglesworth and Charles Finney, they just be invited places just to be there, and people would get healed, delivered and set free.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "6:05",
+                  "start_s": 365,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "They didn’t have a microphone, they didn’t say anything yet.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "6:05",
+                  "start_s": 365,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "A baptism like liquid love",
+                "evidence": "own",
+                "text": "On 10 October 1821, alone in his law office in Adams, New York, he said the Holy Spirit came on him ‘like a wave of electricity’, in waves of liquid love, until he cried out that he would die if they didn't stop."
+              },
+              {
+                "title": "The factory that stopped",
+                "evidence": "own",
+                "text": "In his Memoirs he tells of walking into a cotton factory at New York Mills in 1826. Workers began to tremble and weep at the sight of him; the owner stopped the mill so everyone could pray, and he says nearly all were converted within days."
+              },
+              {
+                "title": "A presence in the towns",
+                "evidence": "witnesses",
+                "text": "In the revivals of upstate New York and Rochester (1830–31), witnesses wrote of whole towns gripped by conviction, shops closing and people unable to work until they had prayed."
+              },
+              {
+                "title": "Prayer partners",
+                "evidence": "witnesses",
+                "text": "He was helped by ‘Father’ Daniel Nash and Abel Clary, men who prayed for days in agony before and during his meetings and rarely appeared in public."
+              }
+            ],
+            "story": "Born in Warsaw, Connecticut in 1792 and raised in upstate New York, Finney trained as a lawyer before his conversion in 1821. His revivals spread through New York State and into the cities; in 1832 he became a minister in New York City. He taught theology at Oberlin College, Ohio, was its president from 1851 to 1866, and was a strong voice against slavery. He died in Oberlin in 1875.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "His 1821 experience and the New York Mills factory story are in his own Memoirs (published 1876)."
+              },
+              {
+                "mark": "ok",
+                "text": "Oberlin, the Rochester revival and his abolitionism are well documented."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Memoirs of Rev. Charles G. Finney (1876), at the Internet Archive",
+                "url": "https://archive.org/details/memoirsrevcharl01finngoog"
+              },
+              {
+                "label": "Charles Grandison Finney, Britannica",
+                "url": "https://www.britannica.com/biography/Charles-Grandison-Finney"
+              }
+            ]
+          },
+          {
+            "slug": "francis-of-assisi",
+            "row": "historical",
+            "name": "Francis of Assisi",
+            "years": "1181/82–1226",
+            "place": "Assisi, Italy",
+            "blurb": "A rich merchant's son who gave everything away to live like Christ. Birds, wolves and fish feature in his stories, and he was said to bear Christ's wounds.",
+            "gifts": [
+              "animals",
+              "stigmata",
+              "trance",
+              "healing"
+            ],
+            "portrait": {
+              "file": "francis-of-assisi.jpg",
+              "alt": "Francis of Assisi in a brown habit, from an old fresco",
+              "author": "Cimabue (fresco, Assisi); photograph by Parzi",
+              "licence": "Public domain",
+              "date": "c. 1280s fresco",
+              "source": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "A man who walked in such an immersion in the spirit that animals came to hear him preach.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "58:34",
+                  "start_s": 3514,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: the line before it names him as “Francis of Aizi”."
+              },
+              {
+                "quote": {
+                  "text": "The way I see it, if you preaching and animals don’t come to see you, you ain’t said nothing yet.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "58:48",
+                  "start_s": 3528,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "It’s the same gift that Francis of Azizi used to be able to communicate with animals.",
+                  "video_title": "How to Pray in Tongues & The Benefits of Speaking in Tongues",
+                  "youtube_id": "wsW7PC8ueF8",
+                  "start": "5:42",
+                  "start_s": 342,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: “Azizi” is Assisi."
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Preaching to the birds",
+                "evidence": "church",
+                "text": "His first biographer, Thomas of Celano (about 1229), tells how near Bevagna he preached to a great flock of birds; they stayed still until he blessed them and then flew off. After that he preached to animals often."
+              },
+              {
+                "title": "The wolf of Gubbio",
+                "evidence": "legend",
+                "text": "The Little Flowers (14th century) tell of a wolf terrorising Gubbio. Francis spoke to it, made a peace pact between the wolf and the town, and the wolf lived tamely among them until it died."
+              },
+              {
+                "title": "The stigmata",
+                "evidence": "church",
+                "text": "In September 1224, praying on Mount La Verna, he saw a seraph with six wings in the form of the crucified Christ. Afterwards marks like nails and a wound in his side appeared on his body; his brothers saw them, and it is the earliest stigmata the church records."
+              },
+              {
+                "title": "The crucifix that spoke",
+                "evidence": "church",
+                "text": "Early lives say that in the ruined church of San Damiano the crucifix spoke to him: ‘Francis, go and repair my house.’"
+              },
+              {
+                "title": "Ecstasy and healing",
+                "evidence": "witnesses",
+                "text": "His companions described him lost in prayer for hours, and his early lives list healings and other wonders, during his life and at his tomb."
+              }
+            ],
+            "story": "Born in Assisi in 1181 or 1182, Francis was a merchant's son who dreamed of being a knight. After prison and illness he turned to prayer, stripped himself of his inheritance before the bishop, and began to live in poverty. His brotherhood became the Franciscan order, approved in 1209–10. He died at the Portiuncula near Assisi in 1226 and was made a saint two years later.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "The sermon to the birds is in Thomas of Celano's First Life (about 1229), not only the later Little Flowers."
+              },
+              {
+                "mark": "legend",
+                "text": "The wolf of Gubbio comes from the Little Flowers, written over a century after his death."
+              },
+              {
+                "mark": "his",
+                "text": "That the gift of tongues is the gift Francis used to talk with animals is Nelson's teaching."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "The Little Flowers of St. Francis, Christian Classics Ethereal Library",
+                "url": "https://ccel.org/ccel/ugolino/flowers"
+              },
+              {
+                "label": "St. Francis of Assisi, Catholic Encyclopedia (1909)",
+                "url": "https://www.newadvent.org/cathen/06221a.htm"
+              }
+            ]
+          },
+          {
+            "slug": "martin-de-porres",
+            "row": "historical",
+            "name": "Martín de Porres",
+            "years": "1579–1639",
+            "place": "Lima, Peru",
+            "blurb": "A mixed-race Dominican brother who nursed Lima's sick and poor. He was said to be seen in two places at once and to make peace with mice.",
+            "gifts": [
+              "animals",
+              "bilocation",
+              "healing",
+              "levitation"
+            ],
+            "portrait": {
+              "file": "martin-de-porres.jpg",
+              "alt": "Martín de Porres in the black-and-white habit of a Dominican brother, with a rosary",
+              "author": "Anonymous painter",
+              "licence": "Public domain",
+              "date": "17th century",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Martin_de_Porres_huaycan.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "It’s the same one that Martin Deorus used to speak with animals.",
+                  "video_title": "How to Pray in Tongues & The Benefits of Speaking in Tongues",
+                  "youtube_id": "wsW7PC8ueF8",
+                  "start": "5:42",
+                  "start_s": 342,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: “Martin Deorus” is Martín de Porres."
+              },
+              {
+                "quote": {
+                  "text": "You know, I’m looking at people like Martin Deores and uh Katherine of Sienna and Terresa.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "58:57",
+                  "start_s": 3537,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned."
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Speaking with animals",
+                "evidence": "legend",
+                "text": "Stories from his canonisation process tell of him calling mice out of the convent's linen room and promising to feed them in the garden if they left, and of a dog, a cat and a mouse eating from one dish in peace."
+              },
+              {
+                "title": "Bilocation",
+                "evidence": "witnesses",
+                "text": "Witnesses said they met him in Mexico, Africa, China and Japan, though he never left Lima. Fellow friars said he came and went through locked doors to reach the sick."
+              },
+              {
+                "title": "Healing",
+                "evidence": "witnesses",
+                "text": "Trained as a barber-surgeon, he ran the convent infirmary. Many healings were credited to his prayers in life and after death; two were accepted for his canonisation in 1962."
+              },
+              {
+                "title": "Levitation and light",
+                "evidence": "witnesses",
+                "text": "Brothers testified to seeing him raised from the floor in prayer before the crucifix, surrounded by light."
+              }
+            ],
+            "story": "Martín was born in Lima in 1579, the son of a Spanish nobleman and Ana Velázquez, a freed woman of African descent. He served the Dominicans from fifteen, became a lay brother in 1610, and spent his life nursing, feeding the poor, caring for enslaved Africans and founding a school. He died in Lima in 1639 and was canonised by Pope John XXIII in 1962.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "His dates, his work in Lima and his canonisation in 1962 are on record (Britannica)."
+              },
+              {
+                "mark": "claim",
+                "text": "The bilocations, levitations and animal stories come from witnesses' testimony gathered for his canonisation, decades after his death."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Saint Martín de Porres, Britannica",
+                "url": "https://www.britannica.com/biography/Saint-Martin-de-Porres"
+              }
+            ]
+          },
+          {
+            "slug": "catherine-of-siena",
+            "row": "historical",
+            "name": "Catherine of Siena",
+            "years": "1347–1380",
+            "place": "Siena · Rome, Italy",
+            "blurb": "A dyer's daughter who lived in near-constant prayer, dictated a book while in ecstasy, and told a pope to come home to Rome. He did.",
+            "gifts": [
+              "trance",
+              "stigmata",
+              "visions",
+              "fasting"
+            ],
+            "portrait": {
+              "file": "catherine-of-siena.jpg",
+              "alt": "Catherine of Siena with a crown of thorns, eyes raised",
+              "author": "Giovanni Battista Tiepolo",
+              "licence": "Public domain",
+              "date": "c. 1746",
+              "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_096.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "You know, I’m looking at people like Martin Deores and uh Katherine of Sienna and Terresa.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "58:57",
+                  "start_s": 3537,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: “Katherine of Sienna” is Catherine of Siena."
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Visions from childhood",
+                "evidence": "witnesses",
+                "text": "Her confessor and biographer Raymond of Capua says that at six she saw Christ in glory above a church in Siena, and that from then on she gave herself to prayer."
+              },
+              {
+                "title": "The mystical marriage",
+                "evidence": "own",
+                "text": "In 1368, she said, Christ appeared with his mother and the saints and took her as his bride, placing a ring on her finger that only she could see."
+              },
+              {
+                "title": "Invisible stigmata",
+                "evidence": "witnesses",
+                "text": "In Pisa in 1375, after communion, she said rays from the crucified Christ pierced her hands, feet and side. She asked that the wounds stay hidden, and they did, though she felt them."
+              },
+              {
+                "title": "Ecstasy and The Dialogue",
+                "evidence": "witnesses",
+                "text": "Her companions saw her in long ecstasies, her body rigid and senseless. Much of her book The Dialogue was dictated to secretaries while she was in that state."
+              },
+              {
+                "title": "Living on almost nothing",
+                "evidence": "witnesses",
+                "text": "For years she ate almost nothing but the Eucharist; Raymond describes her trying to eat and being unable to keep food down."
+              }
+            ],
+            "health": "🩺 Going without food is not safe or holy for most people. If you notice yourself restricting food, please talk with a doctor or someone you trust.",
+            "story": "Catherine Benincasa was born in Siena in 1347, the 24th child of a wool dyer. She joined the Dominican lay sisters, nursed the sick through plague, and gathered a circle of followers. Her letters to popes and princes helped persuade Gregory XI to return the papacy from Avignon to Rome in 1377. She died in Rome in 1380, was made a saint in 1461 and a Doctor of the Church in 1970.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Her role in the pope's return to Rome, her letters and The Dialogue are well documented."
+              },
+              {
+                "mark": "claim",
+                "text": "The visions, the marriage and the invisible stigmata are her own and her companions' accounts, mostly through Raymond of Capua's Life."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "The Dialogue of Catherine of Siena, Christian Classics Ethereal Library",
+                "url": "https://ccel.org/ccel/catherine/dialog"
+              },
+              {
+                "label": "St. Catherine of Siena, Catholic Encyclopedia (1908)",
+                "url": "https://www.newadvent.org/cathen/03447a.htm"
+              }
+            ]
+          },
+          {
+            "slug": "teresa-of-avila",
+            "row": "historical",
+            "name": "Teresa of Ávila",
+            "years": "1515–1582",
+            "place": "Ávila, Spain",
+            "blurb": "A Carmelite nun and reformer who wrote the classic maps of the soul's journey to God. Her raptures sometimes lifted her off the ground.",
+            "gifts": [
+              "trance",
+              "levitation",
+              "visions"
+            ],
+            "portrait": {
+              "file": "teresa-of-avila.jpg",
+              "alt": "Teresa of Ávila in a Carmelite habit, with a dove above her",
+              "author": "Eduardo Balaca",
+              "licence": "Public domain",
+              "date": "c. 1877",
+              "source": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_de_Jes%C3%BAs_(Museo_del_Prado).jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "This is how you read stories of Teresa of Avala where she would just be pulled into a trance.",
+                  "video_title": "How to Pray Like Christ - Mystical Prayer",
+                  "youtube_id": "UHqnoxNXhoA",
+                  "start": "15:05",
+                  "start_s": 905,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: “Avala” is Ávila."
+              },
+              {
+                "quote": {
+                  "text": "She’s made conversation and then she’s gone.",
+                  "video_title": "How to Pray Like Christ - Mystical Prayer",
+                  "youtube_id": "UHqnoxNXhoA",
+                  "start": "15:18",
+                  "start_s": 918,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Raptures",
+                "evidence": "own",
+                "text": "In her Life (chapter 20) she describes raptures that came ‘like a strong, swift eagle’, carrying her soul away, sometimes in the middle of conversation or in front of others, which embarrassed her."
+              },
+              {
+                "title": "Levitation",
+                "evidence": "own",
+                "text": "She writes that her body was sometimes lifted from the ground in rapture and that she asked her sisters to hold her down. Nuns and others testified to seeing it."
+              },
+              {
+                "title": "The angel with the spear",
+                "evidence": "own",
+                "text": "She tells of an angel who plunged a fiery golden spear into her heart again and again, leaving her ‘on fire with a great love of God’. Bernini later carved it in marble."
+              },
+              {
+                "title": "The Interior Castle",
+                "evidence": "own",
+                "text": "In 1577 she wrote The Interior Castle: the soul as a castle of seven sets of rooms, with God at the centre, moving from prayer that takes effort to union where God does the work."
+              },
+              {
+                "title": "Incorrupt",
+                "evidence": "church",
+                "text": "When her tomb was opened in the years after her death, her body was reported to be incorrupt and fragrant; parts of it are still kept in Spain."
+              }
+            ],
+            "story": "Teresa de Cepeda y Ahumada was born in Ávila in 1515 and entered the Carmelite convent there at twenty. After years of struggle in prayer, she began founding small, strict ‘discalced’ convents from 1562, and with John of the Cross reformed the order. She wrote her Life, The Way of Perfection and The Interior Castle, and died at Alba de Tormes in 1582. She was made a saint in 1622 and, in 1970, the first woman Doctor of the Church.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Her raptures, the levitations and the angel are in her own Life, written at her confessors' request."
+              },
+              {
+                "mark": "ok",
+                "text": "The Interior Castle (1577) and her Doctor of the Church title (1970) are well documented."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "The Life of St. Teresa of Jesus, Christian Classics Ethereal Library",
+                "url": "https://ccel.org/ccel/teresa/life"
+              },
+              {
+                "label": "The Interior Castle, Christian Classics Ethereal Library",
+                "url": "https://ccel.org/ccel/teresa/castle2"
+              }
+            ]
+          },
+          {
+            "slug": "estella-boyd",
+            "row": "historical",
+            "name": "Mother Estella Boyd",
+            "years": "",
+            "place": "",
+            "blurb": "A woman of prayer Nelson calls Mother Estella Boyd. We couldn't find a reliable biography, so this card keeps to what he says about her.",
+            "gifts": [
+              "trance",
+              "heaven",
+              "discernment",
+              "deliverance"
+            ],
+            "says": [
+              {
+                "quote": {
+                  "text": "Mother Estella Boyd, she’s riding in a car and then she’s gone until heaven’s done with her, and then she’s back.",
+                  "video_title": "How to Pray Like Christ - Mystical Prayer",
+                  "youtube_id": "UHqnoxNXhoA",
+                  "start": "15:18",
+                  "start_s": 918,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "There was a woman named uh Estella Boyd, and she did a bunch of miracles, moved in the supernatural a lot, was traveling to heaven.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 6",
+                  "youtube_id": "XIMwwWkmwmI",
+                  "start": "1:15:23",
+                  "start_s": 4523,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "She said, “I sit there and receive in the spirit what spirits were coming so I could address them before we got there.”",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 6",
+                  "youtube_id": "XIMwwWkmwmI",
+                  "start": "1:15:58",
+                  "start_s": 4558,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Taken up in the middle of the day",
+                "evidence": "nelson",
+                "text": "Nelson says she could be riding in a car and simply be ‘gone’, caught up into heaven until heaven was done with her."
+              },
+              {
+                "title": "Seeing what was coming",
+                "evidence": "nelson",
+                "text": "Before a meeting, he says, she would sit and receive in the spirit which spirits would be there, and deal with them ahead of time so the people could be set free more easily."
+              },
+              {
+                "title": "Miracles",
+                "evidence": "nelson",
+                "text": "He describes her as a woman who did many miracles and moved in the supernatural a lot."
+              }
+            ],
+            "story": "We don't know her dates or where she ministered. If you have a reliable source about her, it can be added here.",
+            "flags": [
+              {
+                "mark": "his",
+                "text": "Everything on this card is Nelson's account. We haven't been able to check it."
+              }
+            ],
+            "deeper": []
+          },
+          {
+            "slug": "brother-lawrence",
+            "row": "historical",
+            "name": "Brother Lawrence",
+            "years": "c. 1614–1691",
+            "place": "Lorraine · Paris, France",
+            "blurb": "A former soldier who worked in a monastery kitchen and learned to live in God's presence every minute. His simple practice is the one Nelson says he follows.",
+            "gifts": [
+              "practice",
+              "presence"
+            ],
+            "portrait": {
+              "file": "brother-lawrence.jpg",
+              "alt": "Brother Lawrence at work in a monastery kitchen, from an old engraving",
+              "author": "Unknown illustrator",
+              "licence": "Public domain",
+              "date": "c. 1900",
+              "source": "https://commons.wikimedia.org/wiki/File:Brother_Lawrence_in_the_kitchen.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "So, um, I take the approach of, uh, Benihen or Brother Lawrence. Really the same practice.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "1:08:50",
+                  "start_s": 4130,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned."
+              },
+              {
+                "quote": {
+                  "text": "It came down to the way that I learned how to pray, um, via the cloud of witnesses, which is just to sit and wait on the presence to manifest, and once it does, let it manifest more.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "1:08:58",
+                  "start_s": 4138,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Practising the presence",
+                "evidence": "own",
+                "text": "His gift wasn't wonders but constancy: he trained himself to talk with God through every task, so that washing pots felt like prayer in church. He said the time of work was no different for him from the time of prayer."
+              },
+              {
+                "title": "The bare tree",
+                "evidence": "witnesses",
+                "text": "At eighteen, he told his friend Joseph de Beaufort, he looked at a leafless tree in winter, thought of the leaves and fruit that would come, and was seized by a sense of God's care that never left him."
+              },
+              {
+                "title": "Peace that others noticed",
+                "evidence": "witnesses",
+                "text": "People came to the kitchen to talk with him. De Beaufort wrote of his calm, his cheerfulness and his freedom from worry, even in pain at the end of his life."
+              }
+            ],
+            "story": "Born Nicolas Herman in Hériménil, Lorraine, around 1614, he was a soldier in the Thirty Years' War and was wounded. He joined the Discalced Carmelites in Paris in 1640 as a lay brother and worked in the kitchen and later mending sandals. He died in Paris in 1691. His letters and conversations were gathered after his death as The Practice of the Presence of God.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "The Practice of the Presence of God was compiled after his death by Joseph de Beaufort from his letters and their conversations."
+              },
+              {
+                "mark": "his",
+                "text": "“Benihen” is as captioned; we don't know which teacher Nelson names beside him."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "The Practice of the Presence of God, Christian Classics Ethereal Library",
+                "url": "https://ccel.org/ccel/lawrence/practice"
+              }
+            ]
+          },
+          {
+            "slug": "john-wesley",
+            "row": "historical",
+            "name": "John Wesley",
+            "years": "1703–1791",
+            "place": "England",
+            "blurb": "An Anglican priest whose ‘heart strangely warmed’ started Methodism. Crowds in the open air cried out and fell when he preached.",
+            "gifts": [
+              "presence",
+              "fire"
+            ],
+            "portrait": {
+              "file": "john-wesley.jpg",
+              "alt": "John Wesley in clerical bands, with white hair",
+              "author": "After George Romney",
+              "licence": "Public domain",
+              "date": "18th century",
+              "source": "https://commons.wikimedia.org/wiki/File:John_Wesley_by_George_Romney.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "One of my favorite stories is of John Wesley.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "35:50",
+                  "start_s": 2150,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "He read the book of Ephesians a hundred times.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "36:05",
+                  "start_s": 2165,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "He would stand still and start talking in a very monotone, boring way, but the spirit, the magnitude of spirit would rush off of him and lay his crowd out.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "36:44",
+                  "start_s": 2204,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "They say, “Hey, don’t climb any trees while you’re around him because people were falling out of trees.”",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "36:58",
+                  "start_s": 2218,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "A heart strangely warmed",
+                "evidence": "own",
+                "text": "On 24 May 1738, at a meeting in Aldersgate Street, London, while someone read Luther's preface to Romans, he wrote: ‘I felt my heart strangely warmed.’ From then on, he wrote that day, where he had often been conquered, he was now always the conqueror."
+              },
+              {
+                "title": "People falling under the word",
+                "evidence": "own",
+                "text": "His Journal from 1739 records people in his open-air meetings in Bristol and London crying out, shaking, falling to the ground as if dead, and rising in joy."
+              },
+              {
+                "title": "Stamina",
+                "evidence": "witnesses",
+                "text": "He rode some 250,000 miles on horseback and preached over 40,000 sermons, often at five in the morning, into his late eighties."
+              },
+              {
+                "title": "The face-to-face story",
+                "evidence": "nelson",
+                "text": "Nelson tells that Wesley read Ephesians a hundred times, and on the hundredth Yeshua stood before him and warmth went over his body."
+              }
+            ],
+            "story": "Born in Epworth, Lincolnshire in 1703, the fifteenth child of a rector, Wesley was rescued from a house fire at five. At Oxford he and his brother Charles led the ‘Holy Club’. After a failed mission to Georgia and his Aldersgate experience in 1738, he took to field preaching in 1739 and organised the societies that became the Methodist church. He died in London in 1791.",
+            "flags": [
+              {
+                "mark": "no",
+                "text": "Wesley's own account of his turning point (24 May 1738) names Luther's preface to Romans, not Ephesians, and doesn't describe seeing Jesus. We found no source for the ‘Ephesians a hundred times’ story."
+              },
+              {
+                "mark": "ok",
+                "text": "‘I was … sometimes, if not often, conquered; now, I was always conqueror’ is in his Journal for that day."
+              },
+              {
+                "mark": "no",
+                "text": "The prayer ‘set me ablaze so the whole world can watch me burn’ is widely attributed to Wesley, but we found it in none of his writings. Nelson says “I believe it was John Wesley”."
+              },
+              {
+                "mark": "his",
+                "text": "The trees and the origin of ‘catchers’ are Nelson's account."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "The Journal of John Wesley, Christian Classics Ethereal Library",
+                "url": "https://ccel.org/ccel/wesley/journal"
+              },
+              {
+                "label": "John Wesley, Britannica",
+                "url": "https://www.britannica.com/biography/John-Wesley"
+              }
+            ]
+          },
+          {
+            "slug": "william-seymour",
+            "row": "historical",
+            "name": "William J. Seymour",
+            "years": "1870–1922",
+            "place": "Louisiana · Los Angeles, USA",
+            "blurb": "The son of formerly enslaved parents, blind in one eye, who led the Azusa Street Revival in Los Angeles. Black and white people worshipped side by side there.",
+            "gifts": [
+              "tongues",
+              "healing",
+              "presence",
+              "practice"
+            ],
+            "portrait": {
+              "file": "william-seymour.jpg",
+              "alt": "William J. Seymour in a suit, holding a Bible",
+              "author": "Unknown author Unknown author",
+              "licence": "Public domain",
+              "date": "1910s",
+              "source": "https://commons.wikimedia.org/wiki/File:William_Joseph_Seymour_(3x4_cropped).jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "There is no modern day Pentecostalism without William Seymour.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "1:00:35",
+                  "start_s": 3635,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "William Seymour prayed in the spirit until he felt led to do something else and then he stopped praying.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "1:20:13",
+                  "start_s": 4813,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Prayer without hurry",
+                "evidence": "witnesses",
+                "text": "Before the revival broke he prayed for hours a day. At Azusa Street witnesses described him sitting behind two shoe crates used as a pulpit, often with his head inside the top box, praying while the meeting went on."
+              },
+              {
+                "title": "Tongues and the fire",
+                "evidence": "witnesses",
+                "text": "On 9 April 1906, in a house on Bonnie Brae Street, he and others began speaking in tongues after weeks of prayer. Within days the meetings moved to 312 Azusa Street and ran three times a day for about three years."
+              },
+              {
+                "title": "Healings",
+                "evidence": "witnesses",
+                "text": "Frank Bartleman and The Apostolic Faith, the revival's paper, reported many healings, and people falling ‘under the power’ in the meetings."
+              },
+              {
+                "title": "The colour line washed away",
+                "evidence": "witnesses",
+                "text": "Bartleman wrote that at Azusa ‘the color line was washed away in the blood’: Black, white, Latino and Asian believers worshipped together, rare in 1906 America."
+              }
+            ],
+            "story": "Born in Centerville, Louisiana in 1870 to formerly enslaved parents, Seymour lost an eye to smallpox. In Houston in 1905 he listened to Charles Parham's teaching on tongues from a chair outside the classroom, because Black students weren't allowed inside. Invited to Los Angeles in 1906, he led the Azusa Street Revival, which sent missionaries around the world. He died in Los Angeles in 1922.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "The Azusa Street Revival (from 1906) and Seymour's leadership of it are well documented (Britannica)."
+              },
+              {
+                "mark": "his",
+                "text": "‘No modern Pentecostalism without Seymour’ is Nelson's framing; historians usually trace it to both Parham (Topeka, 1901) and Seymour (Azusa, 1906)."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "William J. Seymour, Britannica",
+                "url": "https://www.britannica.com/biography/William-J-Seymour"
+              },
+              {
+                "label": "Frank Bartleman, How Pentecost Came to Los Angeles (1925), Christian Classics Ethereal Library",
+                "url": "https://ccel.org/ccel/bartleman/los"
+              }
+            ]
+          },
+          {
+            "slug": "maria-woodworth-etter",
+            "row": "historical",
+            "name": "Maria Woodworth-Etter",
+            "years": "1844–1924",
+            "place": "Ohio · Indianapolis, USA",
+            "blurb": "A farm woman who buried five of her six children and became a famous ‘trance evangelist’. People fell into trances for hours in her meetings, and sometimes so did she.",
+            "gifts": [
+              "trance",
+              "healing",
+              "visions"
+            ],
+            "portrait": {
+              "file": "maria-woodworth-etter.jpg",
+              "alt": "Maria Woodworth-Etter in a white dress, standing at a lectern with an open Bible",
+              "author": "Photographer unknown",
+              "licence": "Public domain",
+              "date": "early 1900s",
+              "source": "https://commons.wikimedia.org/wiki/File:Maria_Woodworth-Etter_1.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "Pentecostalism in America started with a woman, Mariah Woodworth eter.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "1:00:35",
+                  "start_s": 3635,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: “Mariah Woodworth eter” is Maria Woodworth-Etter."
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Trances in the meetings",
+                "evidence": "witnesses",
+                "text": "From the 1880s newspapers reported people at her tent meetings falling and lying rigid for hours, then rising to describe visions of heaven. Reporters nicknamed her ‘the trance evangelist’."
+              },
+              {
+                "title": "Standing in trance herself",
+                "evidence": "witnesses",
+                "text": "Accounts describe her stopping mid-sermon with her hand raised and standing motionless, as if frozen, for a long time while the meeting went on around her."
+              },
+              {
+                "title": "Healing",
+                "evidence": "own",
+                "text": "In Signs and Wonders (1916) she records many healings in her campaigns, including the large Dallas meetings of 1912."
+              }
+            ],
+            "health": "🩺 Stories of healing are testimonies, not promises. Keep seeing your doctor.",
+            "story": "Maria Underwood was born in New Lisbon, Ohio in 1844. After years of illness and the death of most of her children, she began preaching in 1880 and drew huge crowds across the Midwest. In 1890 she predicted an earthquake and tidal wave in the San Francisco Bay Area that didn't come, and was mocked for it. She later joined the Pentecostal movement and built a tabernacle in Indianapolis in 1918, where she died in 1924.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Her birth in New Lisbon, Ohio in 1844 and her ministry are in her own Signs and Wonders."
+              },
+              {
+                "mark": "his",
+                "text": "‘Pentecostalism in America started with a woman’ is Nelson's framing. Her trance revivals came before the movement; historians date Pentecostalism to Topeka (1901), where the first to speak in tongues was also a woman, Agnes Ozman, and to Azusa Street (1906)."
+              },
+              {
+                "mark": "no",
+                "text": "Her 1890 prediction of a destructive earthquake in Oakland didn't come true."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Signs and Wonders (1916), Wikisource",
+                "url": "https://en.wikisource.org/wiki/Signs_and_Wonders_God_Wrought_in_the_Ministry_for_Forty_Years"
+              }
+            ]
+          },
+          {
+            "slug": "kathryn-kuhlman",
+            "row": "historical",
+            "name": "Kathryn Kuhlman",
+            "years": "1907–1976",
+            "place": "Missouri · Pittsburgh, USA",
+            "blurb": "A healing evangelist of the TV age, famous for saying she was nothing and the Holy Spirit everything. In her meetings, people fell under ‘the power’ in rows.",
+            "gifts": [
+              "healing",
+              "presence"
+            ],
+            "portrait": {
+              "file": "kathryn-kuhlman.jpg",
+              "alt": "Kathryn Kuhlman in a long white dress, smiling, pointing upward",
+              "author": "OREA2000",
+              "licence": "CC BY-SA 4.0",
+              "date": "1975",
+              "source": "https://commons.wikimedia.org/wiki/File:Richard_Roberts_Kathryn_Kuhlman.jpeg",
+              "note": "Cropped from the original"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "I’m fascinated by Katherine Kman, watching her videos on repeat and hearing stories from people who knew her personally and just hearing the lifestyle of immersion that they lived in.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "59:06",
+                  "start_s": 3546,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: “Katherine Kman” is Kathryn Kuhlman."
+              },
+              {
+                "quote": {
+                  "text": "They had to build a special walkway in the airport because far too often when she was walking near people they would fall over just from being too close.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "1:17:03",
+                  "start_s": 4623,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "She tries to sneak out the back through the kitchen to avoid the crowd that’s waiting at the front door and everyone in the crowd falls under power.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "1:17:24",
+                  "start_s": 4644,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "Clouds begin to form and electricity, thunder and lightning actually used to strike on the inside of her meetings.",
+                  "video_title": "5 Types of Power",
+                  "youtube_id": "_U_KhJbACGw",
+                  "start": "1:17:40",
+                  "start_s": 4660,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Healing in the meetings",
+                "evidence": "witnesses",
+                "text": "From 1947, in Franklin, Pennsylvania, people reported being healed while sitting in her services, often before she prayed for anyone. She would call out healings she sensed in the room and ask people to come forward."
+              },
+              {
+                "title": "Falling under the power",
+                "evidence": "witnesses",
+                "text": "On stage, people often fell backwards when she prayed or even gestured towards them, so many that ushers stood behind them to catch them."
+              },
+              {
+                "title": "A presence she guarded",
+                "evidence": "own",
+                "text": "She said again and again that she had no power of her own and feared grieving the Holy Spirit. She spent hours in prayer before services."
+              },
+              {
+                "title": "Stories of the airport and the lightning",
+                "evidence": "nelson",
+                "text": "Nelson says people fell just from walking near her, that a special walkway was made for her at an airport, and that thunder and lightning struck inside her meetings."
+              }
+            ],
+            "health": "🩺 Stories of healing are testimonies, not promises. Keep seeing your doctor, and don't stop any medicine without them.",
+            "story": "Born in Concordia, Missouri in 1907, she left home at sixteen to help her sister's evangelist husband and was soon preaching across the West. From the late 1940s she was based in Pittsburgh, where she held regular healing meetings until 1971, and her television show I Believe in Miracles ran for years. She died in Tulsa, Oklahoma in 1976 after heart surgery.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Her dates, Pittsburgh ministry and television work are on record (Women in World History)."
+              },
+              {
+                "mark": "claim",
+                "text": "In 1974 the surgeon William Nolen followed up people who said they were healed at one of her meetings and found no confirmed cures of serious disease."
+              },
+              {
+                "mark": "his",
+                "text": "The airport walkway and the thunder and lightning are Nelson's account; we found no source for them."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Kuhlman, Kathryn (1907–1976), Women in World History, via Encyclopedia.com",
+                "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/kuhlman-kathryn-1907-1976"
+              }
+            ]
+          },
+          {
+            "slug": "joseph-babalola",
+            "row": "historical",
+            "name": "Joseph Ayo Babalola",
+            "years": "1904–1959",
+            "place": "Nigeria",
+            "blurb": "A steamroller driver who heard a voice calling him to preach and led one of Africa's great revivals. Nelson says few people know his name.",
+            "gifts": [
+              "fire",
+              "healing",
+              "fasting",
+              "practice"
+            ],
+            "says": [
+              {
+                "quote": {
+                  "text": "I’m listening and I’m learning about a man named Joseph Ao Babylola in Nigeria",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "59:20",
+                  "start_s": 3560,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: Joseph Ayo Babalola."
+              },
+              {
+                "quote": {
+                  "text": "Who no one talks about cuz he was of the wrong ethnicity for popularity.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "59:29",
+                  "start_s": 3569,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "It’s a man actually call fire from heaven and burn a tree down.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "59:43",
+                  "start_s": 3583,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "Used to pray for days and weeks straight and used to walk on the air.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "59:48",
+                  "start_s": 3588,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "The call on the road",
+                "evidence": "witnesses",
+                "text": "In 1928 his steamroller stopped on the road, and he said he had a vision and heard a voice calling him to leave his job and preach. He fasted and prayed for days before starting."
+              },
+              {
+                "title": "The Ilesa revival",
+                "evidence": "witnesses",
+                "text": "In July 1930 he prayed over a dead child at Oke-Oye, Ilesa, and accounts say the child came back to life. Crowds came from across Yorubaland; reports speak of healings, the blind seeing and the lame walking, and people bringing their charms to be burned."
+              },
+              {
+                "title": "Healing water",
+                "evidence": "witnesses",
+                "text": "He prayed over water for the sick to drink and bathe in, and many healings were reported from it."
+              },
+              {
+                "title": "Fire from heaven, walking on air",
+                "evidence": "nelson",
+                "text": "Nelson says Babalola called down fire from heaven that burned a tree, prayed for days and weeks at a time, and walked on the air."
+              }
+            ],
+            "health": "🩺 Long fasts can be dangerous. Talk with a doctor before any fast.",
+            "story": "Born in 1904 in the Ilorin district of Nigeria, Babalola went to school in Lagos and worked as a steamroller driver for the roads department. After his call in 1928 he led the revival of the 1930s known as the Aladura (‘praying people’) movement, from which the Christ Apostolic Church grew. He preached in Nigeria and the Gold Coast (Ghana) and died in 1959.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "His call in 1928 and the 1930s revival are recorded in the Dictionary of African Christian Biography (which gives his death as 1960; most sources say 1959)."
+              },
+              {
+                "mark": "claim",
+                "text": "The raising of the child and many healings come from witnesses and church tradition."
+              },
+              {
+                "mark": "his",
+                "text": "The fire from heaven and walking on the air are Nelson's account."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Babalola, Joseph Ayodele, Dictionary of African Christian Biography",
+                "url": "https://dacb.org/stories/nigeria/babalola-joseph/"
+              }
+            ]
+          },
+          {
+            "slug": "yogananda",
+            "row": "historical",
+            "name": "Paramahansa Yogananda",
+            "years": "1893–1952",
+            "place": "India · Los Angeles, USA",
+            "blurb": "A yogi who brought Kriya Yoga to the West and wrote Autobiography of a Yogi. Nelson calls him a Hindu son: same sonship, his own culture's words.",
+            "gifts": [
+              "visions",
+              "trance",
+              "incorruption"
+            ],
+            "portrait": {
+              "file": "yogananda.jpg",
+              "alt": "Paramahansa Yogananda with long dark hair, looking at the camera",
+              "author": "Unknown photographer",
+              "licence": "Public domain",
+              "date": "before 1946",
+              "source": "https://commons.wikimedia.org/wiki/File:Paramahansa_Yogananda_Standard_Pose.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "Paramahansa Yogananda was a Hindu son.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 4",
+                  "youtube_id": "Xr8IXonQKOY",
+                  "start": "1:13:07",
+                  "start_s": 4387,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "He just used the verbiage of his culture.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 4",
+                  "youtube_id": "Xr8IXonQKOY",
+                  "start": "1:13:22",
+                  "start_s": 4402,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Samadhi",
+                "evidence": "own",
+                "text": "In Autobiography of a Yogi he describes cosmic consciousness: his guru Sri Yukteswar touched his chest and he felt his awareness spread to take in the whole universe as light."
+              },
+              {
+                "title": "His guru after death",
+                "evidence": "own",
+                "text": "He writes that in June 1936, in a Mumbai hotel room, Sri Yukteswar, dead three months, appeared to him in a body of flesh, embraced him, and spoke for two hours about the astral worlds."
+              },
+              {
+                "title": "Saints of India",
+                "evidence": "own",
+                "text": "His book is full of others' gifts that he says he witnessed: a ‘perfume saint’, a levitating yogi, a woman who lived for decades without food, and the deathless Mahavatar Babaji."
+              },
+              {
+                "title": "The body that didn't decay",
+                "evidence": "witnesses",
+                "text": "After his death in 1952 the director of the Forest Lawn mortuary in Los Angeles signed a letter saying his body showed no visible signs of decay for twenty days."
+              }
+            ],
+            "story": "Born Mukunda Lal Ghosh in Gorakhpur, India in 1893, he became a monk under Sri Yukteswar. In 1920 he came to Boston for a religious congress and stayed in America, founding the Self-Realization Fellowship in Los Angeles. Autobiography of a Yogi was published in 1946. He died in Los Angeles in 1952.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "His dates, the Self-Realization Fellowship (1920) and Autobiography of a Yogi (1946) are on record (Britannica)."
+              },
+              {
+                "mark": "claim",
+                "text": "The resurrection of Sri Yukteswar and the other wonders are his own account."
+              },
+              {
+                "mark": "claim",
+                "text": "The mortuary letter is real, but critics point out that slow change in a body can have natural explanations."
+              },
+              {
+                "mark": "his",
+                "text": "Calling him a ‘Hindu son’ is Nelson's teaching."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Autobiography of a Yogi (1946), Project Gutenberg",
+                "url": "https://www.gutenberg.org/ebooks/7452"
+              },
+              {
+                "label": "Paramahansa Yogananda, Britannica",
+                "url": "https://www.britannica.com/biography/Paramahansa-Yogananda"
+              }
+            ]
+          },
+          {
+            "slug": "nikola-tesla",
+            "row": "historical",
+            "name": "Nikola Tesla",
+            "years": "1856–1943",
+            "place": "Smiljan (Croatia) · New York, USA",
+            "blurb": "The inventor behind alternating current and the Tesla coil. Not a mystic in the religious sense, but Nelson quotes him on sound, light, frequency and vibration.",
+            "gifts": [
+              "imagination",
+              "visions"
+            ],
+            "portrait": {
+              "file": "nikola-tesla.jpg",
+              "alt": "Nikola Tesla with a moustache and centre parting, around 1890",
+              "author": "Napoleon Sarony",
+              "licence": "Public domain",
+              "date": "c. 1890",
+              "source": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "It was Nicola Tesla who said that if you want to understand the secrets of the universe you have to think in terms of sound, light, frequency and vibration.",
+                  "video_title": "Pathways of Immortality",
+                  "youtube_id": "rZ0vPwSkliY",
+                  "start": "1:03",
+                  "start_s": 63,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "If you start to engage it in terms of sound, light, frequency, and vibration, like Nicola Tesla said, you start to benefit from all of the things in the world.",
+                  "video_title": "Perichoresis - Oneness With Elohim",
+                  "youtube_id": "ogKviG3wd90",
+                  "start": "13:01",
+                  "start_s": 781,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Building in his mind",
+                "evidence": "own",
+                "text": "In My Inventions (1919) he wrote that he could picture a machine so clearly that he built, ran and even tested it for wear in his imagination before making it."
+              },
+              {
+                "title": "Flashes of light",
+                "evidence": "own",
+                "text": "He described strong flashes of light and vivid images that appeared before his eyes from childhood, sometimes blotting out what was really there."
+              },
+              {
+                "title": "The motor in the sunset",
+                "evidence": "own",
+                "text": "He said the idea of the rotating magnetic field came to him all at once in 1882, walking in a Budapest park at sunset while reciting Goethe, and he drew it in the sand with a stick."
+              }
+            ],
+            "story": "Born in 1856 in Smiljan, then in the Austrian Empire, to a Serbian Orthodox priest, Tesla studied engineering and moved to New York in 1884. His alternating-current motor and system, patented from 1888, power the world's grid. He worked on wireless power and radio, and died poor in a New York hotel in 1943.",
+            "flags": [
+              {
+                "mark": "no",
+                "text": "The line about ‘the secrets of the universe’ and ‘energy, frequency and vibration’ is widely shared as Tesla's, but no one has found it in his writings or interviews."
+              },
+              {
+                "mark": "ok",
+                "text": "His mental building and flashes of light are in his own autobiography, My Inventions (1919)."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Nikola Tesla, Britannica",
+                "url": "https://www.britannica.com/biography/Nikola-Tesla"
+              },
+              {
+                "label": "The Inventions, Researches and Writings of Nikola Tesla (1894), Project Gutenberg",
+                "url": "https://www.gutenberg.org/ebooks/39272"
+              }
+            ]
+          },
+          {
+            "slug": "neville-goddard",
+            "row": "historical",
+            "name": "Neville Goddard",
+            "years": "1905–1972",
+            "place": "Barbados · New York · Los Angeles",
+            "blurb": "A teacher of imagination: assume the feeling of the wish fulfilled and live from the end. Nelson says he listened to him.",
+            "gifts": [
+              "imagination",
+              "visions"
+            ],
+            "portrait": {
+              "file": "neville-goddard.jpg",
+              "alt": "Neville Goddard in a suit and tie, from a book cover",
+              "author": "Unknown photographer (book back cover)",
+              "licence": "Public domain",
+              "date": "1939",
+              "source": "https://commons.wikimedia.org/wiki/File:Neville_Goddard.jpg"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "You listen to people like Dr. Joseph Murphy, uh, Lester Levenson, Neville Goddard, Abdullah, these people who talk about, uh, living in the end.",
+                  "video_title": "How to Pray Like Christ - Mystical Prayer",
+                  "youtube_id": "UHqnoxNXhoA",
+                  "start": "9:42",
+                  "start_s": 582,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "I know that you have to get into a consciousness before your surroundings change. I know this. Look, I listen to Neville Goddard and all that.",
+                  "video_title": "The Economy of El - Imperial Keys for Financial Breakthrough",
+                  "youtube_id": "L1jvC-7Bruc",
+                  "start": "30:12",
+                  "start_s": 1812,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Living in the end",
+                "evidence": "own",
+                "text": "He taught that imagination is God in you: picture the scene that would follow the wish fulfilled, feel it as real now, and the world rearranges itself to match."
+              },
+              {
+                "title": "Out of the army",
+                "evidence": "own",
+                "text": "He told how in 1942, drafted into the US Army, he imagined himself each night sleeping at home in New York; within weeks, he said, he was honourably discharged against the odds."
+              },
+              {
+                "title": "The Promise",
+                "evidence": "own",
+                "text": "From 1959 he described a series of mystical experiences: being born from above out of his own skull, meeting David as his son, and a dove descending on him. They became the centre of his later teaching."
+              }
+            ],
+            "story": "Born in St Michael, Barbados in 1905, one of ten children, Neville moved to New York at seventeen to study theatre and worked as a dancer. He studied for years with a teacher he called Abdullah and began lecturing in the late 1930s. His books include Feeling Is the Secret (1944) and The Power of Awareness (1952). He died in Los Angeles in 1972.",
+            "flags": [
+              {
+                "mark": "claim",
+                "text": "The discharge story and the mystical experiences are his own accounts in lectures and books."
+              },
+              {
+                "mark": "claim",
+                "text": "‘Abdullah’, his teacher, is known only from Neville's own telling."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Neville Goddard's books, at the Internet Archive",
+                "url": "https://archive.org/details/NevilleGoddardWorkbooks"
+              }
+            ]
+          },
+          {
+            "slug": "enoch",
+            "row": "biblical",
+            "name": "Enoch",
+            "years": "before the Flood",
+            "place": "Genesis 5",
+            "blurb": "The man who ‘walked with God, and he was not; for God took him’. Later books tell of his tours of the heavens.",
+            "gifts": [
+              "heaven",
+              "translation",
+              "visions",
+              "prophecy"
+            ],
+            "portrait": {
+              "file": "enoch.jpg",
+              "alt": "Enoch carried up into the clouds, from an old Bible engraving",
+              "author": "Gerard Hoet and others (Figures de la Bible)",
+              "licence": "Public domain",
+              "date": "1728",
+              "source": "https://commons.wikimedia.org/wiki/File:Figures_God_took_Enoch.jpg",
+              "note": "An artist's imagining"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "The same way Enoch was able to just go to heaven when he felt like it, you can too.",
+                  "video_title": "Immortality",
+                  "youtube_id": "LD9DYGQMtEI",
+                  "start": "17:12",
+                  "start_s": 1032,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "In fact, in the book of Enoch, it mentioned how he was taken into a place, and this court exists within the first heaven.",
+                  "video_title": "The 7 Heavens - Heavenly Access & Heavenly Structures",
+                  "youtube_id": "ZN2sxU9Lf34",
+                  "start": "1:10:35",
+                  "start_s": 4235,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "You get inspired about people like Elijah and Enoch who just went into heaven.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "1:18:37",
+                  "start_s": 4717,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Walked with God and was taken",
+                "evidence": "scripture",
+                "text": "‘Enoch walked with God: and he was not; for God took him’ (Genesis 5:24). He lived 365 years, a short life among the long-lived fathers before the Flood."
+              },
+              {
+                "title": "Translated without death",
+                "evidence": "scripture",
+                "text": "‘By faith Enoch was translated that he should not see death’ (Hebrews 11:5)."
+              },
+              {
+                "title": "Prophet",
+                "evidence": "scripture",
+                "text": "Jude quotes Enoch's prophecy: ‘Behold, the Lord cometh with ten thousands of his saints’ (Jude 1:14–15), a line found in the Book of Enoch."
+              },
+              {
+                "title": "Tours of the heavens",
+                "evidence": "legend",
+                "text": "In 1 Enoch he is carried up to a house of fire before God's throne (chapter 14) and taken on journeys through the heavens, where beings ‘like flaming fire, and when they wished, they appeared as men’ (17:1). In 3 Enoch he becomes the angel Metatron."
+              }
+            ],
+            "story": "Enoch is the seventh from Adam in Genesis 5, father of Methuselah. Scripture says little else, but his short entry inspired a whole library: 1 Enoch (written 3rd–1st century BC, part of the Ethiopian Orthodox Bible), 2 Enoch and 3 Enoch.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Genesis 5:21–24, Hebrews 11:5 and Jude 1:14–15."
+              },
+              {
+                "mark": "ok",
+                "text": "The beings of living fire who appear as men are in 1 Enoch 17:1, as Nelson says."
+              },
+              {
+                "mark": "legend",
+                "text": "1 Enoch isn't in most Bibles; it's canonical only in the Ethiopian and Eritrean Orthodox churches."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Genesis 5:21–24 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Genesis%205%3A21-24&version=KJV"
+              },
+              {
+                "label": "The Book of Enoch, trans. R. H. Charles, Project Gutenberg",
+                "url": "https://www.gutenberg.org/ebooks/77935"
+              }
+            ]
+          },
+          {
+            "slug": "elijah",
+            "row": "biblical",
+            "name": "Elijah",
+            "years": "9th century BC",
+            "place": "Israel · 1–2 Kings",
+            "blurb": "The prophet of fire who shut the sky, was fed by ravens, raised a boy, and went up in a whirlwind without dying.",
+            "gifts": [
+              "fire",
+              "raising",
+              "translation",
+              "fasting"
+            ],
+            "portrait": {
+              "file": "elijah.jpg",
+              "alt": "Elijah sitting on a rock in a red cloak while a raven brings him bread",
+              "author": "Giovanni Girolamo Savoldo (National Gallery of Art)",
+              "licence": "CC0",
+              "date": "c. 1510",
+              "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Girolamo_Savoldo,_Elijah_Fed_by_the_Raven,_c._1510,_NGA_46134.jpg",
+              "note": "An artist's imagining"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "The same way that Elijah was able to just go to heaven when he felt like it, you can too.",
+                  "video_title": "Immortality",
+                  "youtube_id": "LD9DYGQMtEI",
+                  "start": "17:12",
+                  "start_s": 1032,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "Want to know how Elijah was able to call down fire from heaven? Let’s just say he had familiarity with certain courts.",
+                  "video_title": "The 7 Heavens - Heavenly Access & Heavenly Structures",
+                  "youtube_id": "ZN2sxU9Lf34",
+                  "start": "1:11:21",
+                  "start_s": 4281,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "He still gets food. How birds came and dropped him off food. He didn’t care how the food got to him.",
+                  "video_title": "The Economy of El - Imperial Keys for Financial Breakthrough",
+                  "youtube_id": "L1jvC-7Bruc",
+                  "start": "1:06:58",
+                  "start_s": 4018,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "Elijah wasn’t trained in the school of the prophets. He was trained as a priest.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 4",
+                  "youtube_id": "Xr8IXonQKOY",
+                  "start": "1:18:46",
+                  "start_s": 4726,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Shutting the sky",
+                "evidence": "scripture",
+                "text": "He told King Ahab there would be no rain but at his word, and none fell for three and a half years (1 Kings 17:1; James 5:17)."
+              },
+              {
+                "title": "Fed by ravens",
+                "evidence": "scripture",
+                "text": "Hiding by the brook Cherith, ravens brought him bread and meat morning and evening (1 Kings 17:4–6). A widow's flour and oil then never ran out (17:14–16)."
+              },
+              {
+                "title": "Raising the widow's son",
+                "evidence": "scripture",
+                "text": "He stretched himself on the dead boy three times and prayed, and the child revived (1 Kings 17:17–24)."
+              },
+              {
+                "title": "Fire on Mount Carmel",
+                "evidence": "scripture",
+                "text": "Against 450 prophets of Baal he prayed once, and fire fell and burned up the sacrifice, the stones and the water in the trench (1 Kings 18:19–39). He then outran Ahab's chariot to Jezreel (18:46)."
+              },
+              {
+                "title": "Forty days on one meal",
+                "evidence": "scripture",
+                "text": "An angel fed him twice, and he went forty days and nights to Horeb, where God spoke in a still small voice (1 Kings 19:5–12)."
+              },
+              {
+                "title": "Taken up alive",
+                "evidence": "scripture",
+                "text": "He parted the Jordan with his mantle, then a chariot of fire separated him from Elisha and he went up by a whirlwind into heaven (2 Kings 2:8–11). He appears again with Moses at the Transfiguration (Matthew 17:3)."
+              }
+            ],
+            "health": "🩺 Elijah's forty days were a miracle story, not a fasting plan. Talk with a doctor before any fast.",
+            "story": "Elijah the Tishbite, from Gilead, prophesied in the northern kingdom of Israel under King Ahab and Queen Jezebel, who promoted the worship of Baal. His story runs from 1 Kings 17 to 2 Kings 2; he handed his mantle to Elisha. Malachi 4:5 promises he will return.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Each scripture listed on this card checked in the KJV."
+              },
+              {
+                "mark": "ok",
+                "text": "The prophets of Baal (450) and of the grove, or Asherah (400), are in 1 Kings 18:19."
+              },
+              {
+                "mark": "his",
+                "text": "That Elijah was trained as a priest, not in the school of the prophets, is Nelson's teaching; scripture doesn't describe his training."
+              },
+              {
+                "mark": "his",
+                "text": "‘Familiarity with certain courts’ is Nelson's explanation of the fire."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "1 Kings 17–18 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=1%20Kings%2017-18&version=KJV"
+              },
+              {
+                "label": "2 Kings 2 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=2%20Kings%202&version=KJV"
+              }
+            ]
+          },
+          {
+            "slug": "moses",
+            "row": "biblical",
+            "name": "Moses",
+            "years": "c. 13th century BC",
+            "place": "Egypt · Sinai",
+            "blurb": "Raised in Pharaoh's house, called from a burning bush, he spoke with God face to face, and his face shone.",
+            "gifts": [
+              "presence",
+              "prophecy",
+              "fasting",
+              "wisdom"
+            ],
+            "portrait": {
+              "file": "moses.jpg",
+              "alt": "Moses lifting the stone tablets above his head",
+              "author": "Rembrandt",
+              "licence": "Public domain",
+              "date": "1659",
+              "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_079.jpg",
+              "note": "An artist's imagining"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "Moses was Hebrew and he was Egyptian.",
+                  "video_title": "Kemetic Tuesday: Smai Tawi & The Unification of Heru & Set",
+                  "youtube_id": "EaUAH1KQDNs",
+                  "start": "6:03",
+                  "start_s": 363,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "They’re praising Moses for his Egyptian wisdom.",
+                  "video_title": "Esther & The Heavenly Empire",
+                  "youtube_id": "iyXTDv4kzkc",
+                  "start": "42:04",
+                  "start_s": 2524,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "Moses, genetically Hebrew, raised Egyptian. That man was in his 80s before he started to embrace his Hebrew culture.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "1:13:18",
+                  "start_s": 4398,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "The burning bush",
+                "evidence": "scripture",
+                "text": "A bush burned and wasn't consumed, and God spoke from it, giving his name ‘I AM THAT I AM’ (Exodus 3:2–14)."
+              },
+              {
+                "title": "Signs before Pharaoh",
+                "evidence": "scripture",
+                "text": "His rod became a serpent, his hand turned leprous and back, and the plagues fell on Egypt at his word (Exodus 4:2–9; 7–12)."
+              },
+              {
+                "title": "Parting the sea",
+                "evidence": "scripture",
+                "text": "He stretched out his hand and the Red Sea divided so Israel crossed on dry ground (Exodus 14:21–22). Later he struck a rock and water flowed (17:6)."
+              },
+              {
+                "title": "Face to face",
+                "evidence": "scripture",
+                "text": "‘The LORD spake unto Moses face to face, as a man speaketh unto his friend’ (Exodus 33:11)."
+              },
+              {
+                "title": "A shining face and forty days",
+                "evidence": "scripture",
+                "text": "He stayed on Sinai forty days and nights without bread or water, and came down with his face shining so brightly he had to veil it (Exodus 34:28–35)."
+              }
+            ],
+            "health": "🩺 Forty days without food or water is a miracle story, not something to try. Talk with a doctor before any fast.",
+            "story": "Born to Hebrew slaves in Egypt and hidden in the Nile, Moses was raised by Pharaoh's daughter. He fled to Midian after killing an Egyptian, and at eighty returned to lead Israel out of Egypt (Exodus 7:7). He received the law at Sinai, led the people forty years in the wilderness, and died on Mount Nebo in sight of the promised land (Deuteronomy 34).",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Moses ‘learned in all the wisdom of the Egyptians’ is Acts 7:22. Hebrews 11:23–29 praises his faith rather than his Egyptian learning."
+              },
+              {
+                "mark": "ok",
+                "text": "He was eighty when he spoke to Pharaoh (Exodus 7:7)."
+              },
+              {
+                "mark": "his",
+                "text": "That he only embraced his Hebrew culture in his eighties is Nelson's reading."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Exodus 3 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Exodus%203&version=KJV"
+              },
+              {
+                "label": "Exodus 34:28–35 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Exodus%2034%3A28-35&version=KJV"
+              }
+            ]
+          },
+          {
+            "slug": "daniel",
+            "row": "biblical",
+            "name": "Daniel",
+            "years": "6th century BC",
+            "place": "Babylon · Persia",
+            "blurb": "A young exile in Babylon who read dreams and writing on walls, saw visions of empires, and slept unharmed among lions.",
+            "gifts": [
+              "visions",
+              "wisdom",
+              "prophecy",
+              "fasting"
+            ],
+            "portrait": {
+              "file": "daniel.jpg",
+              "alt": "Daniel praying in the lions' den, surrounded by lions",
+              "author": "Peter Paul Rubens",
+              "licence": "Public domain",
+              "date": "c. 1614–16",
+              "source": "https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens_-_Daniel_in_the_Lions%27_Den_-_Google_Art_Project.jpg",
+              "note": "An artist's imagining"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "So, that was actually the first time I met Daniel, the guy they talk about in the Bible. Yeah. He left me a message and had me come meet him in the spirit one day.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 2",
+                  "youtube_id": "Nh7js1lC1qs",
+                  "start": "1:06:53",
+                  "start_s": 4013,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "What uh Joseph was able to demonstrate in the Old Testament with being able to actually understand these dreams and Daniel did it also, that’s a manifestation of interpretation of tongues.",
+                  "video_title": "The Gifts of the Spirit",
+                  "youtube_id": "pthfZ2wWynE",
+                  "start": "11:00",
+                  "start_s": 660,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "Daniel is in Persia. He prays. Eventually, the angel comes and said, “Hey, we heard you the first time, but I was dealing with the prince that rules over the region.”",
+                  "video_title": "The 7 Heavens - Heavenly Access & Heavenly Structures",
+                  "youtube_id": "ZN2sxU9Lf34",
+                  "start": "1:12:37",
+                  "start_s": 4357,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Telling the king his dream",
+                "evidence": "scripture",
+                "text": "Nebuchadnezzar demanded someone tell him his dream and its meaning. After a night of prayer, it was shown to Daniel in a vision: a statue of gold, silver, bronze and iron (Daniel 2)."
+              },
+              {
+                "title": "The writing on the wall",
+                "evidence": "scripture",
+                "text": "At Belshazzar's feast a hand wrote on the wall; Daniel read ‘MENE, MENE, TEKEL, UPHARSIN’, and the kingdom fell that night (Daniel 5)."
+              },
+              {
+                "title": "The lions' den",
+                "evidence": "scripture",
+                "text": "Thrown to the lions for praying, he was found unhurt in the morning: ‘My God hath sent his angel, and hath shut the lions' mouths’ (Daniel 6:22)."
+              },
+              {
+                "title": "Visions and the delayed angel",
+                "evidence": "scripture",
+                "text": "He saw visions of beasts and the Ancient of Days (Daniel 7). After three weeks of fasting, an angel came and said he'd been held back twenty-one days by ‘the prince of the kingdom of Persia’ (Daniel 10:2–13)."
+              },
+              {
+                "title": "Ten times better",
+                "evidence": "scripture",
+                "text": "Eating only vegetables and water, he and his friends looked healthier, and the king found them ten times wiser than all his magicians (Daniel 1:12–20)."
+              }
+            ],
+            "story": "Daniel was taken to Babylon as a young noble around 605 BC and trained in the king's court. He served Nebuchadnezzar, Belshazzar, and the Persian kings Darius and Cyrus. The book of Daniel holds his stories (chapters 1–6) and his visions (7–12).",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Each scripture listed on this card checked in the KJV."
+              },
+              {
+                "mark": "his",
+                "text": "Dream interpretation as a form of interpreting tongues is Nelson's teaching."
+              },
+              {
+                "mark": "his",
+                "text": "Meeting Daniel in the spirit is Nelson's own account."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Daniel 2 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Daniel%202&version=KJV"
+              },
+              {
+                "label": "Daniel 10 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Daniel%2010&version=KJV"
+              }
+            ]
+          },
+          {
+            "slug": "esther",
+            "row": "biblical",
+            "name": "Esther",
+            "years": "5th century BC",
+            "place": "Susa, Persia",
+            "blurb": "A Jewish orphan who became queen of Persia and risked her life to save her people. Nelson reads her seven maidens as a picture of the Seven Spirits.",
+            "gifts": [
+              "favour",
+              "fasting"
+            ],
+            "portrait": {
+              "file": "esther.jpg",
+              "alt": "Esther in a golden robe beside a blue curtain",
+              "author": "John Everett Millais",
+              "licence": "Public domain",
+              "date": "1865",
+              "source": "https://commons.wikimedia.org/wiki/File:Esthermillais.jpg",
+              "note": "An artist's imagining"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "Esther’s story is your story and you move through that story at your own pace.",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "10:35",
+                  "start_s": 635,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "The same thing that the seven spirits do, the same thing these seven maidens are doing.",
+                  "video_title": "Esther & The Heavenly Empire",
+                  "youtube_id": "iyXTDv4kzkc",
+                  "start": "15:02",
+                  "start_s": 902,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Favour",
+                "evidence": "scripture",
+                "text": "She ‘obtained favour in the sight of all them that looked upon her’ (Esther 2:15), and the king loved her above all the women and crowned her (2:17)."
+              },
+              {
+                "title": "Seven maidens and a year of preparation",
+                "evidence": "scripture",
+                "text": "She was given seven chosen maidens from the king's house and twelve months of preparation before she went in to the king (Esther 2:9, 2:12)."
+              },
+              {
+                "title": "The fast",
+                "evidence": "scripture",
+                "text": "Facing the order to destroy the Jews, she asked all the Jews of Susa to fast with her three days and nights, then went to the king unbidden: ‘if I perish, I perish’ (Esther 4:16)."
+              },
+              {
+                "title": "The turn",
+                "evidence": "scripture",
+                "text": "The king held out his sceptre to her (5:2). The plot was exposed and the day set for the Jews' destruction became the feast of Purim (Esther 9)."
+              }
+            ],
+            "health": "🩺 A three-day fast without food or water is dangerous. Talk with a doctor before any fast.",
+            "story": "Hadassah, a Benjamite orphan raised by her cousin Mordecai in Susa (Esther 2:5–7), was taken into the palace of King Ahasuerus (often identified as Xerxes I), whose empire ran ‘from India even unto Ethiopia’ (1:1). The book of Esther is one of only two books of the Bible that never mention God.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Esther 1:1, 2:5–17, 4:16 and 5:2 checked in the KJV."
+              },
+              {
+                "mark": "his",
+                "text": "The seven maidens as a picture of the Seven Spirits is Nelson's teaching."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Esther 2 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Esther%202&version=KJV"
+              },
+              {
+                "label": "Esther 4 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Esther%204&version=KJV"
+              }
+            ]
+          },
+          {
+            "slug": "solomon",
+            "row": "biblical",
+            "name": "Solomon",
+            "years": "10th century BC",
+            "place": "Jerusalem",
+            "blurb": "The king who asked for wisdom in a dream and got it, with riches besides. Later legends gave him a ring that ruled demons.",
+            "gifts": [
+              "wisdom",
+              "visions",
+              "deliverance"
+            ],
+            "portrait": {
+              "file": "solomon.jpg",
+              "alt": "King Solomon seated in rich robes and a crown",
+              "author": "Simeon Solomon (National Gallery of Art)",
+              "licence": "CC0",
+              "date": "1872 or 1874",
+              "source": "https://commons.wikimedia.org/wiki/File:Simeon_Solomon,_King_Solomon,_1872_or_1874,_NGA_76152_(cropped).jpg",
+              "note": "An artist's imagining"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "He was the wisest person in history, which means that he was actually just the best seer in all of history. He was able to see everything that took place within his kingdom at the same time.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "9:16",
+                  "start_s": 556,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "We see this in the testaments of Solomon where he uses his ring and commands demons to build his temple and do his bidding.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 7",
+                  "youtube_id": "NIvKad0K91M",
+                  "start": "28:31",
+                  "start_s": 1711,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Wisdom asked for in a dream",
+                "evidence": "scripture",
+                "text": "At Gibeon, God appeared to him in a dream and said ‘Ask what I shall give thee.’ He asked for an understanding heart, and was given wisdom, riches and honour (1 Kings 3:5–13)."
+              },
+              {
+                "title": "Seeing through the case",
+                "evidence": "scripture",
+                "text": "Two women claimed one baby; he ordered it cut in two, and knew the real mother by her cry (1 Kings 3:16–28)."
+              },
+              {
+                "title": "Knowing all things living",
+                "evidence": "scripture",
+                "text": "He spoke 3,000 proverbs and 1,005 songs, and spoke of trees, beasts, birds, creeping things and fish (1 Kings 4:29–34)."
+              },
+              {
+                "title": "Glory in the temple",
+                "evidence": "scripture",
+                "text": "At the dedication of the temple the cloud of glory filled the house so the priests couldn't stand (1 Kings 8:10–11), and fire came down from heaven on the offering (2 Chronicles 7:1)."
+              },
+              {
+                "title": "The ring that bound demons",
+                "evidence": "legend",
+                "text": "In the Testament of Solomon the archangel Michael gives him a ring sealed with God's name, and he uses it to question demons and set them to work building the temple."
+              }
+            ],
+            "story": "Son of David and Bathsheba, Solomon became king of Israel around 970 BC and built the first temple in Jerusalem. The Queen of Sheba came to test him with hard questions (1 Kings 10). In later life he turned to other gods (1 Kings 11). Proverbs, Ecclesiastes and the Song of Songs are linked to his name.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Each scripture listed on this card checked in the KJV."
+              },
+              {
+                "mark": "legend",
+                "text": "The Testament of Solomon isn't scripture; it was written in Greek between roughly the 1st and 5th centuries AD."
+              },
+              {
+                "mark": "his",
+                "text": "Solomon as ‘the best seer in all of history’ is Nelson's reading."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "1 Kings 3 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=1%20Kings%203&version=KJV"
+              },
+              {
+                "label": "The Testament of Solomon, trans. F. C. Conybeare, Esoteric Archives",
+                "url": "https://www.esotericarchives.com/solomon/testamen.htm"
+              }
+            ]
+          },
+          {
+            "slug": "samson",
+            "row": "biblical",
+            "name": "Samson",
+            "years": "c. 11th century BC",
+            "place": "Israel · Judges 13–16",
+            "blurb": "A Nazirite judge whose strength came when the Spirit of the Lord rushed on him. Nelson calls him his first mentor from the cloud of witnesses.",
+            "gifts": [
+              "strength"
+            ],
+            "portrait": {
+              "file": "samson.jpg",
+              "alt": "Samson astride a lion, forcing open its jaws",
+              "author": "Lucas Cranach the Elder",
+              "licence": "Public domain",
+              "date": "c. 1520–25",
+              "source": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Simson_bezwingt_den_L%C3%B6wen.jpg",
+              "note": "An artist's imagining"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "I was seeing angels, saints from the cloud of witnesses were mentoring me. Samson being one of them, my main mentor, my first mentor.",
+                  "video_title": "Processing Disappointment",
+                  "youtube_id": "a5yGQxEDnWc",
+                  "start": "6:02",
+                  "start_s": 362,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "When the spirit of the Lord rested upon him the chains broke.",
+                  "video_title": "7 Spirits of God Excerpt",
+                  "youtube_id": "vR6HEZix6cw",
+                  "start": "4:03",
+                  "start_s": 243,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "Samson chose when he would die.",
+                  "video_title": "Immortality",
+                  "youtube_id": "LD9DYGQMtEI",
+                  "start": "2:08",
+                  "start_s": 128,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "Strength by the Spirit",
+                "evidence": "scripture",
+                "text": "‘The Spirit of the LORD came mightily upon him, and he rent [a lion] as he would have rent a kid’ (Judges 14:6)."
+              },
+              {
+                "title": "Bonds melting",
+                "evidence": "scripture",
+                "text": "Bound with two new cords, the Spirit came on him and they became like burnt flax; he struck down a thousand men with a donkey's jawbone (Judges 15:14–15)."
+              },
+              {
+                "title": "Water from the hollow",
+                "evidence": "scripture",
+                "text": "When he was dying of thirst, God split a hollow place at Lehi and water came out (Judges 15:19)."
+              },
+              {
+                "title": "The gates of Gaza",
+                "evidence": "scripture",
+                "text": "At midnight he pulled up the city gates of Gaza, posts and bar, and carried them to the top of a hill (Judges 16:3)."
+              },
+              {
+                "title": "The last push",
+                "evidence": "scripture",
+                "text": "Blind and chained, he prayed for strength once more, said ‘Let me die with the Philistines’, and brought down the temple of Dagon (Judges 16:28–30)."
+              }
+            ],
+            "story": "Samson's birth was announced by an angel to his barren mother, with the command that he be a Nazirite: no razor on his head (Judges 13). He judged Israel twenty years. Delilah learned that his strength was tied to his uncut hair; when it was shaved, ‘the LORD was departed from him’ (16:20).",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Each scripture listed on this card checked in the KJV."
+              },
+              {
+                "mark": "his",
+                "text": "Samson as a mentor from the cloud of witnesses is Nelson's own experience."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "Judges 13–16 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Judges%2013-16&version=KJV"
+              }
+            ]
+          },
+          {
+            "slug": "paul",
+            "row": "biblical",
+            "name": "Paul",
+            "years": "c. 5–c. 64/67 AD",
+            "place": "Tarsus · the Roman world",
+            "blurb": "A persecutor turned apostle by a light on the Damascus road. He was caught up to the third heaven and known by name in the spirit world.",
+            "gifts": [
+              "heaven",
+              "healing",
+              "raising",
+              "tongues",
+              "deliverance"
+            ],
+            "portrait": {
+              "file": "paul.jpg",
+              "alt": "Paul with a dark beard and a book, from a cave fresco",
+              "author": "Unknown artist (cave church fresco, Ephesus)",
+              "licence": "Public domain",
+              "date": "6th century",
+              "source": "https://commons.wikimedia.org/wiki/File:Fresco_of_Saint_Paul_at_Ephesus.jpg",
+              "note": "An artist's imagining"
+            },
+            "says": [
+              {
+                "quote": {
+                  "text": "This shows that Paul was seen as Yeshua’s equal at least in terms of that demon.",
+                  "video_title": "Spiritual Warfare & Deliverance Course- Class 1",
+                  "youtube_id": "kzRu8x3d51k",
+                  "start": "7:00",
+                  "start_s": 420,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "The same way Paul said, whether in the body or out of the body I don’t know, you can have those same encounters.",
+                  "video_title": "Immortality",
+                  "youtube_id": "LD9DYGQMtEI",
+                  "start": "17:12",
+                  "start_s": 1032,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [
+              {
+                "title": "The light on the road",
+                "evidence": "scripture",
+                "text": "A light from heaven struck him down near Damascus and Jesus spoke to him. Blind for three days, he was healed when Ananias laid hands on him (Acts 9:3–18)."
+              },
+              {
+                "title": "Caught up to the third heaven",
+                "evidence": "scripture",
+                "text": "He tells of a man ‘caught up to the third heaven… whether in the body, or out of the body, I cannot tell’, who heard words not lawful to utter (2 Corinthians 12:2–4)."
+              },
+              {
+                "title": "Handkerchiefs that healed",
+                "evidence": "scripture",
+                "text": "God worked special miracles by him: cloths that had touched him were carried to the sick and diseases and evil spirits left (Acts 19:11–12). Seven sons of Sceva tried his methods and the spirit said, ‘Jesus I know, and Paul I know; but who are ye?’ (19:15)."
+              },
+              {
+                "title": "Raising Eutychus",
+                "evidence": "scripture",
+                "text": "A young man fell from a third-floor window during his long sermon and was taken up dead; Paul embraced him and he lived (Acts 20:9–12)."
+              },
+              {
+                "title": "The viper on Malta",
+                "evidence": "scripture",
+                "text": "A viper fastened on his hand; he shook it into the fire and felt no harm, then healed the island chief's father and many others (Acts 28:3–9)."
+              },
+              {
+                "title": "Tongues",
+                "evidence": "scripture",
+                "text": "‘I thank my God, I speak with tongues more than ye all’ (1 Corinthians 14:18)."
+              }
+            ],
+            "story": "Saul of Tarsus was a Pharisee, trained under Gamaliel, who persecuted the first believers. After the Damascus road he travelled across Asia Minor, Greece and Rome founding churches, and his letters make up much of the New Testament. Tradition says he was executed in Rome under Nero.",
+            "flags": [
+              {
+                "mark": "ok",
+                "text": "Each scripture listed on this card checked in the KJV."
+              },
+              {
+                "mark": "his",
+                "text": "That the demon's words show Paul was ‘seen as Yeshua's equal’ is Nelson's reading of Acts 19:15."
+              }
+            ],
+            "deeper": [
+              {
+                "label": "2 Corinthians 12:1–4 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=2%20Corinthians%2012%3A1-4&version=KJV"
+              },
+              {
+                "label": "Acts 19 (KJV), Bible Gateway",
+                "url": "https://www.biblegateway.com/passage/?search=Acts%2019&version=KJV"
+              }
+            ]
+          },
+          {
+            "slug": "ian-clayton",
+            "row": "living",
+            "name": "Ian Clayton",
+            "years": "",
+            "place": "",
+            "blurb": "A teacher Nelson worked with, and names among those who go into the heavens regularly.",
+            "gifts": [
+              "heaven"
+            ],
+            "says": [
+              {
+                "quote": {
+                  "text": "You hear about people like me and Ian Clayton and Nancy Cohen and Justin Abraham who go into the heavens regularly",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "1:18:37",
+                  "start_s": 4717,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [],
+            "story": "",
+            "flags": [],
+            "deeper": []
+          },
+          {
+            "slug": "nancy-coen",
+            "row": "living",
+            "name": "Nancy Coen",
+            "years": "",
+            "place": "",
+            "blurb": "A teacher Nelson names among those who go into the heavens regularly.",
+            "gifts": [
+              "heaven"
+            ],
+            "says": [
+              {
+                "quote": {
+                  "text": "You hear about people like me and Ian Clayton and Nancy Cohen and Justin Abraham who go into the heavens regularly",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "1:18:37",
+                  "start_s": 4717,
+                  "confirmed": true
+                },
+                "note": "Shown as captioned: “Nancy Cohen” is Nancy Coen."
+              }
+            ],
+            "abilities": [],
+            "story": "",
+            "flags": [],
+            "deeper": []
+          },
+          {
+            "slug": "justin-abraham",
+            "row": "living",
+            "name": "Justin Abraham",
+            "years": "",
+            "place": "",
+            "blurb": "An author Nelson was reading when Yeshua first appeared to him, and whose words on immortality he quotes.",
+            "gifts": [
+              "heaven",
+              "translation"
+            ],
+            "says": [
+              {
+                "quote": {
+                  "text": "I was reading uh Beyond Human by Justin Abraham and I was on the chapter on metamorphosis.",
+                  "video_title": "Processing Disappointment",
+                  "youtube_id": "a5yGQxEDnWc",
+                  "start": "1:02",
+                  "start_s": 62,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "Justin Abraham said something that I’ve loved ever since I heard it: moves of God keep dying because we keep dying.",
+                  "video_title": "Pathways of Immortality",
+                  "youtube_id": "rZ0vPwSkliY",
+                  "start": "30:00",
+                  "start_s": 1800,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "You hear about people like me and Ian Clayton and Nancy Cohen and Justin Abraham who go into the heavens regularly",
+                  "video_title": "Ascension Codes",
+                  "youtube_id": "fUQApU7REX4",
+                  "start": "1:18:37",
+                  "start_s": 4717,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [],
+            "story": "",
+            "flags": [],
+            "deeper": []
+          },
+          {
+            "slug": "bruce-allen",
+            "row": "living",
+            "name": "Bruce Allen",
+            "years": "",
+            "place": "",
+            "blurb": "A teacher whose teaching on translation by faith was Nelson's first doorway into the heavens.",
+            "gifts": [
+              "heaven",
+              "translation"
+            ],
+            "says": [
+              {
+                "quote": {
+                  "text": "I came across a prophet named uh Dr. Bruce Allen who taught on translation by faith. And he said that it’s as easy as deciding to step in is all you have to do to access heaven.",
+                  "video_title": "The 7 Heavens - Heavenly Access & Heavenly Structures",
+                  "youtube_id": "ZN2sxU9Lf34",
+                  "start": "9:26",
+                  "start_s": 566,
+                  "confirmed": true
+                }
+              },
+              {
+                "quote": {
+                  "text": "When I did it, as soon as I uh entered into that into that atmosphere, I got overwhelmed and I slammed onto the floor in my bedroom and I was like, “Okay, this stuff is real.”",
+                  "video_title": "The 7 Heavens - Heavenly Access & Heavenly Structures",
+                  "youtube_id": "ZN2sxU9Lf34",
+                  "start": "9:47",
+                  "start_s": 587,
+                  "confirmed": true
+                }
+              }
+            ],
+            "abilities": [],
+            "story": "",
+            "flags": [],
+            "deeper": []
+          }
+        ]
+      },
+      "journal": {
+        "heading": "Your journal"
+      }
+    }
+  }
+}

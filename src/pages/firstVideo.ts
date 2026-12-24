@@ -8,8 +8,8 @@ import type { Quote, Stage } from '../content/types';
 
 export const videoKey = (q: Pick<Quote, 'youtube_id' | 'start_s'>): string => `${q.youtube_id}@${q.start_s}`;
 
-/** Sections whose quotes are shown without a video button, or not by default. */
-const NO_VIDEO = new Set(['care', 'ready', 'journal']);
+/** Sections whose quotes are shown without a video button, or not by default (the witnesses' quotes sit inside closed cards). */
+const NO_VIDEO = new Set(['care', 'ready', 'journal', 'witnesses']);
 
 /** Pickers that open on their first item: section id -> the list it picks from. */
 const PICKS: Record<string, string> = { heavens: 'heavens', umbrella: 'kinds', discern: 'cards', courts: 'courts', reread: 'cards' };

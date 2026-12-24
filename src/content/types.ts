@@ -703,6 +703,102 @@ export interface SupportCopy {
   show: string;
 }
 
+/** The Cloud of Witnesses: which row a person sits in. */
+export type WitnessRow = 'historical' | 'biblical' | 'living';
+/** Where a story about a gift comes from. */
+export type WitnessEvidence = 'own' | 'witnesses' | 'church' | 'legend' | 'nelson' | 'scripture';
+/** Fact-check marks: checked, not supported, their claim, Nelson's reading, legend. */
+export type WitnessMark = 'ok' | 'no' | 'claim' | 'his' | 'legend';
+
+/** A public-domain or openly licensed portrait in public/art/witnesses/. */
+export interface WitnessPortrait {
+  file: string;
+  alt: string;
+  author: string;
+  licence: string;
+  date: string;
+  /** The image's page on Wikimedia Commons. */
+  source: string;
+  note?: string;
+}
+
+export interface WitnessSay {
+  quote: Quote;
+  /** e.g. "Shown as captioned: …" */
+  note?: string;
+}
+
+export interface WitnessAbility {
+  title: string;
+  evidence: WitnessEvidence;
+  text: string;
+}
+
+export interface WitnessFlag {
+  mark: WitnessMark;
+  text: string;
+}
+
+export interface Witness {
+  slug: string;
+  row: WitnessRow;
+  name: string;
+  /** May be empty when unknown (living teachers, Mother Estella Boyd). */
+  years: string;
+  place: string;
+  blurb: string;
+  /** Ids from gift_list. */
+  gifts: string[];
+  portrait?: WitnessPortrait;
+  says: WitnessSay[];
+  abilities: WitnessAbility[];
+  /** A 🩺 line when fasting or health claims come up. */
+  health?: string;
+  story: string;
+  flags: WitnessFlag[];
+  deeper: { label: string; url: string }[];
+}
+
+export interface WitnessesUi {
+  search_label: string;
+  search_placeholder: string;
+  rows_label: string;
+  all_rows: string;
+  gifts_label: string;
+  all_gifts: string;
+  /** "{n} of {total} shown" */
+  count: string;
+  none: string;
+  clear: string;
+  read_more: string;
+  read_less: string;
+  says: string;
+  gifts: string;
+  story: string;
+  flags: string;
+  deeper: string;
+  evidence_label: string;
+  /** "Image: {author}, {date} · {licence}" */
+  portrait_by: string;
+  source_link: string;
+  no_portrait: string;
+  copy_link: string;
+  link_note: string;
+  credits_heading: string;
+  credits_lead: string;
+  years_unknown: string;
+}
+
+/** The Cloud of Witnesses page: mystics Nelson honours, in rows, with expandable cards. */
+export interface WitnessesCopy extends SectionCopy {
+  ui: WitnessesUi;
+  evidence: Record<WitnessEvidence, string>;
+  marks: Record<WitnessMark, string>;
+  rows: { id: WitnessRow; label: string; lead: string }[];
+  gift_list: { id: string; label: string }[];
+  people: Witness[];
+}
+
 export interface SectionsCopy {
   support?: SupportCopy;
   practices?: PracticesCopy;
@@ -752,6 +848,7 @@ export interface SectionsCopy {
   touch?: TouchCopy;
   triune?: TriuneCopy;
   drawn?: DrawnCopy;
+  witnesses?: WitnessesCopy;
 }
 
 export interface StagePageConfig {

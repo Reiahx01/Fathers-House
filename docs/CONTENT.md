@@ -74,5 +74,19 @@ A stage (or focus page) can end its introduction with cards to other pages: `int
 
 Saved on the device: `drawn:page` (the page you're on), `drawn:lamps` (seven booleans), `drawn:visited`.
 
+### The Cloud of Witnesses (`content/focus/witnesses.json`)
+Its page sections are `care`, `witnesses` and `journal`. `page.sections.witnesses` holds `heading`, `lead`, `ui` (every label), `evidence` (labels for `own`, `witnesses`, `church`, `legend`, `nelson`, `scripture`), `marks` (labels for `ok`, `no`, `claim`, `his`, `legend`), `rows[]` (`historical`, `biblical`, `living`), `gift_list[]` (`{ id, label }`) and `people[]`.
+
+| Field in `people[]` | What it is |
+|---|---|
+| `slug`, `row`, `name`, `years`, `place`, `blurb` | Who; `years`/`place` may be empty when unknown. |
+| `gifts[]` | Ids from `gift_list` (shown as tags, used by the filter). |
+| `portrait?` | `{ file, alt, author, licence, date, source, note? }`; the file is in `public/art/witnesses/`, `source` its Commons page. |
+| `says[]` | `{ quote, note? }`: his words, verbatim and checked; `note` for "Shown as captioned". |
+| `abilities[]` | `{ title, evidence, text }`. |
+| `health?`, `story`, `flags[]` (`{ mark, text }`), `deeper[]` (`{ label, url }`, https only). |
+
+Living teachers carry only his quotes and one neutral line: no portrait, abilities, story or flags (enforced by `src/content/witnessRules.ts`). `#/witnesses/<slug>` opens a card.
+
 ### Password screens: how to get the password (v0.50.0)
 `site.json` → `ui.members.how` and `ui.healing.how` (optional): `{ heading, text, link_label, url }`, shown under the sign-in form before unlocking. Say who the area is for and where the password is given. Never put a password, a hint, or a private invite link here.

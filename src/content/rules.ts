@@ -2,6 +2,7 @@
 
 import { formatStart } from '../core/format';
 import type { Quote, Stage } from './types';
+import { checkWitnessRules } from './witnessRules';
 
 /** Every quote object inside a value, with its path. */
 export function collectQuotes(value: unknown, path = '$', out: { path: string; quote: Quote }[] = []): { path: string; quote: Quote }[] {
@@ -44,6 +45,9 @@ export function checkStageRules(name: string, stage: Stage, kind: 'stage' | 'foc
     if (lists[id]?.length === 0) problems.push(`${name}: layout has "${id}" but its list is empty`);
     if (id !== 'care' && !stage.page.sections[id]) problems.push(`${name}: layout has "${id}" but page.sections.${id} is missing`);
   }
+
+  const witnesses = stage.page.sections.witnesses;
+  if (witnesses) problems.push(...checkWitnessRules(name, witnesses));
 
   const ids = stage.practices.map((p) => p.id);
   if (new Set(ids).size !== ids.length) problems.push(`${name}: duplicate practice ids`);

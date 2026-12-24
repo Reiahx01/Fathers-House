@@ -1,0 +1,81 @@
+/* The Cloud of Witnesses (#/witnesses): search, filter chips, the card grid and the open card. */
+
+.wt-tools { margin: 10px 0 18px; }
+.wt-search-label { display: block; font-size: 15px; color: var(--soft); margin: 0 0 6px; }
+.wt-search { width: 100%; max-width: 520px; box-sizing: border-box; min-height: var(--tap); background: var(--raise); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; font: inherit; font-size: 16px; }
+.wt-search:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wt-fs { border: 0; padding: 0; margin: 14px 0 0; min-width: 0; }
+.wt-fs legend { font-size: 14px; color: var(--dim); padding: 0; margin-bottom: 2px; }
+.wt-fs .chips { margin: 6px 0 0; }
+.wt-gifts .chip { padding: 7px 12px; font-size: 14px; min-height: 38px; }
+.wt-count { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }
+.wt-count p { margin: 0; color: var(--dim); font-size: 14px; }
+.wt-none { color: var(--soft); }
+
+.wt-row { margin: 26px 0 0; }
+.wt-row > h3 { margin-bottom: 2px; }
+.wt-grid { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 14px; }
+.wt-grid > li { min-width: 0; display: flex; }
+.wt-grid > li.wide { grid-column: 1 / -1; }
+
+.wt-card { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--raise); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.wt-card.open { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.wt-face { aspect-ratio: 4 / 5; background: #161d3d; overflow: hidden; }
+.wt-face img, .wt-face .wt-sil { display: block; width: 100%; height: 100%; object-fit: cover; }
+.wt-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 0; }
+.wt-body h4 { margin: 0; font-family: var(--serif); font-size: 21px; }
+.wt-meta { margin: 0; color: var(--dim); font-size: 14px; }
+.wt-blurb { margin: 2px 0; color: var(--soft); font-size: 15px; line-height: 1.5; }
+.wt-tags { list-style: none; padding: 0; margin: 4px 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.wt-tags li { font-size: 13px; color: var(--ink); background: color-mix(in srgb, var(--accent) 16%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 999px; padding: 3px 10px; }
+.wt-credit { margin: 2px 0 0; color: var(--dim); font-size: 12px; line-height: 1.45; overflow-wrap: anywhere; }
+.wt-credit a, .wt-credits a { color: var(--moon); }
+.wt-more { margin-top: auto; align-self: flex-start; }
+
+/* An open card spans the row: portrait beside the words on wide screens. */
+.wt-card.open { display: grid; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) {
+  .wt-card.open { grid-template-columns: 260px minmax(0, 1fr); }
+  .wt-card.open .wt-face { grid-row: 1; grid-column: 1; align-self: start; }
+  .wt-card.open .wt-body { grid-row: 1; grid-column: 2; }
+  .wt-card.open .wt-panel { grid-column: 1 / -1; }
+}
+.wt-panel { padding: 0 18px 18px; border-top: 1px solid var(--line); min-width: 0; }
+.wt-panel[hidden] { display: none; }
+.wt-panel h5 { font-size: 16px; letter-spacing: 0.02em; color: var(--accent); margin: 20px 0 6px; }
+.wt-say .quote { margin-top: 10px; }
+.wt-note { margin: 0 0 6px; color: var(--dim); font-size: 13px; font-style: italic; }
+.wt-abilities, .wt-flags, .wt-deeper { list-style: none; padding: 0; margin: 0; }
+.wt-abilities li { margin: 0 0 12px; padding-left: 12px; border-left: 2px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.wt-abilities p { margin: 2px 0; color: var(--soft); line-height: 1.55; }
+.wt-ab-title strong { color: var(--ink); }
+.wt-ev { display: inline-block; font-size: 12px; color: var(--moon-ink); background: var(--moon); border-radius: 999px; padding: 1px 9px; margin-left: 4px; vertical-align: 2px; }
+.wt-ev-nelson { background: #c3a6ff; }
+.wt-ev-legend { background: #e9c46a; }
+.wt-ev-scripture { background: #6fcf97; }
+.wt-health { margin: 12px 0 0; padding: 10px 12px; border-radius: var(--radius-sm); background: rgba(233, 196, 106, 0.1); border: 1px solid rgba(233, 196, 106, 0.35); color: var(--ink); font-size: 15px; }
+.wt-story { color: var(--soft); line-height: 1.6; }
+.wt-flags li { margin: 0 0 8px; color: var(--soft); font-size: 15px; line-height: 1.5; }
+.wt-mark { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 6px; padding: 1px 7px; margin-right: 4px; border: 1px solid var(--line); color: var(--ink); }
+.wt-mark-ok { border-color: rgba(111, 207, 151, 0.6); }
+.wt-mark-no { border-color: rgba(255, 122, 107, 0.7); }
+.wt-mark-claim, .wt-mark-legend { border-color: rgba(233, 196, 106, 0.6); }
+.wt-mark-his { border-color: rgba(195, 166, 255, 0.7); }
+.wt-deeper li { margin: 0 0 6px; }
+.wt-deeper a, .wt-link a { color: var(--moon); }
+.wt-link { margin: 18px 0 0; font-size: 14px; color: var(--dim); }
+
+.wt-credits { margin-top: 34px; }
+.wt-credits ul { list-style: none; padding: 0; margin: 8px 0 0; columns: 2 300px; column-gap: 26px; }
+.wt-credits li { break-inside: avoid; margin: 0 0 8px; font-size: 13px; color: var(--dim); overflow-wrap: anywhere; }
+.wt-credits strong { color: var(--soft); }
+
+/* Opening a card: a short rise-and-fade (transform and opacity only). Reduced motion: instant. */
+@media (prefers-reduced-motion: no-preference) {
+  .wt-panel:not([hidden]) { animation: wt-in 280ms ease-out both; }
+  .wt-grid > li.wide .wt-card { animation: wt-in 220ms ease-out both; }
+}
+@keyframes wt-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
