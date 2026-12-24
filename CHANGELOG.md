@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.52.1 — 2026-12-24
+- The Cloud of Witnesses, **Samson**: new gift **Translation (moving at will)**, labelled Nelson's account from his classes (Judges 13:25; 16:3), with a fact flag that reading *pa‘am* ("stir, impel") as translation is his interpretation. Samson now shows under the Translation filter.
+- **Elijah**: new scripture line **Carried by the Spirit** (1 Kings 18:12; 2 Kings 2:16). All four verses checked in the KJV. Content only, no code changes.
+
 ## 0.52.0 — 2026-12-24
 - New public page **🕯️ The Cloud of Witnesses** (`#/witnesses`, `content/focus/witnesses.json`, listed in "Beside the path" after Putting it all together). The mystics Nelson J. Castille names in his public videos, in three rows: **mystics in history** (Sadhu Sundar Singh, John G. Lake, Smith Wigglesworth, Charles Finney, Francis of Assisi, Martín de Porres, Catherine of Siena, Teresa of Ávila, Mother Estella Boyd, Brother Lawrence, John Wesley, William J. Seymour, Maria Woodworth-Etter, Kathryn Kuhlman, Joseph Ayo Babalola, Paramahansa Yogananda, Nikola Tesla, Neville Goddard), **biblical mystics** (Enoch, Elijah, Moses, Daniel, Esther, Solomon, Samson, Paul) and **living teachers he mentions** (Ian Clayton, Nancy Coen, Justin Abraham, Bruce Allen: his words only, no photos or claims).
 - Each card: portrait, dates and place, a two-line blurb and gift tags. "Read more" (a disclosure button, `aria-expanded`/`aria-controls`) opens his words with Watch buttons, their gifts and abilities in detail, each labelled by kind of evidence (scripture, their own account, witnesses, church record, legend, Nelson's account), a 🩺 line where fasting or healing claims come up, their story, a fact check and further reading. Opening is a short transform/opacity rise; reduced motion is instant.
