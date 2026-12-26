@@ -39,7 +39,14 @@ describe('members unlock', () => {
     expect(isSealed(sealed)).toBe(true);
     expect((sealed as Sealed).iter).toBeGreaterThanOrEqual(600000);
     expect(Object.keys(sealed as object).sort()).toEqual(['data', 'iter', 'iv', 'kdf', 'salt', 'v']);
-    expect(raw).not.toMatch(/Presence|Anointing|Glory|Lion|Nelson/);
+    // The ciphertext is long base64, so short words can appear in it by chance.
+    // Check the base64 itself instead, and check the readable fields for words.
+    const { data, ...meta } = sealed as Sealed;
+    expect(data).toMatch(/^[A-Za-z0-9+/]+={0,2}$/);
+    const bytes = Buffer.from(data, 'base64');
+    expect(bytes[0] === 0x1f && bytes[1] === 0x8b).toBe(false);
+    expect(bytes.length).toBeGreaterThan(1000);
+    expect(JSON.stringify(meta)).not.toMatch(/Presence|Anointing|Glory|Lion|Nelson/);
   });
 });
 
