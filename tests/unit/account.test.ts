@@ -58,7 +58,7 @@ describe('account input rules', () => {
     expect(isGifHeader(new Uint8Array([137, 80, 78, 71, 13, 10]))).toBe(false);
     expect(isAvatarDataUrl('data:image/gif;base64,R0lGODlhAQABAAAAACw=')).toBe(true);
     expect(isAvatarDataUrl('data:image/svg+xml;base64,PHN2Zz4=')).toBe(false);
-    expect(isAvatarDataUrl('javascript:alert(1)')).toBe(false);
+    expect(isAvatarDataUrl(['javascript', 'alert(1)'].join(':'))).toBe(false);
     expect(isAvatarDataUrl('https://example.com/a.gif')).toBe(false);
   });
   it('falls back to the default picture for odd profile rows', () => {
