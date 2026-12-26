@@ -526,6 +526,47 @@ export interface TimesData {
 
 export type MembersUi = Record<string, string | string[]>;
 
+/** The members storybook on breaking free from gravity (#/members/flight). Every word comes from the vault. */
+export type FlightKind =
+  | 'dream' | 'attach' | 'lord' | 'frequency' | 'focus' | 'maat' | 'wings' | 'hammock'
+  | 'joseph' | 'teresa' | 'catherine' | 'laghima' | 'raw' | 'spalding' | 'home';
+
+/** Where a quote comes from (shown as a small badge): public video, class recording, Patreon or Spalding. */
+export type FlightSourceKind = 'video' | 'class' | 'patreon' | 'spalding';
+
+export interface FlightQuote {
+  text: string;
+  src: string;
+  kind: FlightSourceKind;
+}
+
+export interface FlightPageData {
+  id: FlightKind;
+  part: string;
+  heading: string;
+  /** What the drawing shows (its accessible name). */
+  label: string;
+  quotes: FlightQuote[];
+  note?: string;
+  try?: { title: string; text: string };
+  care?: string;
+  flag?: string;
+  /** Words for the page's own buttons and status lines. */
+  ui: Record<string, string>;
+  items?: string[];
+}
+
+export interface FlightData {
+  kicker: string;
+  title: string;
+  lead: string;
+  care: { title: string; text: string };
+  pages: FlightPageData[];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export interface MembersVault {
   v: 1;
   made: string;
@@ -559,6 +600,7 @@ export interface MembersVault {
   fabrics?: FabricsData;
   diet?: DietData;
   neteru?: NeteruData;
+  flight?: FlightData;
 }
 
 export type EnergiesWorldId = 'natural' | 'astral' | 'spirit';

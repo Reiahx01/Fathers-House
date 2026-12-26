@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.53.0 — 2026-12-26
+- New members page **🕊️ Breaking free from gravity** (`#/members/flight`, first tile on the members home): a 15-page crayon storybook in the style of The Path, Drawn that puts together what he teaches about flight and levitation. Each page has a drawing with something to tap or press, his words with a source badge, a short "try it" where it's safe, and a fact flag where needed. A care note sits above the book (inner focus, not a physical stunt; practise seated or lying down; no breath-holding).
+- Code in `src/members/flight/` (frame, four page modules, page map, timer), pure helpers in `src/members/flightStore.ts` (tests in `tests/unit/flight.test.ts`), the page in `src/members/pages/FlightPage.tsx`. It reuses the picture book's crayon filter, child figure and motion. Every word lives in the sealed members content; the code holds drawings, layout and logic only. Saved on this device: `flight:page`, `flight:visited`.
+- Members sample content and the members accessibility test now include the storybook (page turns, the balance scale and the wings).
+- The Spirit of the Lord and Joseph of Cupertino pages also draw on a later teaching of his (a public video on another channel): Elijah outrunning a chariot, some of the saints' flying as ancestral (labelled his teaching), and a second telling of Joseph's saying. Fact flags added (1 Kings 18:46; neither version of Joseph's saying is traced to his writings). Content only.
+
 ## 0.52.1 — 2026-12-24
 - The Cloud of Witnesses, **Samson**: new gift **Translation (moving at will)**, labelled Nelson's account from his classes (Judges 13:25; 16:3), with a fact flag that reading *pa‘am* ("stir, impel") as translation is his interpretation. Samson now shows under the Translation filter.
 - **Elijah**: new scripture line **Carried by the Spirit** (1 Kings 18:12; 2 Kings 2:16). All four verses checked in the KJV. Content only, no code changes.

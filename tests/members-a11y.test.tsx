@@ -55,7 +55,7 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'energy', 'christhood', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'energy', 'christhood', 'flight', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();
@@ -192,5 +192,23 @@ describe('christhood page', () => {
     expect(screen.getByText('1 of 2 walked')).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Right' }));
     expect(screen.getByText('1 right of 1')).toBeTruthy();
+  });
+});
+
+describe('flight storybook', () => {
+  it('turns pages, balances the scale and opens the wings', async () => {
+    const { container } = renderUnlocked('flight');
+    expect(screen.getByText('Page 1 of 15')).toBeTruthy();
+    for (let i = 0; i < 5; i++) fireEvent.click(screen.getByRole('button', { name: 'Turn →' }));
+    expect(screen.getByText('Page 6 of 15')).toBeTruthy();
+    expect(screen.getByText('Up heavy')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Add low' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Add low' }));
+    expect(screen.getByText('Level now')).toBeTruthy();
+    await noViolations(container);
+    fireEvent.click(screen.getByRole('button', { name: 'Turn →' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Open W1' }));
+    expect(screen.getByText('1 of 6')).toBeTruthy();
+    await noViolations(container);
   });
 });

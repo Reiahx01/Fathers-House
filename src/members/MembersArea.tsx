@@ -38,6 +38,7 @@ import { HeruPage } from './pages/HeruPage';
 import { SpiritsPage } from './pages/SpiritsPage';
 import { RoyalPage } from './pages/RoyalPage';
 import { KingdomPage } from './pages/KingdomPage';
+import { FlightPage } from './pages/FlightPage';
 import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
@@ -98,6 +99,7 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
   else if (route.page === 'nine') page = vault.nine ? <NinePage /> : <Missing />;
   else if (route.page === 'energy') page = vault.energy ? <EnergyPage /> : <Missing />;
   else if (route.page === 'christhood') page = vault.christ ? <ChristhoodPage /> : <Missing />;
+  else if (route.page === 'flight') page = vault.flight ? <FlightPage /> : <Missing />;
   else if (route.page === 'family') page = !vault.cultures ? <Missing /> : route.id ? (vault.cultures.list.some((c) => c.id === route.id) ? <CulturePage id={route.id} /> : <Missing />) : <FamilyHub />;
   else page = <Missing />;
 

@@ -17,6 +17,7 @@ export function MembersHome() {
     document.title = `${t('home_title')} · Father's House`;
   }, [t]);
   const interactive = [
+    ...(v.flight ? [{ href: 'flight', art: '🕊️', title: v.flight.title, text: v.flight.labels.home_card ?? '' }] : []),
     { href: 'pag', art: '◎', title: t('pag_card'), text: t('pag_card_text') },
     { href: 'faces', art: '✺', title: t('faces_card'), text: t('faces_card_text') },
     { href: 'temple', art: '🏛️', title: t('temple_card'), text: t('temple_card_text') },
