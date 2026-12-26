@@ -567,6 +567,90 @@ export interface FlightData {
   labels: Record<string, string>;
 }
 
+/** The members storybook on solarization and the Aten (#/members/light). Every word comes from the vault. */
+export type LightKind =
+  | 'hidden' | 'whole' | 'storm' | 'thoughts' | 'breath' | 'relax' | 'plexus' | 'morning' | 'aten'
+  | 'sekhmet' | 'khepra' | 'heru' | 'grid' | 'spirits' | 'enoch' | 'play' | 'words' | 'become';
+
+/** Whose words a quote is (shown as a small badge): Nelson, his guest Khepra Ptah, Spalding, or 3 Enoch. */
+export type LightSourceKind = 'nelson' | 'khepra' | 'spalding' | 'enoch';
+
+export interface LightQuote {
+  text: string;
+  src: string;
+  kind: LightSourceKind;
+}
+
+export interface LightPageData {
+  id: LightKind;
+  part: string;
+  heading: string;
+  /** What the drawing shows (its accessible name). */
+  label: string;
+  quotes: LightQuote[];
+  note?: string;
+  try?: { title: string; text: string };
+  care?: string;
+  flag?: string;
+  /** Words for the page's own buttons and status lines. */
+  ui: Record<string, string>;
+  items?: string[];
+  /** The "ways the light shows" grid: a neter and his line for it. */
+  tiles?: { name: string; quote: LightQuote }[];
+}
+
+export interface LightData {
+  kicker: string;
+  title: string;
+  lead: string;
+  care: { title: string; text: string };
+  pages: LightPageData[];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
+/** The members storybook on tongues and interpretation, opened as a modal (#/members/tongues/book). */
+export type TBookKind =
+  | 'what' | 'receive' | 'babble' | 'spirit' | 'within' | 'kinds' | 'daily'
+  | 'mystery' | 'ask' | 'listen' | 'impress' | 'write' | 'ekklesia' | 'end';
+
+/** Where a quote comes from (shown as a small badge): a YouTube teaching or a class recording. */
+export type TBookSourceKind = 'video' | 'class';
+
+export interface TBookQuote {
+  text: string;
+  src: string;
+  kind: TBookSourceKind;
+}
+
+export interface TBookPageData {
+  id: TBookKind;
+  part: string;
+  heading: string;
+  /** What the drawing shows (its accessible name). */
+  label: string;
+  quotes: TBookQuote[];
+  note?: string;
+  try?: { title: string; text: string };
+  care?: string;
+  flag?: string;
+  /** Words for the page's own buttons and status lines. */
+  ui: Record<string, string>;
+  items?: string[];
+}
+
+export interface TBookData {
+  kicker: string;
+  title: string;
+  lead: string;
+  care: { title: string; text: string };
+  pages: TBookPageData[];
+  flags: string[];
+  src: SrcRef[];
+  labels: Record<string, string>;
+}
+
 export interface MembersVault {
   v: 1;
   made: string;
@@ -601,6 +685,8 @@ export interface MembersVault {
   diet?: DietData;
   neteru?: NeteruData;
   flight?: FlightData;
+  light?: LightData;
+  tonguesBook?: TBookData;
 }
 
 export type EnergiesWorldId = 'natural' | 'astral' | 'spirit';

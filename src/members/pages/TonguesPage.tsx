@@ -9,6 +9,7 @@ import { membersHref } from '../route';
 import { Disagree, Flags, Hero, MemberNav, NoteLink, Sources, useFilter } from '../parts';
 import { WorkButton, WorkPanel } from '../work/WorkPanel';
 import type { Titled } from '../types';
+import { TBookButton } from '../tbook/TBookModal';
 
 function Cards({ items }: { items: Titled[] }) {
   return (
@@ -97,6 +98,7 @@ export function TonguesPage() {
   return (
     <div className="m-page" style={{ '--accent': '#e07a5f', '--accent2': '#b45309' } as CSSProperties}>
       <MemberNav trail={[{ label: t('tongues_title') }]} />
+      <TBookButton />
       <Hero emoji="🗣️" kicker={t('tongues_kicker')} title={t('tongues_title')} lead={tg.key} chips={tg.chips} line={tg.quote} />
       <WorkPanel ctx={['tongues']} starts={[{ req: { ctx: 'tongues', label: t('work_title'), intent: '' }, label: t('work_start') }]}>
         <p className="m-worklabel">{t('t_aim_lead')}</p>

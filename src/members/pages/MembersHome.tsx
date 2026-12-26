@@ -17,6 +17,8 @@ export function MembersHome() {
     document.title = `${t('home_title')} · Father's House`;
   }, [t]);
   const interactive = [
+    ...(v.light ? [{ href: 'light', art: '☀️', title: v.light.title, text: v.light.labels.home_card ?? '' }] : []),
+    ...(v.tonguesBook ? [{ href: 'tongues/book', art: '🗣️', title: v.tonguesBook.title, text: v.tonguesBook.labels.home_card ?? '' }] : []),
     ...(v.flight ? [{ href: 'flight', art: '🕊️', title: v.flight.title, text: v.flight.labels.home_card ?? '' }] : []),
     { href: 'pag', art: '◎', title: t('pag_card'), text: t('pag_card_text') },
     { href: 'faces', art: '✺', title: t('faces_card'), text: t('faces_card_text') },

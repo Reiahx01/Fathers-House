@@ -55,7 +55,7 @@ function renderUnlocked(path: string) {
   );
 }
 
-describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'energy', 'christhood', 'flight', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
+describe.each(['', 'pag', 'presence', 'glory', 'anointing', 'tongues', 'temple', 'sample', 'sample/2', 'sample/3', 'faces', 'faces/lion', 'notes/lion', 'family', 'divinity', 'heaven', 'nine', 'energy', 'christhood', 'flight', 'light', 'family/alpha', 'family/nope', 'nope'])('members page "%s"', (path) => {
   it('renders and has no detectable accessibility violations', async () => {
     const { container } = renderUnlocked(path);
     expect(container.querySelector('h1')).not.toBeNull();
@@ -210,5 +210,63 @@ describe('flight storybook', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Open W1' }));
     expect(screen.getByText('1 of 6')).toBeTruthy();
     await noViolations(container);
+  });
+});
+
+describe('light storybook', () => {
+  it('turns pages, walks through the Aten steps, lights a neter and saves my words', async () => {
+    const { container } = renderUnlocked('light');
+    expect(screen.getByText('Page 1 of 18')).toBeTruthy();
+    const turn = () => fireEvent.click(screen.getByRole('button', { name: 'Turn →' }));
+    for (let i = 0; i < 8; i++) turn();
+    expect(screen.getByText('Page 9 of 18')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Start' }));
+    expect(screen.getByText('Step 1')).toBeTruthy();
+    for (let i = 0; i < 3; i++) fireEvent.click(screen.getByRole('button', { name: 'Next' }));
+    expect(screen.getByText('Step 4')).toBeTruthy();
+    await noViolations(container);
+    fireEvent.click(screen.getByRole('button', { name: 'Next' }));
+    expect(screen.getByText('Done')).toBeTruthy();
+    for (let i = 0; i < 4; i++) turn();
+    expect(screen.getByText('Page 13 of 18')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'Light T1' }));
+    expect(screen.getByText('Tile quote 1.', { exact: false })).toBeTruthy();
+    await noViolations(container);
+    for (let i = 0; i < 4; i++) turn();
+    expect(screen.getByText('Page 17 of 18')).toBeTruthy();
+    fireEvent.change(screen.getByLabelText('Label'), { target: { value: 'Sam is light.' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Save' }));
+    expect(screen.getByText('Saved')).toBeTruthy();
+    await noViolations(container);
+  });
+});
+
+describe('tongues storybook (modal)', () => {
+  it('opens from the Tongues page button, turns pages, saves the journal, and closes back to the button', async () => {
+    const proto = HTMLDialogElement.prototype as Partial<HTMLDialogElement>;
+    if (!proto.showModal) proto.showModal = function (this: HTMLDialogElement) { this.setAttribute('open', ''); };
+    if (!proto.close) proto.close = function (this: HTMLDialogElement) { this.removeAttribute('open'); };
+    const { container } = renderUnlocked('tongues');
+    const opener = screen.getByRole('button', { name: /Open the sample book/ });
+    fireEvent.click(opener);
+    const dialog = container.ownerDocument.querySelector('dialog.tb-modal') as HTMLElement;
+    expect(dialog).not.toBeNull();
+    expect(dialog.hasAttribute('open')).toBe(true);
+    expect(within(dialog).getByText('Page 1 of 14')).toBeTruthy();
+    await noViolations(dialog);
+    for (let i = 0; i < 11; i++) fireEvent.click(within(dialog).getByRole('button', { name: 'Turn →' }));
+    expect(within(dialog).getByText('Page 12 of 14')).toBeTruthy();
+    fireEvent.change(within(dialog).getByLabelText('Label'), { target: { value: 'A picture of a door.' } });
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Save' }));
+    expect(within(dialog).getByText('Saved')).toBeTruthy();
+    await noViolations(dialog);
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Close the book' }));
+    await new Promise((r) => setTimeout(r, 450));
+    expect(container.ownerDocument.querySelector('dialog.tb-modal')).toBeNull();
+    expect(container.ownerDocument.activeElement).toBe(opener);
+  });
+  it('opens straight away from the deep link', () => {
+    const { container } = renderUnlocked('tongues/book');
+    expect(container.ownerDocument.querySelector('dialog.tb-modal')).not.toBeNull();
   });
 });

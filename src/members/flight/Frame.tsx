@@ -1,12 +1,12 @@
 /**
- * The words around each drawing in the members flight storybook: the "part" line, the page heading
- * (the book's section is labelled by it), his quotes with a source badge (video, class, Patreon or
- * Spalding), a note, the "try it" box, the page's own controls, a care note and a fact flag.
+ * The words around each drawing in the members storybooks (flight, and the light book): the "part"
+ * line, the page heading (the book's section is labelled by it), the quotes with a source badge, a
+ * note, the "try it" box, the page's own controls, a care note and a fact flag.
  * Every word comes from the sealed members content; nothing here is hard-coded copy.
  */
 
 import { createContext, useContext, type ReactNode, type RefObject } from 'react';
-import type { FlightPageData, FlightQuote } from '../types';
+import type { FlightPageData } from '../types';
 
 export interface FlightBookContext {
   headingId: string;
@@ -17,19 +17,40 @@ export interface FlightBookContext {
 
 export const FlightContext = createContext<FlightBookContext | null>(null);
 
+/** A quote on a storybook page: its words, where it's from, and which badge to show (`src_<kind>`). */
+export interface BookQuote {
+  text: string;
+  src: string;
+  kind: string;
+}
+
+/** What any members storybook page carries around its drawing (the flight and light books share it). */
+export interface BookPage {
+  part: string;
+  heading: string;
+  label: string;
+  quotes: BookQuote[];
+  note?: string;
+  try?: { title: string; text: string };
+  care?: string;
+  flag?: string;
+  ui: Record<string, string>;
+  items?: string[];
+}
+
 export interface FlightPageProps {
   page: FlightPageData;
 }
 
 /** A page's own label by key ("" when missing, so a missing label never crashes the book). */
-export const word = (page: FlightPageData, key: string): string => page.ui[key] ?? '';
+export const word = (page: BookPage, key: string): string => page.ui[key] ?? '';
 
 /** Fill {name} slots in a page label. */
 export function fill(text: string, values: Record<string, string | number>): string {
   return text.replace(/\{(\w+)\}/g, (m, k: string) => (k in values ? String(values[k]) : m));
 }
 
-function Quote({ q }: { q: FlightQuote }) {
+export function Quote({ q }: { q: BookQuote }) {
   const book = useContext(FlightContext);
   const badge = book?.labels[`src_${q.kind}`] ?? '';
   return (
@@ -44,7 +65,7 @@ function Quote({ q }: { q: FlightQuote }) {
   );
 }
 
-export function FlightFrame({ page, art, children }: { page: FlightPageData; art: ReactNode; children?: ReactNode }) {
+export function FlightFrame({ page, art, children }: { page: BookPage; art: ReactNode; children?: ReactNode }) {
   const book = useContext(FlightContext);
   return (
     <>

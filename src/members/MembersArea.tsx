@@ -39,6 +39,8 @@ import { SpiritsPage } from './pages/SpiritsPage';
 import { RoyalPage } from './pages/RoyalPage';
 import { KingdomPage } from './pages/KingdomPage';
 import { FlightPage } from './pages/FlightPage';
+import { LightPage } from './pages/LightPage';
+import { TBookProvider } from './tbook/TBookModal';
 import { WorkProvider } from './work/WorkContext';
 
 function Missing() {
@@ -100,12 +102,21 @@ export default function MembersArea({ path, focusOnShow }: { path: string; focus
   else if (route.page === 'energy') page = vault.energy ? <EnergyPage /> : <Missing />;
   else if (route.page === 'christhood') page = vault.christ ? <ChristhoodPage /> : <Missing />;
   else if (route.page === 'flight') page = vault.flight ? <FlightPage /> : <Missing />;
+  else if (route.page === 'light') page = vault.light ? <LightPage /> : <Missing />;
   else if (route.page === 'family') page = !vault.cultures ? <Missing /> : route.id ? (vault.cultures.list.some((c) => c.id === route.id) ? <CulturePage id={route.id} /> : <Missing />) : <FamilyHub />;
   else page = <Missing />;
 
   return (
     <div ref={box} className="members" key={key}>
-      {vault ? <WorkProvider>{page}</WorkProvider> : page}
+      {vault ? (
+        <WorkProvider>
+          <TBookProvider deepLink={route.page === 'tongues' && route.book === true} path={path}>
+            {page}
+          </TBookProvider>
+        </WorkProvider>
+      ) : (
+        page
+      )}
     </div>
   );
 }
