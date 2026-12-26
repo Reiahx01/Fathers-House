@@ -5,6 +5,7 @@
 - Code in `src/members/flight/` (frame, four page modules, page map, timer), pure helpers in `src/members/flightStore.ts` (tests in `tests/unit/flight.test.ts`), the page in `src/members/pages/FlightPage.tsx`. It reuses the picture book's crayon filter, child figure and motion. Every word lives in the sealed members content; the code holds drawings, layout and logic only. Saved on this device: `flight:page`, `flight:visited`.
 - Members sample content and the members accessibility test now include the storybook (page turns, the balance scale and the wings).
 - The Spirit of the Lord and Joseph of Cupertino pages also draw on a later teaching of his (a public video on another channel): Elijah outrunning a chariot, some of the saints' flying as ancestral (labelled his teaching), and a second telling of Joseph's saying. Fact flags added (1 Kings 18:46; neither version of Joseph's saying is traced to his writings). Content only.
+- Tests: the members sample content now gives every storybook page its button labels, so the members accessibility check names every button.
 
 ## 0.52.1 — 2026-12-24
 - The Cloud of Witnesses, **Samson**: new gift **Translation (moving at will)**, labelled Nelson's account from his classes (Judges 13:25; 16:3), with a fact flag that reading *pa‘am* ("stir, impel") as translation is his interpretation. Samson now shows under the Translation filter.
