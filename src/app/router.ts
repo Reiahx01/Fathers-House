@@ -10,11 +10,17 @@ export type Route =
   | { kind: 'stage'; slug: string }
   | { kind: 'members'; path: string }
   | { kind: 'healing'; path: string }
+  | { kind: 'account' }
+  | { kind: 'privacy' }
   | { kind: 'not-found' };
 
 export const MEMBERS_HREF = '#/members';
 
 export const HEALING_HREF = '#/healing';
+
+/** Your account (profile picture, name, export, delete) and the privacy page. */
+export const ACCOUNT_HREF = '#/account';
+export const PRIVACY_HREF = '#/privacy';
 
 export const HOME_SLUG = 'stage-0';
 
@@ -56,6 +62,8 @@ export function parseHash(hash: string, slugs: readonly string[]): Route | null 
   const id = hash.slice(2).replace(/\/+$/, '');
   if (id === 'members' || id.startsWith('members/')) return { kind: 'members', path: id.slice('members'.length).replace(/^\//, '') };
   if (id === 'healing' || id.startsWith('healing/')) return { kind: 'healing', path: id.slice('healing'.length).replace(/^\//, '') };
+  if (id === 'account') return { kind: 'account' };
+  if (id === 'privacy') return { kind: 'privacy' };
   const base = id.split('/')[0] ?? '';
   if (id.includes('/') && DEEP_LINK_PAGES.includes(base) && slugs.includes(base) && /^[a-z0-9-]+\/[a-z0-9-]+$/.test(id)) return { kind: 'stage', slug: base };
   return slugs.includes(id) ? { kind: 'stage', slug: id } : { kind: 'not-found' };

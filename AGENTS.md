@@ -5,7 +5,8 @@ Read it fully before editing. If a request conflicts with a rule here, stop and 
 
 ## 1. What this project is
 A static site that guides people through sonship using **only public** teachings of Nelson J. Castille.
-React 19 + TypeScript, built by Vite, published to GitHub Pages by CI. No server, no accounts, no network calls.
+React 19 + TypeScript, built by Vite, published to GitHub Pages by CI. No server of its own. **Optional accounts** (Supabase Auth + Postgres,
+see `docs/ACCOUNTS.md`) sync the journal for people who choose to sign in; everything else makes no network calls.
 
 ## 2. Hard rules (never break these)
 1. **Public sources only.** Never add a video, quote or detail from a course, Patreon post, unlisted class recording, private call or book.
@@ -16,10 +17,17 @@ React 19 + TypeScript, built by Vite, published to GitHub Pages by CI. No server
    `eval` or `new Function`. Render text as React children. Lint and `tests/safety.test.ts` enforce this.
 4. **Keep the Content-Security-Policy strict** (`csp.ts`). No `unsafe-inline`, `unsafe-eval`, CDNs, web fonts, analytics or new origins.
    The only third party is `https://www.youtube-nocookie.com` for video frames.
-5. **No network requests.** Content is bundled at build time. No `fetch`, beacons, sockets or trackers.
+5. **No network requests** except accounts. Content is bundled at build time. No `fetch`, beacons, sockets or trackers in `src/`.
+   The only network code is the pinned Supabase clients, loaded on demand by `src/account/client.ts`, talking to the one origin in
+   `VITE_SUPABASE_URL` (the only origin added to the CSP's `connect-src`, and only when that variable is set).
 6. **No new dependencies** without the maintainer's explicit approval. Versions are pinned exactly; install scripts are off (`.npmrc`).
-7. **Visitor data stays on the device.** Use `useStoredState` / `src/core/storage.ts` (namespaced `fh:v1:`), and check the shape of
-   anything read back (`src/core/guards.ts`). Never send journal entries or choices anywhere.
+   Approved 2026-12-26 for accounts: `@supabase/auth-js` and `@supabase/postgrest-js` (not the full `supabase-js`, which adds realtime).
+7. **Visitor data stays on the device unless they sign in.** Only the journal syncs, only for a signed-in person, only to their own
+   rows (row-level security, `supabase/migrations/`). Entries written signed out are uploaded only after the person says yes.
+   Never sync members or healing data, never add analytics, and never put the `service_role` key anywhere in the repo.
+   Otherwise: Use `useStoredState` / `src/core/storage.ts` (namespaced `fh:v1:`), and check the shape of
+   anything read back (`src/core/guards.ts`). Never send choices anywhere; journal entries go only through
+   `src/features/journal/journalSync.ts`.
 8. **No secrets, tokens, personal notes or private links** in the repo, ever.
 9. **Licensing:** the code is MIT; `content/` is not (see `content/NOTICE.md`). Never relabel content as MIT.
 

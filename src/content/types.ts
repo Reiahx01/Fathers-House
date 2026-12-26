@@ -996,6 +996,86 @@ export interface MembersGateUi {
   home_link: string;
 }
 
+/** Words for accounts: sign-in, the header menu, the journal reminder, the account page. */
+export interface AccountUi {
+  sign_in: string;
+  menu_label: string;
+  picture_label: string;
+  profile: string;
+  export: string;
+  export_filename: string;
+  downloaded: string;
+  sign_out: string;
+  sign_out_clear: string;
+  dialog_title: string;
+  dialog_lead: string;
+  google: string;
+  or: string;
+  email_label: string;
+  email_send: string;
+  sending: string;
+  not_now: string;
+  check_email: string;
+  check_spam: string;
+  different_email: string;
+  close: string;
+  rate_limited: string;
+  error: string;
+  no_password: string;
+  privacy_link: string;
+  privacy_footer: string;
+  journal_device: string;
+  journal_sign_in: string;
+  journal_sign_in_rest: string;
+  journal_account: string;
+  import_title: string;
+  import_text: string;
+  import_note: string;
+  import_yes: string;
+  import_adding: string;
+  import_no: string;
+  page_title: string;
+  signed_out_text: string;
+  signed_in_as: string;
+  picture_heading: string;
+  emoji_heading: string;
+  emoji_group: string;
+  emoji_custom: string;
+  emoji_use: string;
+  emoji_invalid: string;
+  gif_heading: string;
+  gif_upload: string;
+  gif_too_big: string;
+  gif_not_gif: string;
+  photo_heading: string;
+  photo_note: string;
+  photo_upload: string;
+  photo_too_big: string;
+  picture_saved: string;
+  name_heading: string;
+  name_label: string;
+  name_save: string;
+  name_saved: string;
+  name_too_long: string;
+  data_heading: string;
+  data_text: string;
+  delete_heading: string;
+  delete_text: string;
+  delete_open: string;
+  delete_confirm_title: string;
+  delete_confirm_label: string;
+  delete_word: string;
+  delete_yes: string;
+  cancel: string;
+}
+
+/** The #/privacy page. */
+export interface PrivacyCopy {
+  title: string;
+  updated: string;
+  sections: { heading: string; items: string[] }[];
+}
+
 export interface SiteUi {
   shell: ShellUi;
   members: MembersGateUi;
@@ -1003,6 +1083,8 @@ export interface SiteUi {
   healing: MembersGateUi;
   session: SessionUi;
   journal: JournalUi;
+  /** Accounts (optional sign-in that syncs the journal). */
+  account?: AccountUi;
   video: { watch: string; hide: string; frame_title: string };
   glossary: { close: string; bridge_church: string; bridge_other_path: string };
   say: { button: string; stop: string; label: string; frame_title: string; respell_label: string };
@@ -1057,6 +1139,8 @@ export interface Site {
     safety: string;
     links: { label: string; url: string }[];
   };
+  /** The #/privacy page (shown when accounts are set up). */
+  privacy?: PrivacyCopy;
 }
 
 export interface PublicSource {

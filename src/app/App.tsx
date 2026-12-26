@@ -19,9 +19,14 @@ import { MembersProvider } from '../members/MembersContext';
 import { HealingProvider } from '../healing/HealingContext';
 import { WonderInvite } from '../features/wonder/WonderInvite';
 import { BookModalProvider } from '../features/drawn/BookModal';
+import { AccountProvider } from '../account/AccountContext';
+import { config as accountConfig } from '../account/config';
+import { ImportOfferDialog, SignInDialog } from '../account/SignInDialog';
 
 const MembersArea = lazy(() => import('../members/MembersArea'));
 const HealingArea = lazy(() => import('../healing/HealingArea'));
+const AccountPage = lazy(() => import('../account/AccountPage'));
+const PrivacyPage = lazy(() => import('../account/PrivacyPage'));
 
 export function App() {
   return (
@@ -37,13 +42,15 @@ function Root() {
   return (
     <AppProvider value={value}>
       <GlossaryProvider>
-        <JournalProvider>
-          <MembersProvider>
-            <HealingProvider>
-              <Shell />
-            </HealingProvider>
-          </MembersProvider>
-        </JournalProvider>
+        <AccountProvider>
+          <JournalProvider>
+            <MembersProvider>
+              <HealingProvider>
+                <Shell />
+              </HealingProvider>
+            </MembersProvider>
+          </JournalProvider>
+        </AccountProvider>
       </GlossaryProvider>
     </AppProvider>
   );
@@ -54,7 +61,8 @@ function Shell() {
   const { route: at, navigations } = useRoute(pageSlugs);
   // "#/drawn" is the picture book's deep link: it opens as a modal over Home (see BookModal).
   const book = at.kind === 'stage' && at.slug === BOOK_SLUG;
-  const route = book ? { kind: 'stage' as const, slug: HOME_SLUG } : at;
+  const accountPage = (at.kind === 'account' || at.kind === 'privacy') && accountConfig.mode === 'off';
+  const route = book ? { kind: 'stage' as const, slug: HOME_SLUG } : accountPage ? { kind: 'not-found' as const } : at;
   const mainRef = useRef<HTMLElement>(null);
   useMusicPrefsSync();
   const loading = (
@@ -72,7 +80,15 @@ function Shell() {
         return <SupportBanner key={home ? 'home' : 'page'} home={home} />;
       })()}
       <main id="main" ref={mainRef} tabIndex={-1}>
-        {route.kind === 'stage' ? (
+        {route.kind === 'account' ? (
+          <Suspense fallback={loading}>
+            <AccountPage />
+          </Suspense>
+        ) : route.kind === 'privacy' ? (
+          <Suspense fallback={loading}>
+            <PrivacyPage />
+          </Suspense>
+        ) : route.kind === 'stage' ? (
           <StagePage key={route.slug} slug={route.slug} focusOnShow={navigations > 0} />
         ) : route.kind === 'members' ? (
           <Suspense fallback={loading}>
@@ -94,6 +110,8 @@ function Shell() {
       </main>
       <WonderInvite />
       <MusicControl floating />
+      <SignInDialog />
+      <ImportOfferDialog />
     </BookModalProvider>
   );
 }

@@ -1,9 +1,12 @@
 import { Fragment } from 'react';
 import { useApp } from '../app/AppContext';
 import { safeHref } from '../core/url';
+import { PRIVACY_HREF } from '../app/router';
+import { useAccount } from '../account/AccountContext';
 
 export function SiteFooter() {
   const { site } = useApp();
+  const { visible } = useAccount();
   return (
     <footer className="site-footer">
       <p>{site.ui.footer}</p>
@@ -20,6 +23,11 @@ export function SiteFooter() {
         ))}
       </p>
       <p>{site.ui.storage_note}</p>
+      {visible && site.ui.account ? (
+        <p>
+          <a href={PRIVACY_HREF}>{site.ui.account.privacy_footer}</a>
+        </p>
+      ) : null}
     </footer>
   );
 }

@@ -27,7 +27,7 @@
       "dialog_label": "Practice session"
     },
     "journal": {
-      "private": "Your journal never leaves this device.",
+      "private": "Your journal stays on this device unless you choose to sign in.",
       "saved": "Saved.",
       "prompts_label": "Pick a prompt",
       "write_label": "Write in your journal",
@@ -51,7 +51,7 @@
       "bridge_other_path": "If you come from another path"
     },
     "footer": "Based on Nelson J. Castille’s public teachings · Not an official Cave of Mystery site · Not medical or mental-health advice",
-    "storage_note": "Your journal, practice days and choices stay in this browser only.",
+    "storage_note": "Your journal, practice days and choices stay in this browser, unless you sign in to keep your journal on all your devices.",
     "nav": {
       "label": "The path",
       "soon": "coming soon",
@@ -291,6 +291,77 @@
       "cta": "Open the book",
       "resume": "Pick up where you left off",
       "close": "Close the book"
+    },
+    "account": {
+      "sign_in": "Sign in",
+      "menu_label": "Your account",
+      "picture_label": "Your profile picture",
+      "profile": "Profile",
+      "export": "Export my data",
+      "export_filename": "fathers-house-account.json",
+      "downloaded": "Downloaded.",
+      "sign_out": "Sign out",
+      "sign_out_clear": "Sign out and clear this device",
+      "dialog_title": "Sign in to Father’s House",
+      "dialog_lead": "Signing in keeps your journal on all your devices. It’s optional: without it, your journal stays on this device.",
+      "google": "Continue with Google",
+      "or": "or",
+      "email_label": "Email",
+      "email_send": "Email me a sign-in link",
+      "sending": "Sending…",
+      "not_now": "Not now",
+      "check_email": "Check your email. If that address can sign in, a link is on its way. Open it on this device.",
+      "check_spam": "Nothing after a few minutes? Check spam, or try again.",
+      "different_email": "Use a different email",
+      "close": "Close",
+      "rate_limited": "Too many tries. Please wait a minute and try again.",
+      "error": "Something went wrong. Please try again.",
+      "no_password": "No password needed.",
+      "privacy_link": "What’s stored and why",
+      "privacy_footer": "Privacy",
+      "journal_device": "🔒 Saved on this device only.",
+      "journal_sign_in": "Sign in",
+      "journal_sign_in_rest": "to keep your journal on all your devices.",
+      "journal_account": "✓ Saved to your account.",
+      "import_title": "Bring your entries in?",
+      "import_text": "This device has {n} journal entries written before you signed in. Add them to your account so they’re on your other devices too?",
+      "import_note": "If you say no, they stay on this device only, and we won’t ask again.",
+      "import_yes": "Add them to my account",
+      "import_adding": "Adding…",
+      "import_no": "Keep them on this device",
+      "page_title": "Your account",
+      "signed_out_text": "Sign in to choose a name and picture and keep your journal on all your devices.",
+      "signed_in_as": "Signed in as {email}",
+      "picture_heading": "Profile picture",
+      "emoji_heading": "Emoji",
+      "emoji_group": "Choose an emoji",
+      "emoji_custom": "Or type any emoji",
+      "emoji_use": "Use it",
+      "emoji_invalid": "Pick one emoji.",
+      "gif_heading": "GIF",
+      "gif_upload": "Upload a GIF (up to 500 KB)",
+      "gif_too_big": "GIFs can be up to 500 KB.",
+      "gif_not_gif": "That file isn’t a GIF.",
+      "photo_heading": "Photo",
+      "photo_note": "Shrunk to 256 px on your device first. Location and camera details are removed.",
+      "photo_upload": "Upload a photo",
+      "photo_too_big": "That photo couldn’t be used. Try a smaller one.",
+      "picture_saved": "Picture saved.",
+      "name_heading": "Display name",
+      "name_label": "Name (optional, up to 40 characters)",
+      "name_save": "Save name",
+      "name_saved": "Name saved.",
+      "name_too_long": "Names can be up to 40 characters.",
+      "data_heading": "Your data",
+      "data_text": "Download everything saved to your account: your name, picture choice and every journal entry.",
+      "delete_heading": "Delete account",
+      "delete_text": "Removes your account, picture and every synced journal entry for good, plus their copies on this device. This can’t be undone. Export first if you want a copy.",
+      "delete_open": "Delete my account…",
+      "delete_confirm_title": "Delete your account?",
+      "delete_confirm_label": "Type delete to confirm",
+      "delete_word": "delete",
+      "delete_yes": "Delete forever",
+      "cancel": "Cancel"
     }
   },
   "about": {
@@ -305,6 +376,51 @@
       {
         "label": "YouTube: @caveofmystery",
         "url": "https://www.youtube.com/@caveofmystery"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy",
+    "updated": "Last updated: when accounts launch.",
+    "sections": [
+      {
+        "heading": "The short version",
+        "items": [
+          "You don’t need an account to use Father’s House. Without one, your journal stays in this browser only.",
+          "If you sign in, your journal is also saved to your account so it’s on all your devices.",
+          "No ads, no tracking, no analytics. Nothing is sold or shared.",
+          "You can download or delete everything at any time from your account page."
+        ]
+      },
+      {
+        "heading": "What’s stored if you sign in",
+        "items": [
+          "Your email address, to send sign-in links. If you use Google, Google shares your email address; we never see your Google password or contacts.",
+          "A display name, only if you add one.",
+          "Your profile picture: an emoji, a GIF, or a photo. Photos are shrunk on your device and stripped of location and camera details first.",
+          "Your journal entries, with the prompt, the page they came from and when you wrote them."
+        ]
+      },
+      {
+        "heading": "Who can see it",
+        "items": [
+          "Only you, when you’re signed in. Other visitors and other people with accounts can’t see your journal or profile.",
+          "Entries are protected but not end-to-end encrypted. The site’s maintainer could technically open the database, and commits not to read journal entries.",
+          "Accounts are hosted by Supabase, which runs the sign-in and the database."
+        ]
+      },
+      {
+        "heading": "What stays in your browser",
+        "items": [
+          "Your journal, always, so it works offline.",
+          "A sign-in token while you’re signed in. Signing out removes it and your account’s entries from this device. “Sign out and clear this device” also removes entries written while signed out."
+        ]
+      },
+      {
+        "heading": "Deleting",
+        "items": [
+          "Deleting your account removes your account, picture and synced journal entries right away. Copies in the host’s routine backups expire on the host’s schedule."
+        ]
       }
     ]
   }

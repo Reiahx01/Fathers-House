@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.54.0 — 2026-12-26
+- **Optional accounts, one sign-in for the whole site** (off until the Supabase settings are added; see `docs/ACCOUNTS.md`). Sign in with Google or an emailed link (no passwords). The header shows **Sign in** on every page, or your picture with Profile · Export my data · Sign out · Sign out and clear this device.
+- **Journal sync:** entries still save on the device first. When signed in, the shared journal (the journal section and "What came?" after a practice) also syncs to your own account, retried when back online. Entries written signed out are added only if you say yes. A note beside each journal box says where the entry is saved, with a **Sign in** link. Members and healing journals stay on the device.
+- **Profile pictures:** an emoji (default), your own GIF (up to 500 KB, still frame with reduced motion) or a photo (shrunk to 256 px on the device, location and camera details removed). Stored as small images in your own profile row; no new image origin.
+- New pages `#/account` (picture, name, export, sign out and clear, delete account) and `#/privacy`.
+- **Security:** row-level security so each person can only read and write their own rows (`supabase/migrations/0001_accounts.sql`, checked by `tests/rls.test.ts` against a throwaway database); the CSP adds only the project origin to `connect-src`, only when it's configured; sign-in code loads only when needed; same "check your email" message for every address; sign-out is per device.
+- **Soft launch:** with settings but without `VITE_ACCOUNTS_LAUNCHED=1`, sign-in shows only on devices that open `#/account`.
+- Dependencies: `@supabase/auth-js` 2.121.0 and `@supabase/postgrest-js` 2.121.0 (approved by the maintainer).
+
 ## 0.53.0 — 2026-12-26
 - New members page **🕊️ Breaking free from gravity** (`#/members/flight`, first tile on the members home): a 15-page crayon storybook in the style of The Path, Drawn that puts together what he teaches about flight and levitation. Each page has a drawing with something to tap or press, his words with a source badge, a short "try it" where it's safe, and a fact flag where needed. A care note sits above the book (inner focus, not a physical stunt; practise seated or lying down; no breath-holding).
 - Code in `src/members/flight/` (frame, four page modules, page map, timer), pure helpers in `src/members/flightStore.ts` (tests in `tests/unit/flight.test.ts`), the page in `src/members/pages/FlightPage.tsx`. It reuses the picture book's crayon filter, child figure and motion. Every word lives in the sealed members content; the code holds drawings, layout and logic only. Saved on this device: `flight:page`, `flight:visited`.
