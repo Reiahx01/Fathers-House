@@ -8,6 +8,7 @@ import { ToggleButton } from '../../components/ToggleButton';
 import { useJournal } from './JournalContext';
 import { journalToText, MAX_ENTRY_CHARS } from './journalStore';
 import { downloadText } from './download';
+import { JournalSaveNote } from '../../account/JournalSaveNote';
 
 export function JournalSection() {
   const { site } = useApp();
@@ -38,6 +39,7 @@ export function JournalSection() {
           {ui.write_label}
         </label>
         <textarea id={fieldId} placeholder={ui.placeholder} maxLength={MAX_ENTRY_CHARS} value={text} onChange={(e) => setText(e.target.value)} />
+        <JournalSaveNote />
         <div className="row">
           <button className="primary" type="button" onClick={save} disabled={!text.trim()}>
             {ui.save}

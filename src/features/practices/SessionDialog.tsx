@@ -15,6 +15,7 @@ import { RichText } from '../glossary/GlossaryContext';
 import { MAX_ENTRY_CHARS } from '../journal/journalStore';
 import { MusicControl } from '../../components/MusicControl';
 import { currentStep, needsEndConfirm, stepsOf, type SessionAction, type SessionState } from './sessionModel';
+import { JournalSaveNote } from '../../account/JournalSaveNote';
 
 interface Props {
   state: SessionState | null;
@@ -120,6 +121,7 @@ function SessionBody({ state, dispatch, onFinish, tone, stageSafety, ui }: BodyP
           value={text}
           onChange={(e) => setText(e.target.value)}
         />
+        <JournalSaveNote />
       </>
     );
     controls = (

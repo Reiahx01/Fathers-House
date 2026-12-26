@@ -1,5 +1,6 @@
 import { useApp } from '../app/AppContext';
 import { HEALING_HREF, MEMBERS_HREF } from '../app/router';
+import { UserMenu } from '../account/UserMenu';
 
 export function TopBar() {
   const { site } = useApp();
@@ -17,6 +18,7 @@ export function TopBar() {
           <span aria-hidden="true">🔒 </span>
           {site.ui.shell.members_link}
         </a>
+        <UserMenu />
       </span>
     </header>
   );

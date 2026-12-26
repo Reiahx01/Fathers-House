@@ -1,0 +1,155 @@
+/* Accounts: header control, menu, dialogs, avatars, account page. Uses tokens.css. */
+
+.account-btn {
+  background: none;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  min-height: var(--tap);
+}
+.account-menu {
+  position: relative;
+}
+.account-menu-button {
+  display: inline-grid;
+  place-items: center;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.account-menu-button:focus-visible,
+.account-menu-list [role='menuitem']:focus-visible {
+  outline: 2px solid var(--moon);
+  outline-offset: 2px;
+}
+.account-menu-list {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 60;
+  min-width: 15rem;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+.account-menu-list [role='menuitem'] {
+  display: block;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 10px 12px;
+  text-align: left;
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  text-decoration: none;
+  background: none;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.account-menu-list [role='menuitem']:hover {
+  background: var(--raise-on);
+}
+.account-menu-who {
+  padding: 6px 12px 8px;
+  color: var(--dim);
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  overflow: hidden;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--raise);
+  border: 1px solid var(--line);
+}
+.avatar-sm { width: 32px; height: 32px; font-size: 18px; }
+.avatar-md { width: 48px; height: 48px; font-size: 28px; }
+.avatar-lg { width: 96px; height: 96px; font-size: 56px; }
+
+.account-dialog {
+  width: min(28rem, 92vw);
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+.account-dialog::backdrop {
+  background: rgba(5, 7, 15, 0.7);
+}
+.account-dialog form,
+.account-page form {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+.account-dialog input,
+.account-page input {
+  min-height: var(--tap);
+  padding: 8px 12px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--raise);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+.account-google {
+  width: 100%;
+  margin-top: 6px;
+}
+.account-or {
+  margin: 12px 0 0;
+  text-align: center;
+  color: var(--dim);
+}
+
+.account-page {
+  max-width: 42rem;
+  margin: 24px auto;
+}
+.account-page section {
+  margin-top: 28px;
+}
+.account-emoji .chip {
+  font-size: 22px;
+  min-width: var(--tap);
+}
+.account-page form.row {
+  display: flex;
+}
+.account-emoji-input {
+  width: 6rem;
+}
+.account-danger {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+
+.journal-save-note {
+  color: var(--soft);
+}
+.link-btn {
+  padding: 0;
+  min-height: auto;
+  font: inherit;
+  color: var(--moon);
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}

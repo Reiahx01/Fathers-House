@@ -9,6 +9,7 @@ import '../assets/css/components.css';
 import '../assets/css/session.css';
 import '../assets/css/drawn.css';
 import '../assets/css/witnesses.css';
+import '../assets/css/account.css';
 
 const el = document.getElementById('root');
 if (!el) throw new Error('Missing #root element');
